@@ -1,0 +1,17 @@
+{
+  "title": "Stop Asking ChatGPT Like This (Use This Formula) #shorts",
+  "description": "Most people get boring answers from ChatGPT because the prompt is too short. Use the Role + Task + Format formula and get specific, useful answers every time.\n\nTry it: Act as a fitness coach. Write a 5-day home workout plan for a beginner. Format: a simple table.\n\nFollow Learn AI for one new AI trick every day.\n\n#ai #chatgpt #prompt #aitools #learnai",
+  "tags": ["ai", "chatgpt", "prompt engineering", "ai tools", "learn ai"],
+  "voice": "af_heart",
+  "speed": 1.05,
+  "seed": 0,
+  "lines": [
+    {"scene": "hook", "text": "Stop asking ChatGPT short questions. Do *this* instead.", "big": "STOP ASKING LIKE THIS", "sub": "*One formula* = way better answers", "icons": ["chat", "bolt", "doc", "brain", "spark", "code"]},
+    {"scene": "compare", "text": "Most people type, write a post about fitness, and get a *boring* answer. Give it a role, a task, and a format instead.", "badLabel": "WEAK PROMPT", "bad": "Write a post about fitness.", "goodLabel": "STRONG PROMPT", "good": "Act as a fitness coach. Write a 5-day plan for a beginner, as a table."},
+    {"scene": "steps", "text": "Here is the formula. *Role*, who the AI should be. *Task*, exactly what you want. *Format*, how the answer should look.", "title": "THE FORMULA", "items": ["Role: who the AI should be", "Task: exactly what you want", "Format: how the answer looks"]},
+    {"scene": "prompt", "text": "For example. Act as a fitness coach. Write a five day home workout plan for a beginner, as a simple table.", "label": "COPY THIS PROMPT", "lines": ["Act as a fitness coach.", "Write a 5-day home workout plan for a beginner.", "Format: a simple table."]},
+    {"scene": "chat", "text": "Now the answer is *specific*, organized, and actually useful.", "label": "THE RESULT", "user": "Act as a fitness coach. 5-day beginner home plan, as a table.", "ai": "Day 1: Squats 3x12, Push-ups 3x8, Plank 30s. Day 2: Lunges 3x10, Glute bridge 3x12. Day 3: Rest + 20 min walk..."},
+    {"scene": "robot", "text": "Save this formula and use it on your *next* prompt.", "say": "Role + Task + Format = *better answers*", "pose": "cheer", "mood": "happy", "icon": "bulb"},
+    {"scene": "cta", "text": "Follow Learn AI for one new AI trick every day.", "l1": "FOLLOW FOR DAILY", "l2": "AI TRICKS"}
+  ]
+}

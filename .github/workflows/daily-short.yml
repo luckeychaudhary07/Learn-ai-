@@ -1,0 +1,73 @@
+name: Daily Short
+
+on:
+  schedule:
+    # 11:07 UTC = 4:37 PM IST. The video renders in ~10 min and Buffer publishes it at 6:00 PM IST.
+    - cron: '7 11 * * *'
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: 'Only build the video, do not post'
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-short
+  cancel-in-progress: false
+
+jobs:
+  short:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+
+      - name: Install tools
+        run: |
+          command -v ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
+          pip install -r requirements.txt
+
+      - name: Cache voice model
+        uses: actions/cache@v4
+        with:
+          path: models
+          key: kokoro-onnx-v1.0
+
+      - name: Download voice model (Kokoro, Apache-2.0)
+        run: |
+          mkdir -p models
+          [ -f models/kokoro-v1.0.onnx ] || curl -sfL -o models/kokoro-v1.0.onnx https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/kokoro-v1.0.onnx
+          [ -f models/voices-v1.0.bin ] || curl -sfL -o models/voices-v1.0.bin https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/voices-v1.0.bin
+
+      - name: Make and schedule today's Short
+        env:
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+          DRY_RUN: ${{ inputs.dry_run && '1' || '0' }}
+        run: python pipeline/run_daily.py
+
+      - name: Keep the video for 7 days
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: short-${{ github.run_number }}
+          path: |
+            out/short.mp4
+            out/player.html
+          retention-days: 7
+          if-no-files-found: ignore
+
+      - name: Save posting log
+        if: success()
+        run: |
+          git config user.name "learn-ai-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add content/posted.json
+          git diff --cached --quiet || (git commit -m "Posted $(date -u +%F)" && git push)
