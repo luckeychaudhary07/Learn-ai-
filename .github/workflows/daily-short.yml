@@ -1,9 +1,7 @@
 name: Daily Short
 
 on:
-  schedule:
-    # 11:07 UTC = 4:37 PM IST. The video renders in ~10 min and Buffer publishes it at 6:00 PM IST.
-    - cron: '7 11 * * *'
+  # Daily posting now runs from the scheduled Claude task (uses the linked Buffer connection, no API key).
   workflow_dispatch:
     inputs:
       dry_run:
