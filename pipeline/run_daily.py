@@ -13,12 +13,19 @@ cfg = json.loads((ROOT / 'config.json').read_text())
 posted_file = ROOT / 'content/posted.json'
 posted = json.loads(posted_file.read_text()) if posted_file.exists() else []
 done = {p['file'] for p in posted}
-queue = sorted(p for p in (ROOT / 'content/queue').glob('*.json') if p.name not in done)
-if not queue:
-    print('::error::No scripts left in content/queue. Add new scripts to keep posting.'); sys.exit(1)
-spec_path = queue[0]
-log('next script:', spec_path.name, f'({len(queue) - 1} more after this)')
-if len(queue) <= 5: print(f'::warning::Only {len(queue)} scripts left in the queue. Add more soon.')
+spec_path = None
+if os.environ.get('ANTHROPIC_API_KEY'):
+    try:
+        from write_script import write
+        spec_path = write([p['title'] for p in posted])
+    except Exception as e:
+        print(f'::warning::Auto-writing failed ({e}); falling back to the queue.')
+if spec_path is None:
+    queue = sorted(p for p in (ROOT / 'content/queue').glob('*.json') if p.name not in done)
+    if not queue:
+        print('::error::No ANTHROPIC_API_KEY and no scripts left in content/queue.'); sys.exit(1)
+    spec_path = queue[0]
+    log('next queued script:', spec_path.name, f'({len(queue) - 1} more after this)')
 out = ROOT / 'out'
 video = make(spec_path, out, os.environ.get('MODELS_DIR', str(ROOT / 'models')))
 key = os.environ.get('BUFFER_API_KEY')
