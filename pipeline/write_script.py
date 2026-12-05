@@ -39,7 +39,7 @@ Each line = {"scene": <kind>, "text": "<spoken narration for this scene>", ...ki
 - tools:   title (<=20 chars CAPS), items (3-4 of {"name": <=14 chars, "icon": icon name})
 - cta:     l1, l2 (CAPS, <=22 chars each)  e.g. "FOLLOW FOR DAILY" / "AI + GAMES"
 In every "text" and display string wrap 1-2 emphasis words in *asterisks*.
-Rules: first line is a hook, last line is a cta (it must say to follow Learn AI). Total narration 80-105 words (about 35 seconds).
+Rules: first line is a hook, last line is a cta (it must say to follow Learn AI). Total narration 52-68 words (about 35 seconds, hard maximum 80).
 Plain simple English, short sentences, spoken style, no emojis, no URLs, no hashtags inside narration. Numbers in narration written as words."""
 
 def call(messages):
@@ -62,7 +62,7 @@ def validate(s):
     L = s['lines']; assert 5 <= len(L) <= 9, 'line count'
     assert L[0]['scene'] == 'hook' and L[-1]['scene'] == 'cta', 'hook first, cta last'
     for l in L: assert l['scene'] in SCENES and l.get('text'), f"bad scene {l.get('scene')}"
-    words = sum(len(l['text'].split()) for l in L); assert 60 <= words <= 125, f'{words} words'
+    words = sum(len(l['text'].split()) for l in L); assert 40 <= words <= 82, f'{words} words'
     s.setdefault('voice', 'af_heart'); s.setdefault('speed', 1.05); s.setdefault('seed', 0)
 
 def write(posted_titles):
