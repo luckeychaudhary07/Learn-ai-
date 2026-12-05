@@ -1,0 +1,59 @@
+{
+ "title": "Make AI Write in YOUR Style #shorts",
+ "description": "AI writing sounds robotic? Paste 2 or 3 things you wrote and ask the AI to copy your tone, words and sentence length.\n\nFollow Learn AI for one new AI trick every day.\n\n#ai #chatgpt #aitools #learnai #shorts",
+ "tags": [
+  "ai",
+  "chatgpt",
+  "ai tools",
+  "learn ai"
+ ],
+ "voice": "af_heart",
+ "speed": 1.05,
+ "seed": 10,
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "AI writing sounds robotic? Make it sound like *you*.",
+   "big": "MAKE AI SOUND LIKE YOU",
+   "sub": "The *style sample* trick",
+   "icons": [
+    "doc",
+    "chat",
+    "spark",
+    "brain",
+    "mic",
+    "bolt"
+   ]
+  },
+  {
+   "scene": "person",
+   "text": "Most AI text sounds the *same*, and people can tell.",
+   "say": "This doesn't sound like *me*",
+   "mood": "confused"
+  },
+  {
+   "scene": "prompt",
+   "text": "Paste two or three things you wrote, and say, learn my *style*, then write this.",
+   "label": "COPY THIS PROMPT",
+   "lines": [
+    "Here are 3 posts I wrote: [paste].",
+    "Learn my tone, words and sentence length.",
+    "Now write a post about my new course."
+   ]
+  },
+  {
+   "scene": "compare",
+   "text": "The result keeps your words, your tone, and your *vibe*.",
+   "badLabel": "BEFORE",
+   "bad": "Unlock your potential with this transformative journey.",
+   "goodLabel": "AFTER",
+   "good": "New course is live. Simple lessons, zero fluff. Link in bio!"
+  },
+  {
+   "scene": "cta",
+   "text": "Follow Learn AI for one new AI trick every day.",
+   "l1": "FOLLOW FOR DAILY",
+   "l2": "AI TRICKS"
+  }
+ ]
+}

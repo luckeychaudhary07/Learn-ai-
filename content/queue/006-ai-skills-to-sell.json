@@ -1,0 +1,76 @@
+{
+ "title": "3 AI Skills You Can Sell (Beginner Friendly) #shorts",
+ "description": "Three beginner-friendly services you can offer with AI tools: thumbnails, captions and short video edits. Build a small portfolio first. There is no overnight money, but real skills get real clients.\n\nFollow Learn AI for one new AI trick every day.\n\n#ai #chatgpt #aitools #learnai #shorts",
+ "tags": [
+  "ai",
+  "chatgpt",
+  "ai tools",
+  "learn ai"
+ ],
+ "voice": "af_heart",
+ "speed": 1.05,
+ "seed": 5,
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Three AI skills that small businesses *pay* for.",
+   "big": "3 AI SKILLS PEOPLE PAY FOR",
+   "sub": "Beginner *friendly*",
+   "icons": [
+    "money",
+    "image",
+    "video",
+    "doc",
+    "rocket",
+    "spark"
+   ]
+  },
+  {
+   "scene": "tools",
+   "text": "Thumbnails and posters. Captions and short scripts. And simple video *edits* for reels.",
+   "title": "SKILLS TO SELL",
+   "items": [
+    {
+     "name": "Thumbnails",
+     "icon": "image"
+    },
+    {
+     "name": "Captions",
+     "icon": "doc"
+    },
+    {
+     "name": "Reel edits",
+     "icon": "video"
+    },
+    {
+     "name": "Short scripts",
+     "icon": "chat"
+    }
+   ]
+  },
+  {
+   "scene": "steps",
+   "text": "Make five *sample* pieces. Show them to local shops. Deliver fast, and ask for a review.",
+   "title": "HOW TO START",
+   "items": [
+    "Make 5 free sample pieces",
+    "Show them to local shops",
+    "Deliver fast, ask for a review"
+   ]
+  },
+  {
+   "scene": "compare",
+   "text": "Be honest. It is not overnight money, but *real skills* get real clients.",
+   "badLabel": "MYTH",
+   "bad": "AI makes you rich overnight with one click.",
+   "goodLabel": "TRUTH",
+   "good": "AI makes you faster. Skill and clients make the money."
+  },
+  {
+   "scene": "cta",
+   "text": "Follow Learn AI to learn these skills step by step.",
+   "l1": "FOLLOW TO LEARN",
+   "l2": "AI SKILLS"
+  }
+ ]
+}

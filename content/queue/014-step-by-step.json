@@ -1,0 +1,60 @@
+{
+ "title": "Make AI Show Its Steps (Fewer Mistakes) #shorts",
+ "description": "For maths and logic, ask the AI to solve step by step and show its working. You can spot mistakes and actually learn the method.\n\nFollow Learn AI for one new AI trick every day.\n\n#ai #chatgpt #aitools #learnai #shorts",
+ "tags": [
+  "ai",
+  "chatgpt",
+  "ai tools",
+  "learn ai"
+ ],
+ "voice": "af_heart",
+ "speed": 1.05,
+ "seed": 13,
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "For maths with AI, always add these *four words*.",
+   "big": "ADD THESE 4 WORDS",
+   "sub": "Fewer *mistakes*, more learning",
+   "icons": [
+    "brain",
+    "check",
+    "code",
+    "doc",
+    "bulb",
+    "search"
+   ]
+  },
+  {
+   "scene": "prompt",
+   "text": "Solve this *step by step*, and show your working.",
+   "label": "COPY THIS PROMPT",
+   "lines": [
+    "Solve this step by step",
+    "and show your working:",
+    "A train goes 300 km in 4 hours. Speed?"
+   ]
+  },
+  {
+   "scene": "chat",
+   "text": "Now you can see each step, so you can *spot* a mistake.",
+   "label": "THE RESULT",
+   "user": "Solve step by step: 300 km in 4 hours. Speed?",
+   "ai": "Step 1: Speed = distance / time. Step 2: 300 / 4. Step 3: 75 km per hour."
+  },
+  {
+   "scene": "robot",
+   "text": "And you learn the *method*, not just the answer.",
+   "say": "Learn the *method*, not just the answer",
+   "pose": "present",
+   "mood": "happy",
+   "icon": "brain"
+  },
+  {
+   "scene": "cta",
+   "text": "Follow Learn AI for more study hacks with AI.",
+   "l1": "FOLLOW FOR DAILY",
+   "l2": "AI STUDY HACKS"
+  }
+ ]
+}

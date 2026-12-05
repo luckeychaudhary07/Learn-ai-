@@ -1,0 +1,74 @@
+{
+ "title": "Never Share These With AI Chatbots #shorts",
+ "description": "Keep your private data out of AI chats: passwords, OTP codes, bank details and ID numbers. Remove personal details before pasting documents.\n\nFollow Learn AI for one new AI trick every day.\n\n#ai #chatgpt #aitools #learnai #shorts",
+ "tags": [
+  "ai",
+  "chatgpt",
+  "ai tools",
+  "learn ai"
+ ],
+ "voice": "af_heart",
+ "speed": 1.05,
+ "seed": 9,
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Never share these four things with an AI *chatbot*.",
+   "big": "NEVER SHARE THIS WITH AI",
+   "sub": "Keep your data *safe*",
+   "icons": [
+    "lock",
+    "cross",
+    "money",
+    "mail",
+    "search",
+    "doc"
+   ]
+  },
+  {
+   "scene": "tools",
+   "text": "Passwords. One time codes. Bank details. And *ID* numbers.",
+   "title": "KEEP THESE PRIVATE",
+   "items": [
+    {
+     "name": "Passwords",
+     "icon": "lock"
+    },
+    {
+     "name": "OTP codes",
+     "icon": "mail"
+    },
+    {
+     "name": "Bank details",
+     "icon": "money"
+    },
+    {
+     "name": "ID numbers",
+     "icon": "doc"
+    }
+   ]
+  },
+  {
+   "scene": "compare",
+   "text": "Pasting a document? Remove names, numbers, and *addresses* first.",
+   "badLabel": "RISKY",
+   "bad": "Pasting your full bank statement into a chatbot.",
+   "goodLabel": "SAFE",
+   "good": "Remove names, numbers and addresses before you paste."
+  },
+  {
+   "scene": "robot",
+   "text": "AI is a great helper. Just keep your *secrets* to yourself.",
+   "say": "Helpful, yes. *Private*, no.",
+   "pose": "wave",
+   "mood": "happy",
+   "icon": "lock"
+  },
+  {
+   "scene": "cta",
+   "text": "Follow Learn AI to use AI *safely*.",
+   "l1": "FOLLOW TO USE AI",
+   "l2": "SAFELY"
+  }
+ ]
+}

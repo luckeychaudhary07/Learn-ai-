@@ -1,0 +1,59 @@
+{
+ "title": "Ask AI to Roast Your Work (Seriously) #shorts",
+ "description": "AI is too polite by default. Ask it to act as a strict reviewer and list 5 weaknesses with fixes. Your work gets better fast.\n\nFollow Learn AI for one new AI trick every day.\n\n#ai #chatgpt #aitools #learnai #shorts",
+ "tags": [
+  "ai",
+  "chatgpt",
+  "ai tools",
+  "learn ai"
+ ],
+ "voice": "af_heart",
+ "speed": 1.05,
+ "seed": 12,
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "AI is too *polite*. Make it brutally honest.",
+   "big": "MAKE AI BRUTALLY HONEST",
+   "sub": "The *strict reviewer* prompt",
+   "icons": [
+    "search",
+    "cross",
+    "check",
+    "doc",
+    "bolt",
+    "brain"
+   ]
+  },
+  {
+   "scene": "person",
+   "text": "Ask, is this good, and it usually says, *great job*.",
+   "say": "Great job! This is *amazing*!",
+   "mood": "happy"
+  },
+  {
+   "scene": "prompt",
+   "text": "Instead, say, act as a strict reviewer. Give me five *weaknesses*, and how to fix each one.",
+   "label": "COPY THIS PROMPT",
+   "lines": [
+    "Act as a strict reviewer.",
+    "List 5 weaknesses in my resume.",
+    "For each one, tell me how to fix it."
+   ]
+  },
+  {
+   "scene": "compare",
+   "text": "Now you get real feedback you can *use*.",
+   "badLabel": "POLITE AI",
+   "bad": "Looks great! Nice work!",
+   "goodLabel": "STRICT AI",
+   "good": "1) No numbers in your results. Add one number per point."
+  },
+  {
+   "scene": "cta",
+   "text": "Follow Learn AI for one new AI trick every day.",
+   "l1": "FOLLOW FOR DAILY",
+   "l2": "AI TRICKS"
+  }
+ ]
+}

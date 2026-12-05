@@ -9,7 +9,7 @@ const SPEC = /*SPEC_JSON*/null;
 const VO_URL = /*VO_URL*/null;
 
 const CT = { bg0: '#e8efff', bg1: '#f8f3ff', dot: '#c3d0f3', ink: INK, blue: '#3d6bff', violet: '#8a5cff', mint: '#12bf97', yellow: '#ffc23c', coral: '#ff5f63', sky: '#25b4ff', card: '#ffffff', soft: '#eef2fb', grey: '#7d86ad', cyan: '#5ef0ff' };
-const ACC = [CT.blue, CT.violet, CT.mint, CT.coral, CT.sky, CT.yellow];
+const ACC = [CT.blue, CT.violet, CT.mint, CT.coral, '#0f95d6'];  // readable on white (no yellow text)
 const BODY_F = (px) => CAP_F(px);
 function hexA(hex, a) { const n = parseInt(hex.slice(1), 16); return `rgba(${(n >> 16) & 255},${(n >> 8) & 255},${n & 255},${a})`; }
 function wrapLines(c, s, font, maxW) { const ws = String(s).split(/\s+/).filter(Boolean), out = []; let cur = ''; for (const w of ws) { const tt = cur ? cur + ' ' + w : w; if (cur && textW(c, tt, font) > maxW) { out.push(cur); cur = w; } else cur = tt; } if (cur) out.push(cur); return out; }

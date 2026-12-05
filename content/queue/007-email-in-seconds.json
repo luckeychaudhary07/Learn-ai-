@@ -1,0 +1,62 @@
+{
+ "title": "Write Any Email in 10 Seconds With AI #shorts",
+ "description": "Give the AI three things: who it is for, what you want, and the tone. You get a clean email in seconds. Read it once before sending.\n\nFollow Learn AI for one new AI trick every day.\n\n#ai #chatgpt #aitools #learnai #shorts",
+ "tags": [
+  "ai",
+  "chatgpt",
+  "ai tools",
+  "learn ai"
+ ],
+ "voice": "af_heart",
+ "speed": 1.05,
+ "seed": 6,
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Stop wasting time on emails. Write them in *ten seconds*.",
+   "big": "EMAILS IN 10 SECONDS",
+   "sub": "Give AI *3 things*",
+   "icons": [
+    "mail",
+    "clock",
+    "bolt",
+    "doc",
+    "chat",
+    "spark"
+   ]
+  },
+  {
+   "scene": "steps",
+   "text": "Tell the AI who it is for, what you want, and the *tone*.",
+   "title": "GIVE IT 3 THINGS",
+   "items": [
+    "Who is it for?",
+    "What do you want?",
+    "What tone? Polite, firm, friendly"
+   ]
+  },
+  {
+   "scene": "prompt",
+   "text": "Like this. Write a polite email to my teacher asking for two more days for my project.",
+   "label": "COPY THIS PROMPT",
+   "lines": [
+    "Write a polite email to my teacher.",
+    "Ask for 2 more days for my project.",
+    "Keep it short. Tone: respectful."
+   ]
+  },
+  {
+   "scene": "chat",
+   "text": "You get a clean, *ready* email. Read it once, then send.",
+   "label": "THE RESULT",
+   "user": "Polite email to my teacher, 2 more days for project.",
+   "ai": "Dear Sir, I am working hard on my project and need 2 more days to finish it properly. Could I submit it on Friday? Thank you."
+  },
+  {
+   "scene": "cta",
+   "text": "Follow Learn AI for one new AI trick every day.",
+   "l1": "FOLLOW FOR DAILY",
+   "l2": "AI TRICKS"
+  }
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "title": "Learn Anything Faster With This AI Prompt #shorts",
+ "description": "Stuck on a hard topic? Ask the AI to explain it like you are 12, with an example, and then quiz you.\n\nPrompt: Explain [topic] like I am 12. Use one real-life example. Then ask me 3 quiz questions.\n\nFollow Learn AI for one new AI trick every day.\n\n#ai #chatgpt #aitools #learnai #shorts",
+ "tags": [
+  "ai",
+  "chatgpt",
+  "ai tools",
+  "learn ai"
+ ],
+ "voice": "af_heart",
+ "speed": 1.05,
+ "seed": 4,
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Hard topic? Learn it in *five minutes* with this prompt.",
+   "big": "LEARN ANY TOPIC FAST",
+   "sub": "The *explain like I'm 12* prompt",
+   "icons": [
+    "brain",
+    "bulb",
+    "doc",
+    "clock",
+    "spark",
+    "search"
+   ]
+  },
+  {
+   "scene": "prompt",
+   "text": "Type, explain this topic like I am twelve. Use one real life example. Then *quiz* me.",
+   "label": "COPY THIS PROMPT",
+   "lines": [
+    "Explain photosynthesis like I am 12.",
+    "Use one real-life example.",
+    "Then ask me 3 quiz questions."
+   ]
+  },
+  {
+   "scene": "chat",
+   "text": "It turns heavy theory into a *simple* story you can remember.",
+   "label": "THE RESULT",
+   "user": "Explain photosynthesis like I am 12.",
+   "ai": "Think of a leaf as a tiny kitchen. Sunlight is the stove, water and air are the ingredients, and sugar is the food it cooks!"
+  },
+  {
+   "scene": "steps",
+   "text": "The quiz is the secret. Answering questions makes your brain *remember* it.",
+   "title": "WHY IT WORKS",
+   "items": [
+    "Simple words first",
+    "A real example to picture it",
+    "A quiz to lock it in"
+   ]
+  },
+  {
+   "scene": "cta",
+   "text": "Follow Learn AI for more ways to study with AI.",
+   "l1": "FOLLOW FOR DAILY",
+   "l2": "AI STUDY HACKS"
+  }
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "title": "Turn Your Notes Into Flashcards With AI #shorts",
+ "description": "Paste your notes into an AI chat and ask for question-and-answer flashcards. Then test yourself every day.\n\nFollow Learn AI for one new AI trick every day.\n\n#ai #chatgpt #aitools #learnai #shorts",
+ "tags": [
+  "ai",
+  "chatgpt",
+  "ai tools",
+  "learn ai"
+ ],
+ "voice": "af_heart",
+ "speed": 1.05,
+ "seed": 8,
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Turn boring notes into *flashcards* in seconds.",
+   "big": "NOTES TO FLASHCARDS",
+   "sub": "Study *smarter*, not longer",
+   "icons": [
+    "doc",
+    "brain",
+    "bulb",
+    "clock",
+    "check",
+    "spark"
+   ]
+  },
+  {
+   "scene": "prompt",
+   "text": "Paste your notes and type, make ten flashcards with a *question* and an answer.",
+   "label": "COPY THIS PROMPT",
+   "lines": [
+    "Make 10 flashcards from these notes.",
+    "Format: Question, then Answer.",
+    "Start easy, end hard."
+   ]
+  },
+  {
+   "scene": "chat",
+   "text": "Now you have a quick test, ready to *practice*.",
+   "label": "THE RESULT",
+   "user": "Make 10 flashcards from my notes.",
+   "ai": "Q1: What is the powerhouse of the cell? A: Mitochondria. Q2: What does DNA stand for? A: Deoxyribonucleic acid."
+  },
+  {
+   "scene": "steps",
+   "text": "Test yourself every day. Testing your memory works better than *reading again*.",
+   "title": "HOW TO USE THEM",
+   "items": [
+    "Cover the answer",
+    "Say it out loud",
+    "Repeat tomorrow"
+   ]
+  },
+  {
+   "scene": "cta",
+   "text": "Follow Learn AI for more study hacks with AI.",
+   "l1": "FOLLOW FOR DAILY",
+   "l2": "AI STUDY HACKS"
+  }
+ ]
+}

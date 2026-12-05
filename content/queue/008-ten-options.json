@@ -1,0 +1,70 @@
+{
+ "title": "The '10 Options' Trick for Better AI Ideas #shorts",
+ "description": "Never accept the first idea from AI. Ask for 10 options, pick the best 2, and ask it to improve them.\n\nFollow Learn AI for one new AI trick every day.\n\n#ai #chatgpt #aitools #learnai #shorts",
+ "tags": [
+  "ai",
+  "chatgpt",
+  "ai tools",
+  "learn ai"
+ ],
+ "voice": "af_heart",
+ "speed": 1.05,
+ "seed": 7,
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Never take the AI's *first* idea.",
+   "big": "NEVER TAKE THE FIRST IDEA",
+   "sub": "Use the *10 options* trick",
+   "icons": [
+    "bulb",
+    "spark",
+    "brain",
+    "bolt",
+    "doc",
+    "rocket"
+   ]
+  },
+  {
+   "scene": "stat",
+   "text": "Ask for ten options instead. More options means a *better* best one.",
+   "num": 10,
+   "suffix": "",
+   "label": "Ask for *10 options*, not 1"
+  },
+  {
+   "scene": "prompt",
+   "text": "Give me ten title ideas for my cooking channel. Make each one *different*.",
+   "label": "COPY THIS PROMPT",
+   "lines": [
+    "Give me 10 title ideas for my cooking video.",
+    "Make each one different in style.",
+    "Keep them under 8 words."
+   ]
+  },
+  {
+   "scene": "steps",
+   "text": "Pick your two favorites, and ask the AI to *improve* just those.",
+   "title": "THEN DO THIS",
+   "items": [
+    "Get 10 options",
+    "Pick your best 2",
+    "Ask AI to improve those 2"
+   ]
+  },
+  {
+   "scene": "robot",
+   "text": "It works for titles, names, captions, and *business* ideas.",
+   "say": "10 options, *1 winner*",
+   "pose": "cheer",
+   "mood": "happy",
+   "icon": "bulb"
+  },
+  {
+   "scene": "cta",
+   "text": "Follow Learn AI for one new AI trick every day.",
+   "l1": "FOLLOW FOR DAILY",
+   "l2": "AI TRICKS"
+  }
+ ]
+}

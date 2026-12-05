@@ -1,0 +1,62 @@
+{
+ "title": "Plan Your Whole Week With AI #shorts",
+ "description": "Tell the AI your fixed timings, your goals and your energy levels. Ask for a realistic weekly plan with breaks, then adjust it.\n\nFollow Learn AI for one new AI trick every day.\n\n#ai #chatgpt #aitools #learnai #shorts",
+ "tags": [
+  "ai",
+  "chatgpt",
+  "ai tools",
+  "learn ai"
+ ],
+ "voice": "af_heart",
+ "speed": 1.05,
+ "seed": 11,
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Let AI plan your *whole week* in one minute.",
+   "big": "PLAN YOUR WEEK WITH AI",
+   "sub": "A *realistic* plan, not a perfect one",
+   "icons": [
+    "clock",
+    "doc",
+    "check",
+    "brain",
+    "bolt",
+    "spark"
+   ]
+  },
+  {
+   "scene": "steps",
+   "text": "Give it your fixed timings, your goals, and when you have the most *energy*.",
+   "title": "TELL IT 3 THINGS",
+   "items": [
+    "Fixed timings: college, work, sleep",
+    "Your goals for the week",
+    "When you have the most energy"
+   ]
+  },
+  {
+   "scene": "prompt",
+   "text": "Then ask for a realistic plan, with *breaks*, in a table.",
+   "label": "COPY THIS PROMPT",
+   "lines": [
+    "Make a realistic weekly plan for me.",
+    "Add short breaks after every hour.",
+    "Show it as a table, Monday to Sunday."
+   ]
+  },
+  {
+   "scene": "chat",
+   "text": "If something does not fit, just say, move gym to the *evening*.",
+   "label": "ADJUST IT",
+   "user": "Move gym to the evening and add one free day.",
+   "ai": "Done! Gym is now at 6 PM, and Sunday is your free day."
+  },
+  {
+   "scene": "cta",
+   "text": "Follow Learn AI for one new AI trick every day.",
+   "l1": "FOLLOW FOR DAILY",
+   "l2": "AI TRICKS"
+  }
+ ]
+}

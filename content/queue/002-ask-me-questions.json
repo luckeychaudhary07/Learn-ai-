@@ -1,0 +1,66 @@
+{
+ "title": "Make ChatGPT Ask YOU Questions First #shorts",
+ "description": "Vague prompt, vague answer. Tell the AI to ask you questions first, and the answer fits you perfectly.\n\nPrompt: Before you answer, ask me 3 questions that will help you give the best answer.\n\nFollow Learn AI for one new AI trick every day.\n\n#ai #chatgpt #aitools #learnai #shorts",
+ "tags": [
+  "ai",
+  "chatgpt",
+  "ai tools",
+  "learn ai"
+ ],
+ "voice": "af_heart",
+ "speed": 1.05,
+ "seed": 1,
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "This one line makes ChatGPT *way* smarter.",
+   "big": "ONE LINE. SMARTER AI.",
+   "sub": "Let the AI *interview you* first",
+   "icons": [
+    "chat",
+    "brain",
+    "bolt",
+    "search",
+    "spark",
+    "doc"
+   ]
+  },
+  {
+   "scene": "person",
+   "text": "When your question is vague, the AI has to *guess* what you want.",
+   "say": "Why is this answer so *generic*?",
+   "mood": "confused"
+  },
+  {
+   "scene": "prompt",
+   "text": "So add this line at the end. Before you answer, ask me three questions.",
+   "label": "ADD THIS LINE",
+   "lines": [
+    "Plan a birthday party for my sister.",
+    "Before you answer, ask me 3 questions",
+    "that will help you give the best answer."
+   ]
+  },
+  {
+   "scene": "chat",
+   "text": "Now it asks about the *budget*, the guests, and the place, before it plans anything.",
+   "label": "THE RESULT",
+   "user": "Plan a birthday party. Ask me 3 questions first.",
+   "ai": "Sure! 1) What is your budget? 2) How many guests? 3) At home or outside?"
+  },
+  {
+   "scene": "robot",
+   "text": "Answer them, and you get a plan made for *you*.",
+   "say": "Better questions = *better answers*",
+   "pose": "cheer",
+   "mood": "happy",
+   "icon": "chat"
+  },
+  {
+   "scene": "cta",
+   "text": "Follow Learn AI for a new AI trick every day.",
+   "l1": "FOLLOW FOR DAILY",
+   "l2": "AI TRICKS"
+  }
+ ]
+}

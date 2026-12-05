@@ -1,0 +1,61 @@
+{
+ "title": "AI Can Be Confidently Wrong. Do This. #shorts",
+ "description": "AI chatbots sometimes make up facts and sound sure about them. Ask for sources, check numbers and names, and cross-check anything important.\n\nFollow Learn AI for one new AI trick every day.\n\n#ai #chatgpt #aitools #learnai #shorts",
+ "tags": [
+  "ai",
+  "chatgpt",
+  "ai tools",
+  "learn ai"
+ ],
+ "voice": "af_heart",
+ "speed": 1.05,
+ "seed": 3,
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "AI can be *confidently* wrong. Here is how to catch it.",
+   "big": "AI CAN LIE TO YOU",
+   "sub": "How to *catch* the mistakes",
+   "icons": [
+    "cross",
+    "search",
+    "brain",
+    "doc",
+    "bolt",
+    "lock"
+   ]
+  },
+  {
+   "scene": "robot",
+   "text": "Chatbots predict words. Sometimes they make up a fact, and still sound *very sure*.",
+   "say": "I sound sure... but I can be *wrong*",
+   "pose": "shrug",
+   "mood": "think",
+   "icon": "search"
+  },
+  {
+   "scene": "steps",
+   "text": "So do three things. Ask for *sources*. Double check names and numbers. Cross check anything important.",
+   "title": "CHECK LIKE THIS",
+   "items": [
+    "Ask: what is your source?",
+    "Double-check names, dates, numbers",
+    "Cross-check on a trusted site"
+   ]
+  },
+  {
+   "scene": "compare",
+   "text": "Use AI to *start* your work, not to finish it without checking.",
+   "badLabel": "DON'T",
+   "bad": "Trust every answer for exams, health or money.",
+   "goodLabel": "DO THIS",
+   "good": "Use AI for a first draft, then verify the facts."
+  },
+  {
+   "scene": "cta",
+   "text": "Follow Learn AI to use AI the *smart* way.",
+   "l1": "FOLLOW TO USE AI",
+   "l2": "THE SMART WAY"
+  }
+ ]
+}

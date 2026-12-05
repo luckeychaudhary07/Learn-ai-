@@ -1,0 +1,70 @@
+{
+ "title": "Summarize Any Long PDF With AI in Seconds #shorts",
+ "description": "Long PDF, no time? Upload it to an AI chat and ask for a summary in bullet points, then ask follow-up questions. Always check important facts in the original.\n\nFollow Learn AI for one new AI trick every day.\n\n#ai #chatgpt #aitools #learnai #shorts",
+ "tags": [
+  "ai",
+  "chatgpt",
+  "ai tools",
+  "learn ai"
+ ],
+ "voice": "af_heart",
+ "speed": 1.05,
+ "seed": 2,
+ "lines": [
+  {
+   "scene": "hook",
+   "text": "Fifty page PDF? Read it in *one minute*.",
+   "big": "50 PAGES IN 1 MINUTE",
+   "sub": "The *AI summary* method",
+   "icons": [
+    "doc",
+    "clock",
+    "bolt",
+    "search",
+    "spark",
+    "brain"
+   ]
+  },
+  {
+   "scene": "steps",
+   "text": "Upload the file to an AI chat. Ask for a short summary. Then ask *questions* about it.",
+   "title": "3 STEPS",
+   "items": [
+    "Upload the PDF to an AI chat",
+    "Ask for a 5-point summary",
+    "Ask follow-up questions"
+   ]
+  },
+  {
+   "scene": "prompt",
+   "text": "Use this prompt. Summarize this in five bullet points, in *simple* words.",
+   "label": "COPY THIS PROMPT",
+   "lines": [
+    "Summarize this document",
+    "in 5 bullet points,",
+    "in simple words a student can understand."
+   ]
+  },
+  {
+   "scene": "chat",
+   "text": "Then ask things like, what are the *key numbers* in this report?",
+   "label": "FOLLOW UP",
+   "user": "What are the key numbers in this report?",
+   "ai": "Here are the 4 main figures, with the page where each one appears..."
+  },
+  {
+   "scene": "compare",
+   "text": "But never copy it *blindly*. Check important facts in the original file.",
+   "badLabel": "RISKY",
+   "bad": "Copying the summary straight into your assignment.",
+   "goodLabel": "SMART",
+   "good": "Check key facts and numbers in the original PDF."
+  },
+  {
+   "scene": "cta",
+   "text": "Follow Learn AI for more study hacks with AI.",
+   "l1": "FOLLOW FOR DAILY",
+   "l2": "AI STUDY HACKS"
+  }
+ ]
+}
