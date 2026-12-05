@@ -1,4 +1,4 @@
-"""Daily job: take the next unposted script from content/queue, make the Short, schedule it on Buffer.
+"""Daily job: take today's script from content/daily (else content/queue), make the Short, schedule it on Buffer.
 Without BUFFER_API_KEY it only builds the video (dry run)."""
 import json, os, sys, datetime as dt
 from pathlib import Path
@@ -20,6 +20,10 @@ if os.environ.get('ANTHROPIC_API_KEY'):
         spec_path = write([p['title'] for p in posted])
     except Exception as e:
         print(f'::warning::Auto-writing failed ({e}); falling back to the queue.')
+if spec_path is None:  # scripts written each day by the scheduled Claude task: newest unposted first
+    fresh = sorted(p for p in (ROOT / 'content/daily').glob('*.json') if p.name not in done)
+    if fresh:
+        spec_path = fresh[-1]; log('today\'s script:', spec_path.name)
 if spec_path is None:
     queue = sorted(p for p in (ROOT / 'content/queue').glob('*.json') if p.name not in done)
     if not queue:
