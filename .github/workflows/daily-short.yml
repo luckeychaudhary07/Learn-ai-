@@ -65,7 +65,7 @@ jobs:
           if-no-files-found: ignore
 
       - name: Save posting log
-        if: success()
+        if: success() && hashFiles('content/posted.json') != ''
         run: |
           git config user.name "learn-ai-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
