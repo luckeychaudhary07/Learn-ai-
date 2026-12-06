@@ -1,0 +1,17 @@
+{
+ "title": "Alibaba's New Open AI Model Qwen4 Just Dropped #shorts",
+ "description": "Alibaba released Qwen4-35B-A3B on December 4, an open-weights AI model that understands text, images and video. Only 3B of its 35B parameters are active at once, and developers can run it with tools like Ollama.\n\nFollow Learn AI for daily AI news, explained simply.\n\n#ai #ainews #qwen #opensource #learnai",
+ "tags": ["ai news", "qwen", "alibaba", "open source ai", "open weights", "learn ai"],
+ "voice": "af_heart",
+ "speed": 1.05,
+ "seed": 4,
+ "lines": [
+  {"scene": "hook", "text": "A big *open* AI model just dropped.", "big": "NEW OPEN AI MODEL", "sub": "*Qwen4* is here", "icons": ["brain", "bolt", "chat", "image", "video", "spark"]},
+  {"scene": "robot", "text": "Alibaba released *Qwen four* on December fourth.", "say": "Alibaba just released *Qwen4*", "pose": "point", "mood": "happy", "icon": "rocket"},
+  {"scene": "stat", "text": "It has thirty five billion parameters, but only *three billion* are active at once.", "num": 3, "suffix": "B", "label": "ACTIVE OF 35B PARAMETERS"},
+  {"scene": "tools", "text": "It understands text, images and *video*.", "title": "IT UNDERSTANDS", "items": [{"name": "Text", "icon": "doc"}, {"name": "Images", "icon": "image"}, {"name": "Video", "icon": "video"}]},
+  {"scene": "steps", "text": "Open weights means you can download it and run it with tools like *Ollama*.", "title": "OPEN WEIGHTS", "items": ["Download the model", "Run it with Ollama", "Build your own apps"]},
+  {"scene": "robot", "text": "Strong AI is getting easier to *own*, not just rent.", "say": "Strong AI you can *own*", "pose": "cheer", "mood": "happy", "icon": "bulb"},
+  {"scene": "cta", "text": "Follow Learn AI for daily AI news.", "l1": "FOLLOW FOR DAILY", "l2": "AI NEWS"}
+ ]
+}
