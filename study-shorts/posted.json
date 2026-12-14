@@ -1,1 +1,30 @@
-[]
+[
+ {
+  "date": "2026-12-14",
+  "title": "Khoon Kaise Jamta Hai",
+  "look": "softpop",
+  "file": "videos/2026-12-14/1-khoon-kaise-jamta-hai.mp4",
+  "youtube": "6b1f9481cc218f1d97f192a3",
+  "instagram": "6b1f94815764005428c546f2",
+  "dueAt": "2026-12-14T14:00:00+05:30"
+ },
+ {
+  "date": "2026-12-14",
+  "title": "Matter Kya Hai",
+  "look": "pastel",
+  "file": "videos/2026-12-14/2-matter-kya-hai.mp4",
+  "youtube": "6b1f9482cc218f1d97f1930d",
+  "instagram": "6b1f9482bee0e9daae29f5e2",
+  "dueAt": "2026-12-14T14:01:00+05:30"
+ },
+ {
+  "date": "2026-12-14",
+  "title": "Pomodoro Trick",
+  "look": "comic",
+  "file": "videos/2026-12-14/3-pomodoro-trick.mp4",
+  "youtube": null,
+  "instagram": "6b1f94834e5641fbcc0d085b",
+  "dueAt": "2026-12-14T14:02:00+05:30",
+  "note": "YouTube daily limit (2) reached"
+ }
+]
