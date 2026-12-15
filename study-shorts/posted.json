@@ -26,5 +26,33 @@
   "instagram": "6b1f94834e5641fbcc0d085b",
   "dueAt": "2026-12-14T14:02:00+05:30",
   "note": "YouTube daily limit (2) reached"
+ },
+ {
+  "date": "2026-12-15",
+  "title": "Electric Motor Kaise Ghoomti Hai",
+  "look": "desi",
+  "file": "videos/2026-12-15/1-electric-motor.mp4",
+  "youtube": "6b20e53da5cb3e7f610c5107",
+  "instagram": "6b20e53c80293ebbbd3ea2a2",
+  "dueAt": "2026-12-15T14:00:00+05:30"
+ },
+ {
+  "date": "2026-12-15",
+  "title": "Tenses Ek Trick Se",
+  "look": "storybook",
+  "file": "videos/2026-12-15/2-tenses-trick.mp4",
+  "youtube": null,
+  "instagram": "6b20e53c80293ebbbd3ea2a3",
+  "dueAt": "2026-12-15T14:01:00+05:30",
+  "note": "Buffer refused YouTube: daily limit now 1"
+ },
+ {
+  "date": "2026-12-15",
+  "title": "Feynman Trick",
+  "look": "goldenfilm",
+  "file": "videos/2026-12-15/3-feynman-trick.mp4",
+  "youtube": null,
+  "instagram": "6b20e53db81aed2a3463bc06",
+  "dueAt": "2026-12-15T14:02:00+05:30"
  }
 ]
