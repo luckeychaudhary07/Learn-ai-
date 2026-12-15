@@ -1,0 +1,10 @@
+Pankha, mixer, toy car, ye sab ghoomte kaise hain?
+Agle 40 second mein iska raaz samajh lo.
+Sabke andar hota hai ek *electric motor*.
+Ismein do cheezein hain, ek *magnet*, aur taar ki ek *coil*.
+Jab coil mein *current* behta hai, to magnet use *dhakka* deta hai.
+Coil ki ek side upar jaati hai, doosri neeche, aur coil *ghoom* jaati hai!
+Har aadhe chakkar par *commutator* current ki disha palat deta hai,
+isliye coil rukti nahi, bas ghoomti rehti hai.
+Trick yaad rakho, *magnet plus current, barabar ghoomna!*
+Comment mein batao, aapke ghar mein kitni motor hain?
