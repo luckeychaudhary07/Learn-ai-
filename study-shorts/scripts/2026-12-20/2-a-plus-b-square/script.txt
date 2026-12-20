@@ -1,0 +1,11 @@
+A plus b ka square, sirf a square plus b square kyun nahi hota?
+Agle 40 second mein ek square se iska raaz dekho.
+Ek bada square banao, jiski har side hai *a plus b*.
+Iska area hoga *a plus b ka square*.
+Ab isko kaato, ek kone mein bana *a square*.
+Doosre kone mein bana chhota sa *b square*.
+Aur bache do rectangle, har ek ka area *a b*.
+Sab jodo, a square, plus b square, plus *do a b*.
+Yahi hai formula, koi ratta nahi, bas area!
+Trick yaad rakho, *pehla square, doosra square, beech mein do guna!*
+Comment mein batao, a minus b ka square kya hoga?
