@@ -17,7 +17,7 @@ Sources: learningscientists.org six strategies (spaced practice, retrieval pract
 
 ## Language and screen
 - Spoken and on screen: simple Hindi in Devanagari, short sentences, "तुम". Common exam words may stay as they are said in coaching (ट्रिक, विकल्प, कमेंट).
-- English only for English-grammar sentences, full forms, symbols and standard short forms (CP, SP, %, MLA).
+- English words where they are needed (owner, 2026-12-21: "जहाँ ज़रूरी हो वहाँ इंग्लिश शब्द भी यूज़ कर लेना"): exam terms students meet in English (Cost Price, Selling Price, Profit, Discount, Blood Relation, Coding-Decoding, Error Spotting, Article), English-grammar sentences, full forms, symbols and short forms (CP, SP, %, MLA). Say the term the way coaching teachers say it, and on screen show the Hindi term with the English one beside it, e.g. "क्रय मूल्य (Cost Price)". The base language stays simple Hindi; do not switch whole sentences to English except in English lessons.
 - Full Hindi captions come automatically (director-hi.js). Key words also appear big with `kw`, `tag`, `stampT`. Keep scene content between y -80 and y 1040; captions live at y about 1180.
 
 ## PYQ and fact rules (never break)

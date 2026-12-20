@@ -7,7 +7,7 @@ The owner is Luckey. Any message to him must be short, plain Hindi (Devanagari).
 ## What we make
 - Hindi-medium exam prep for Air Force Agniveer Vayu, UP Police Constable, UP SI, UPSSSC Lekhpal and similar exams: maths (प्रतिशत, लाभ-हानि ...), reasoning (रक्त संबंध, कोडिंग ...), GK (इतिहास, भूगोल, राजव्यवस्था, विज्ञान, स्टैटिक जीके), करंट अफेयर्स, English (Agniveer), सामान्य हिंदी.
 - Every topic is a SERIES of up to 6 parts (भाग 1, 2, ...). Daily 3 episodes from 3 DIFFERENT subjects, never two parts of one series on one day. Each part ends with a cliffhanger for the next part. No follow/subscribe requests.
-- 70-90 s each (never over 90 s), 9:16, pure Hindi voice (Speko), FULL Hindi captions + big Hindi key words. Teaching method, PYQ rules and length: **TEACHING.md (read it every run)**.
+- 70-90 s each (never over 90 s), 9:16, Hindi voice (Speko), FULL Hindi captions + big Hindi key words; English words where needed (exam terms like Cost Price, Profit, Error Spotting; full forms; short forms), shown next to the Hindi term. Teaching method, PYQ rules and length: **TEACHING.md (read it every run)**.
 - Made with the story-cinema skill (anthropic-skills:story-cinema) made Hindi-ready by engine/setup-hi.sh. If the skill cannot be loaded, tell the owner instead of using another style.
 
 ## Fixed facts
