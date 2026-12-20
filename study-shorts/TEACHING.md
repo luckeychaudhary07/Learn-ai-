@@ -29,4 +29,4 @@ Sources: learningscientists.org six strategies (spaced practice, retrieval pract
 ## Shape and length
 - 70-90 s (hard limit 90 s), 20-26 script lines, about 200-240 Hindi words, one spoken phrase per line, `*word*` for coloured key words, `(2.5)` for a thinking pause.
 - A new picture every 3-5 s; something always moves; family trees, number lines, maps, tables and option grids drawn with edu-hi.js helpers.
-- Reference episode: scripts/2026-12-21/1-rakt-sambandh-1/ (script.txt + story.js).
+- Reference episode: scripts/2026-12-21/1-rakt-sambandh-1/ (script.txt + story.js). The owner watched it and approved it (2026-12-21: "बहुत पसंद आया, ऐसे ही बनाना"): keep this structure, look of the screens, caption style and teaching flow for every episode.
