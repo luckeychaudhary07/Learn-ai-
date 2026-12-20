@@ -1,67 +1,43 @@
-# Daily run: 3 study shorts at 2:00 PM IST (The Wheels of Creativity)
+# Daily run: 3 Hindi exam-prep episodes at 2:00 PM IST (The Wheels of Creativity)
+
+NEW FORMAT from 2026-12-21 (owner's order). The old board-student Hinglish shorts and topics.json are retired; do not use them.
 
 The owner is Luckey. Any message to him must be short, plain Hindi (Devanagari). Use today's date in Asia/Kolkata. Everything must be scheduled before 14:00 IST.
 
+## What we make
+- Hindi-medium exam prep for Air Force Agniveer Vayu, UP Police Constable, UP SI, UPSSSC Lekhpal and similar exams: maths (प्रतिशत, लाभ-हानि ...), reasoning (रक्त संबंध, कोडिंग ...), GK (इतिहास, भूगोल, राजव्यवस्था, विज्ञान, स्टैटिक जीके), करंट अफेयर्स, English (Agniveer), सामान्य हिंदी.
+- Every topic is a SERIES of up to 6 parts (भाग 1, 2, ...). Daily 3 episodes from 3 DIFFERENT subjects, never two parts of one series on one day. Each part ends with a cliffhanger for the next part. No follow/subscribe requests.
+- 70-90 s each (never over 90 s), 9:16, pure Hindi voice (Speko), FULL Hindi captions + big Hindi key words. Teaching method, PYQ rules and length: **TEACHING.md (read it every run)**.
+- Made with the story-cinema skill (anthropic-skills:story-cinema) made Hindi-ready by engine/setup-hi.sh. If the skill cannot be loaded, tell the owner instead of using another style.
+
 ## Fixed facts
-- Buffer organization: `6b130227ac328e2006711183`
-  - Instagram channel: `6b1f8d57ce80d47a49ab225e` (thewheelsofcreativity)
-  - YouTube channel: `6b1f8da9ce80d47a49ab2517` (Wheels Of Creativity)
-  - Never post to `6b15ceed5ead0a865d38b127` (Something Mysterious), which belongs to a different automation.
-- Buffer allows at most **2 YouTube posts per day** on this channel, and the organization can hold at most 10 scheduled posts in total, shared with the other automation. Each day:
-  - **Instagram** gets all 3 videos.
-  - **YouTube** gets videos 1 and 2 only, the two academic topics.
-- Voice: Speko `audio.synthesize`, Hindi, using this body: `{"text": <Devanagari line>, "intent": {"language": "hi", "region": "IN"}, "voice": "cb9c954d-bcaa-43ed-82bf-aeb5e88a3cb5", "constraints": {"allowedProviders": {"tts": ["cartesia"]}}}`. It costs about $0.04 per video.
-- Network: the shell **cannot** reach `storage.googleapis.com` (Speko links) or `uploads.buffer.com` (Buffer PUT). Do not try them. Speko saves each clip to `/tmp/claude-tool-results/<session>/mcp-Speko-blob-<time>-*.wav`. Buffer gets each video from a **raw GitHub URL pinned to the full commit SHA**. The `main/...` raw URL returns 404 for several minutes after a push.
+- Buffer organization `6b130227ac328e2006711183`: Instagram `6b1f8d57ce80d47a49ab225e` (thewheelsofcreativity), YouTube `6b1f8da9ce80d47a49ab2517` (Wheels Of Creativity). NEVER post to `6b15ceed5ead0a865d38b127` (Something Mysterious) and never touch the other automation's files, posts, Zapier or Metricool.
+- Instagram gets all 3 (reels 14:00, 14:01, 14:02). YouTube: try all 3 (Shorts 14:00, 14:01, 14:02). On Buffer's Free plan only 1 YouTube post per channel per 24 h goes through; if Buffer refuses one for the limit, skip it, log it, and tell the owner (a paid Buffer plan raises the limit).
+- Voice: Speko `audio_synthesize`, body `{"text": <Devanagari line without *>, "intent": {"language": "hi", "region": "IN"}, "voice": "cb9c954d-bcaa-43ed-82bf-aeb5e88a3cb5", "constraints": {"allowedProviders": {"tts": ["cartesia"]}}}`. About $0.06 per episode.
+- Network: the shell cannot reach Speko download links or uploads.buffer.com. Speko clips land as `mcp-Speko-blob-<ms>-*.wav` in the harness tool-results folder; `engine/clips.sh N` prints the newest N in order. Buffer takes videos from raw GitHub URLs pinned to the full commit SHA.
 
 ## Steps
-1. **Repo.** Attach `luckeychaudhary07/Learn-ai-` with push access (`add_repo`), clone it exactly as the tool says, and register it. Work in `study-shorts/`.
-2. **Topics.** Read `topics.json`. Pick the first 3 entries with `"done": null`:
-   - Videos 1 and 2 must be academic (phy / chem / bio / math / eng / hist).
-   - Video 3 should be `tips` when one is available.
-   - If fewer than 6 entries are undone, first append 40 new topics (class 6–12 board level, all subjects plus study tips), with no repeats.
-   - If a fact is uncertain, check it on the web.
-3. **Scripts.** For each video, write `script.txt`: Roman Hinglish, **9–11 lines**, 95–115 words, one spoken phrase per line. `*word*` marks a key word.
-   - Line 1 is a hook question.
-   - Line 2 is the promise: "...40 second mein...".
-   - Then the explanation, simple enough for a 10-year-old.
-   - Then a memory trick line.
-   - The last line is "Comment mein batao, ...?" with a question.
-   - Also write the same lines in Devanagari for the voice; English terms may be spelt in Devanagari or kept Latin, such as "विटामिन K".
-   - `at()` cues match the Roman words.
-   - Target length is 38–45 s.
-4. **Voice.** Make one Speko call per line, in order, and send the calls for a whole video in one parallel block. Then run:
-   ```
-   ls /tmp/claude-tool-results/*/mcp-Speko-blob-*.wav | sort   # take the newest N, in order
-   python3 study-shorts/engine/vo.py <workdir> <clip1> ... <clipN>
-   ```
-   This writes `vo.wav` and `words.json` and prints the start time of each line. Check one clip with `audio.transcribe` (language `hi`).
-5. **Animation.** Load the skill `anthropic-skills:story-cinema` and read its SKILL.md and `examples/demo.js`.
-   - Copy the skill folder to `/home/claude/w/sk`, then copy `study-shorts/engine/director-nocap.js` over `sk/assets/director.js`. This turns captions off; the owner wants **no captions**.
-   - Write `story.js` in the style of `study-shorts/scripts/2026-12-14/*/story.js`, using the helpers in `engine/edu.js`. Draw new props in `story.js` when a topic needs them.
-   - Each shot must show the idea as a picture, with big keywords (`kw`, `tag`, `stampT`) appearing on the spoken word. Show a new picture every 2–5 s and keep something moving at all times.
-   - Use a cartoon student (`cast`) for the hook and the final comment shot.
-   - Use a different look for each of the 3 videos, and none of yesterday's looks (they are listed in `posted.json`). Choose from desi, storybook, softpop, goldenfilm, comic, pastel.
-   - Commands:
-     ```
-     SK=/home/claude/w/sk bash study-shorts/engine/mk.sh <workdir> "<Title>" <look>   # must print NO ERRORS
-     python3 $SK/scripts/page.py shots <workdir>/page.html s.jpg 5 <~15 times>          # Read it, fix overlaps/cut-offs, repeat
-     python3 $SK/scripts/page.py render page.html v.mp4 ; python3 $SK/scripts/page.py fx page.html fx.wav ; bash $SK/scripts/mix.sh v.mp4 fx.wav final.mp4 vo.wav
-     ```
-     Run the render in the background with nohup and poll it. Each video takes about 1–2 minutes.
-   - Verify each video with ffprobe: 1080x1920, length 33–46 s.
-6. **Publish files.** Copy each video to `study-shorts/videos/<date>/<n>-<slug>.mp4`, and its `script.txt` and `story.js` to `study-shorts/scripts/<date>/<n>-<slug>/`.
-   - Commit, then push with `git -c push.negotiate=true push origin HEAD:main`.
-   - `SHA=$(git rev-parse HEAD)`.
-   - Check that `https://raw.githubusercontent.com/luckeychaudhary07/Learn-ai-/$SHA/study-shorts/videos/<date>/<file>` returns HTTP 200.
-7. **Buffer.** For each video, call `upload_asset` with that URL and `name`.
-   - Instagram, 3 posts: `create_post` with `schedulingType automatic`, `mode customScheduled`, `dueAt` `<date>T14:00:00+05:30`, `14:01`, `14:02`, and `metadata.instagram {type: "reel", shouldShareToFeed: true}`.
-   - YouTube, videos 1 and 2 only, at 14:00 and 14:01: `metadata.youtube {type: "short", title: "<Hinglish hook title> | <Subject> #shorts", categoryId: "27", madeForKids: false, privacy: "public"}`.
-   - Caption text: the hook line, 3–5 short lines summing up the idea, "💬 Comment mein batao ...?", then hashtags (subject, class, #cbse #upboard #icse, #shorts on YouTube, #reels on Instagram).
-   - If it is already past 13:55, use now + 10 min.
-   - If Buffer refuses a post because of a limit, skip it and tell the owner.
-   - Never delete or rename a video that a scheduled post uses.
-8. **Log.**
-   - Set `"done": "<date>"` on the 3 topics in `topics.json`.
-   - Append to `posted.json` (date, title, look, video file, Buffer post ids, dueAt).
-   - Commit and push.
-9. **Report.** Finish with a `SendUserMessage` to the owner in Hindi: the 3 topics, which platforms each went to, the posting times, any problem, and the Speko balance (`credits.balance.get`). If a video fails, still schedule the others.
+1. **Repo.** Attach `luckeychaudhary07/Learn-ai-` with push access (`add_repo`), clone it as the tool says, register it, `git pull`. Work in `study-shorts/`.
+2. **Plan today.** Read `series.json` and `TEACHING.md`.
+   - For each group A (गणित/रीज़निंग, slot 14:00), B (जीके/करंट अफेयर्स, 14:01), C (English/सामान्य हिंदी, 14:02): series = `rotation[g].rot[rotation[g].next % len]`; the episode is that series' first part whose status is not `posted` (B3 current affairs = a new standalone issue).
+   - A part with status `ready` and a `file` is already made: just schedule it.
+   - If a series has no parts left, first write the next series for that group from `backlog` (5-6 parts with titles, plans, cliffhanger idea, look not used by the other active series), add it to `series` and `rot` in place of the finished one, commit, then use its part 1.
+   - Research with WebSearch / the web-fetch agent: facts, and a REAL PYQ for the topic (TEACHING.md rules). Save each PYQ's exam, detail, answer and source URL into the part in series.json. Solve every question yourself.
+3. **Script** (per episode, in a work dir like `/home/claude/w/e1`): `script.txt` in Devanagari, one phrase per line, `*word*` key words, `(2.5)` pause lines, structure from TEACHING.md, 70-90 s. Parts 2+ begin with the previous part's practice answer (`practice_answer` in series.json) and a one-line recap. Save this part's practice answer into series.json.
+4. **Voice.** One Speko call per spoken line (not pause lines), all calls of one episode in one parallel block, text without `*`. Then `python3 engine/vo.py <workdir> $(bash engine/clips.sh <number of spoken lines>)` → vo.wav + words.json; it prints line times and D. If D > 90, shorten lines and redo. Check one clip with `audio_transcribe` (language `hi`).
+5. **Animation.**
+   - Load the skill `anthropic-skills:story-cinema` (read its SKILL.md and examples/demo.js), then `SK=/home/claude/w/sk bash engine/setup-hi.sh <skill base dir>` (Devanagari font, Hindi cues, Hindi captions).
+   - Write `story.js` like `scripts/2026-12-21/1-rakt-sambandh-1/story.js`: cues with `at('हिंदी शब्द', a)`, helpers from engine/edu.js + engine/edu-hi.js (qCard, optGrid, countdown, pyq, node/link family trees, steps, paper, nextCard, withHUD('<सीरीज़> • भाग N')). Draw new props when a topic needs them (maps, number lines, tables). Use cast() characters for people. Keep content between y -80 and 1040 (captions at ~1180).
+   - Each series keeps its own `look` from series.json, so the 3 daily videos differ.
+   - `SK=/home/claude/w/sk bash engine/mk-hi.sh <workdir> "<ASCII title>" <look>` must print NO ERRORS (keep the same title and look on every rebuild).
+   - `python3 $SK/scripts/page.py shots <workdir>/page.html s.jpg 4 <~12 times>`; LOOK at it with the Read tool; fix overlaps, cut-offs, unreadable text, empty frames; repeat.
+   - Render in the background and poll: `python3 $SK/scripts/page.py render page.html v.mp4 && python3 $SK/scripts/page.py fx page.html fx.wav && bash $SK/scripts/mix.sh v.mp4 fx.wav final.mp4 vo.wav` (about 3 min for 85 s).
+   - ffprobe: 1080x1920, 60-90 s.
+6. **Publish files.** `videos/<date>/<n>-<slug>.mp4`; `scripts/<date>/<n>-<slug>/` gets script.txt and story.js. Commit, `git -c push.negotiate=true push origin HEAD:main`, `SHA=$(git rev-parse HEAD)`, check `https://raw.githubusercontent.com/luckeychaudhary07/Learn-ai-/$SHA/study-shorts/videos/<date>/<file>` returns 200.
+7. **Buffer.** `upload_asset` for each URL, then:
+   - Instagram: `create_post` schedulingType automatic, mode customScheduled, dueAt `<date>T14:00:00+05:30` / 14:01 / 14:02, `metadata.instagram {type: "reel", shouldShareToFeed: true}`.
+   - YouTube, same times: `metadata.youtube {type: "short", title: "<सीरीज़> भाग N: <hook> | <परीक्षा> #shorts" (max 100 chars), categoryId: "27", madeForKids: false, privacy: "public"}`.
+   - Caption (Hindi): the hook question, 3-5 short lines of what is taught (with the PYQ source exam if verified), "💬 जवाब कमेंट में लिखो: <practice question>", "⏭️ अगला भाग: <teaser>", hashtags (#uppolice #upsi #agniveervayu #lekhpal #<subject> #hindimedium #reels on Instagram, #shorts on YouTube). No follow/subscribe line.
+   - If it is already past 13:55, use now + 10 min. If Buffer refuses a post for a limit, skip it and tell the owner. Never delete or rename a video a scheduled post uses.
+8. **Log.** In series.json set each part's `status: "posted"`, `file`, `date`, `pyq`, `practice_answer`; advance each group's `rotation.next` by 1 (and `current_affairs_issue` if used). Append to posted.json (date, series, part, title, look, file, Buffer post ids or null with a note, dueAt). Commit and push.
+9. **Report.** End with a `SendUserMessage` to the owner in Hindi: the 3 episodes (सीरीज़, भाग, विषय), where and when each was scheduled, any problem (e.g. YouTube limit), what comes in the next parts, and the Speko balance (`credits_balance_get`). If one video fails, still schedule the others.
