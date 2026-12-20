@@ -82,5 +82,33 @@
   "youtube": null,
   "instagram": "6b22370f1052e0dcc4231e59",
   "dueAt": "2026-12-16T14:02:00+05:30"
+ },
+ {
+  "date": "2026-12-20",
+  "title": "Gati Ke 3 Prakar",
+  "look": "desi",
+  "file": "videos/2026-12-20/1-gati-ke-prakar.mp4",
+  "youtube": "6b277dec425e7504c4898b96",
+  "instagram": "6b277deb544619e160ed1cd9",
+  "dueAt": "2026-12-20T14:00:00+05:30"
+ },
+ {
+  "date": "2026-12-20",
+  "title": "(a+b)² Formula Ka Raaz",
+  "look": "storybook",
+  "file": "videos/2026-12-20/2-a-plus-b-square.mp4",
+  "youtube": null,
+  "instagram": "6b277debc7a6e541bd18f44b",
+  "dueAt": "2026-12-20T14:01:00+05:30",
+  "note": "Buffer refused YouTube: daily limit 1"
+ },
+ {
+  "date": "2026-12-20",
+  "title": "Ek Teen Saat Trick (Spaced Repetition)",
+  "look": "goldenfilm",
+  "file": "videos/2026-12-20/3-ek-teen-saat.mp4",
+  "youtube": null,
+  "instagram": "6b277dec425e7504c4898b94",
+  "dueAt": "2026-12-20T14:02:00+05:30"
  }
 ]
