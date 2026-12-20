@@ -17,11 +17,13 @@ Sources: learningscientists.org six strategies (spaced practice, retrieval pract
 
 ## Language and screen
 - Spoken and on screen: simple Hindi in Devanagari, short sentences, "तुम". Common exam words may stay as they are said in coaching (ट्रिक, विकल्प, कमेंट).
-- English words where they help (owner, 2026-12-21): "जहाँ ज़रूरी हो वहाँ इंग्लिश शब्द भी यूज़ कर लेना" and "फुल फॉर्म इंग्लिश में अच्छी समझ में आती हैं; टेक्निकल वर्ड इंग्लिश में लिख दो; जहाँ तुमको लगे कि इंग्लिश में समझाना या लिखना सही रहेगा, उस हिसाब से".
-  - Full forms: always in English on screen (e.g. PYQ = Previous Year Question, SSC = Staff Selection Commission, IAF = Indian Air Force), spoken in English too.
-  - Technical words: write them in English (Cost Price, Selling Price, Profit, Discount, Blood Relation, Coding-Decoding, Error Spotting, Article, Delta, Tributary); add the Hindi term beside it when students also see that Hindi term in the Hindi paper, e.g. "क्रय मूल्य (Cost Price)".
-  - Use your judgment: wherever English explains or reads better (how the term appears in the exam or in common coaching), use English. English-grammar lessons keep their example sentences in English.
-  - The explanation itself stays simple spoken Hindi; do not switch whole sentences to English except in English lessons.
+- SPEAKING is always Hindi. Never expand or translate things into English speech (do NOT say "PYQ यानी Previous Year Question").
+- WRITING on screen (captions, key words, cards) may use English letters where the thing is naturally English (owner, 2026-12-21, clarified):
+  - Abbreviations and full-form questions: if a question asks "बीएड की फुल फॉर्म क्या है?", write **B.Ed** (and the answer Bachelor of Education) in English, not बीएड in Devanagari.
+  - Scientific and technical names: "Mitochondria क्या है?" → write **Mitochondria** in English; the same for DNA, Cost Price, Error Spotting and similar terms when that is how students see them.
+  - English lessons: the words and sentences being taught are written in English, but the explanation is spoken in Hindi.
+  - Use your judgment for anything else where English writing reads better; everything else stays Devanagari.
+- How: in script.txt write `[Shown|बोला]`, e.g. `*[B.Ed|बीएड]*`, `[Mitochondria|माइटोकॉन्ड्रिया]`. Captions show the first part, the Hindi voice says the second (engine/tts_lines.py makes the Speko texts; vo.py makes the captions).
 - Full Hindi captions come automatically (director-hi.js). Key words also appear big with `kw`, `tag`, `stampT`. Keep scene content between y -80 and y 1040; captions live at y about 1180.
 
 ## PYQ and fact rules (never break)

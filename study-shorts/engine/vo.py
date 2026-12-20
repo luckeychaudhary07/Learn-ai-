@@ -1,10 +1,11 @@
 #!/usr/bin/env python3
 """vo.py dir clip1.wav clip2.wav ... : trims each clip, joins them, writes dir/vo.wav and dir/words.json
 (cue times from dir/script.txt, one line per clip). A line like (2.5) is a silent pause of that many seconds
-and takes no clip. Works for Roman or Devanagari scripts."""
+and takes no clip. [Shown|बोला] = captions show "Shown" (e.g. English B.Ed, Mitochondria), the voice says "बोला";
+make the Speko texts with tts_lines.py. Works for Roman or Devanagari scripts."""
 import sys,re,json,subprocess,numpy as np
 d,*clips=sys.argv[1:];sr=24000
-L=[l.strip() for l in open(d+'/script.txt',encoding='utf8') if l.strip()]
+L=[re.sub(r'\[([^|\]]+)\|[^\]]+\]',r'\1',l.strip()) for l in open(d+'/script.txt',encoding='utf8') if l.strip()]
 P=re.compile(r'^\((\d+(?:\.\d+)?)\)$')
 spoken=[l for l in L if not P.match(l)];assert len(spoken)==len(clips),(len(spoken),len(clips))
 def load(p): return np.frombuffer(subprocess.run(['ffmpeg','-v','error','-i',p,'-ac','1','-ar',str(sr),'-f','f32le','-'],capture_output=True,check=True).stdout,'float32')
