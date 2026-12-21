@@ -110,5 +110,40 @@
   "youtube": null,
   "instagram": "6b277dec425e7504c4898b94",
   "dueAt": "2026-12-20T14:02:00+05:30"
+ },
+ {
+  "date": "2026-12-21",
+  "series": "A1 रक्त संबंध",
+  "part": 1,
+  "title": "रक्त संबंध भाग 1: पेड़ विधि + काटो ट्रिक",
+  "look": "softpop",
+  "file": "videos/2026-12-21/1-rakt-sambandh-1.mp4",
+  "instagram": "6b28bafaf2c012c1b7a846d7",
+  "youtube": "6b28bafbe5e3a1422b5016ff",
+  "dueAt": "2026-12-21T14:00:00+05:30"
+ },
+ {
+  "date": "2026-12-21",
+  "series": "B1 1857 की क्रांति",
+  "part": 1,
+  "title": "1857 की क्रांति भाग 1: चिंगारी, बैरकपुर से मेरठ तक",
+  "look": "oldphoto",
+  "file": "videos/2026-12-21/2-1857-kranti-1.mp4",
+  "instagram": "6b28bafaf2c012c1b7a846d8",
+  "youtube": null,
+  "note": "Buffer refused YouTube: daily limit 1 (Free plan)",
+  "dueAt": "2026-12-21T14:01:00+05:30"
+ },
+ {
+  "date": "2026-12-21",
+  "series": "C1 English Error Spotting",
+  "part": 1,
+  "title": "Error Spotting भाग 1: A या An",
+  "look": "comic",
+  "file": "videos/2026-12-21/3-a-ya-an-1.mp4",
+  "instagram": "6b28bafa69ca630ae2769387",
+  "youtube": null,
+  "note": "Buffer refused YouTube: daily limit 1 (Free plan)",
+  "dueAt": "2026-12-21T14:02:00+05:30"
  }
 ]

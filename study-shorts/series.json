@@ -6,7 +6,7 @@
     "A1",
     "A2"
    ],
-   "next": 0
+   "next": 1
   },
   "B": {
    "rot": [
@@ -14,14 +14,14 @@
     "B2",
     "B3"
    ],
-   "next": 0
+   "next": 1
   },
   "C": {
    "rot": [
     "C1",
     "C2"
    ],
-   "next": 0
+   "next": 1
   }
  },
  "current_affairs_issue": 0,
@@ -49,8 +49,9 @@
       "source": "https://theexampillar.com/up-police-constable-exam-paper-23-august-2024-first-shift-answer-key/"
      },
      "practice_answer": "बेटा (पिता का इकलौता बेटा = रमेश ख़ुद)",
-     "status": "ready",
-     "file": "videos/2026-12-21/1-rakt-sambandh-1.mp4"
+     "status": "posted",
+     "file": "videos/2026-12-21/1-rakt-sambandh-1.mp4",
+     "date": "2026-12-21"
     },
     {
      "n": 2,
@@ -152,7 +153,21 @@
      "n": 1,
      "title": "चिंगारी: बैरकपुर से मेरठ तक",
      "plan": "कारतूस वाली चिंगारी (एनफ़ील्ड राइफ़ल), मंगल पांडे बैरकपुर 29 मार्च 1857, मेरठ से शुरुआत 10 मई 1857, दिल्ली पहुँचकर बहादुर शाह ज़फ़र को नेता घोषित; राजनीतिक/आर्थिक/सामाजिक कारण संक्षेप में; तारीख़ें वेब से सत्यापित करो; PYQ खोजो.",
-     "status": "todo"
+     "status": "posted",
+     "date": "2026-12-21",
+     "file": "videos/2026-12-21/2-1857-kranti-1.mp4",
+     "pyq": {
+      "exam": "एसएससी एमटीएस 2022",
+      "detail": "16 मई 2023, तीसरी पाली: मेरठ के सिपाही ___ को बहादुर शाह से मिलने लाल किले पहुँचे",
+      "answer": "(D) 11 मई 1857",
+      "source": "https://testbook.com/question-answer/hn/the-sepoys-of-meerut-arrived-at-the-gates-of-red-f--64a29d44f59fdabc2a2af935/amp"
+     },
+     "facts_sources": [
+      "https://testbook.com/question-answer/on-which-date-did-the-cantonment-of-meerut-break-o--666cfff5d1686210e19b32a5",
+      "https://www.adda247.com/question-answer/at-which-place-the-revolt-of-1857-was-started/q.v1.672c2f74-1dfb-48a0-813c-38b4f80f92f0-en"
+     ],
+     "practice": "क्रांति की शुरुआत किस शहर से मानी जाती है, और किस तारीख़ को?",
+     "practice_answer": "मेरठ, 10 मई 1857"
     },
     {
      "n": 2,
@@ -260,7 +275,13 @@
      "n": 1,
      "title": "A या An: आवाज़ वाला नियम",
      "plan": "A/An अक्षर से नहीं, आवाज़ से: an hour, an honest man, a university, a one-rupee coin, an MLA, an MBA, a European; हिंदी में समझाओ, अंग्रेज़ी वाक्य स्क्रीन पर English में; error-spotting PYQ खोजो (Agniveer Vayu English) वरना अभ्यास प्रश्न.",
-     "status": "todo"
+     "status": "posted",
+     "date": "2026-12-21",
+     "file": "videos/2026-12-21/3-a-ya-an-1.mp4",
+     "pyq": null,
+     "question_label": "अभ्यास प्रश्न (सत्यापित PYQ नहीं मिला): He is a honest man and works hard. → (B), an honest man",
+     "practice": "European से पहले A लगेगा या An?",
+     "practice_answer": "A (a European; पहली आवाज़ \"यू\" = य)"
     },
     {
      "n": 2,
