@@ -1,19 +1,21 @@
 # How every episode teaches (The Wheels of Creativity: Hindi exam prep)
 
-Audience: Hindi-medium students preparing for Air Force Agniveer Vayu, UP Police Constable, UP SI, UPSSSC Lekhpal and similar exams (age about 17-28). Owner's goal (2026-12-21): the viewer should feel "I really learned something", so they follow by themselves. Never ask them to follow or subscribe.
+Audience: Hindi-medium students preparing for Air Force Agniveer Vayu, UP Police Constable, UP SI, UPSSSC Lekhpal and similar exams (age about 17-28). Owner's goal (2026-12-21): the viewer should feel "I really learned something", and want the next part.
+
+**LENGTH CHANGE (owner, 2026-12-21, after the first day):** every episode is now SHORT: 40-45 s (aim 40, hard limit 45 s). The 85 s reference episode is too long; keep its look, captions and teaching flow, but teach ONE small idea per part and split a topic into more parts (भाग 1, 2, 3 ...). End every episode with a short follow ask: "अगला भाग देखने के लिए फॉलो कर लो" (one line, last 2-3 s, after the cliffhanger).
 
 ## The method (from research on how the best teachers make things stick)
 Sources: learningscientists.org six strategies (spaced practice, retrieval practice, elaboration, interleaving, concrete examples, dual coding); worked-example effect (Wikipedia: "Worked examples improve learning by reducing cognitive load during skill acquisition").
 
-1. **Open with a real exam question** (first 3 s). Say which exam it came from, but ONLY if verified (see PYQ rules). Let the viewer try: "तीन सेकंड रुककर सोचो" + a `(2.5)` pause line + `countdown()` on screen. Trying first makes the answer stick.
-2. **Name the series and part**: "आज रक्त संबंध का भाग एक है" and promise one clear skill.
-3. **Parts 2+**: first give the answer to the previous part's practice question, then a one-line recap. This links the parts and is retrieval practice.
-4. **Concrete before abstract**: a desi everyday picture (दुकान, परिवार, रेल, खेत) before the rule.
-5. **At most 2-3 rules**, each drawn as a picture while it is spoken (dual coding). Numbered badges.
-6. **Worked example step by step**: every step appears on screen as it is said; then the answer stamp. Say "क्यों" once (elaboration).
-7. **A named trick** ("काटो ट्रिक", "सीढ़ी ट्रिक") the viewer can repeat in one line.
-8. **"अब तुम्हारी बारी"**: one practice question, "जवाब कमेंट में लिखो". The answer comes at the start of the next part.
-9. **Cliffhanger, last 6-8 s**: what the NEXT part will let them do, ideally with its real PYQ ("वो सवाल भी यूपी पुलिस 2024 में आया था"), then "भाग N+1 में मिलते हैं". The final part of a series teases the next series.
+Each episode is 40-45 s, so do these in this order, each in 1-2 short lines:
+1. **Open with a real exam question** (first 3 s). Say which exam it came from, but ONLY if verified (see PYQ rules). Let the viewer try: "दो सेकंड सोचो" + a `(1.5)` pause line + `countdown(..., 2)` on screen.
+2. **Name the series and part** in one line: "रक्त संबंध, भाग एक".
+3. **Parts 2+**: one line with the answer to the previous part's practice question (no long recap).
+4. **ONE rule or idea only**, drawn as a picture while it is spoken (dual coding), with a quick desi example if it fits.
+5. **Quick worked solution** of the opening question in 2-3 steps on screen, then the answer stamp.
+6. **A named trick** in one line ("काटो ट्रिक", "B-M-D ट्रिक").
+7. **"अब तुम्हारी बारी"**: one short practice question, "जवाब कमेंट में". The answer comes at the start of the next part.
+8. **Cliffhanger + follow**, last 5-6 s: one line on what the NEXT part unlocks, then "अगला भाग देखने के लिए फॉलो कर लो". The final part of a series teases the next series.
 
 ## Language and screen
 - Spoken and on screen: simple Hindi in Devanagari, short sentences, "तुम". Common exam words may stay as they are said in coaching (ट्रिक, विकल्प, कमेंट).
@@ -33,6 +35,6 @@ Sources: learningscientists.org six strategies (spaced practice, retrieval pract
 - Current affairs: each item checked with WebSearch on two reliable sources, dated, from the last 7 days.
 
 ## Shape and length
-- 70-90 s (hard limit 90 s), 20-26 script lines, about 200-240 Hindi words, one spoken phrase per line, `*word*` for coloured key words, `(2.5)` for a thinking pause.
+- 40-45 s (hard limit 45 s; if vo.py prints D > 45, cut lines and redo), 10-13 script lines, about 100-120 Hindi words, one spoken phrase per line, `*word*` for coloured key words, `(1.5)` for a thinking pause.
 - A new picture every 3-5 s; something always moves; family trees, number lines, maps, tables and option grids drawn with edu-hi.js helpers.
-- Reference episode: scripts/2026-12-21/1-rakt-sambandh-1/ (script.txt + story.js). The owner watched it and approved it (2026-12-21: "बहुत पसंद आया, ऐसे ही बनाना"): keep this structure, look of the screens, caption style and teaching flow for every episode.
+- Reference episode: scripts/2026-12-21/1-rakt-sambandh-1/ (script.txt + story.js). The owner approved its screens, caption style and teaching flow (2026-12-21), then asked for SHORTER episodes (40-45 s, more parts, follow ask at the end). Keep its look, but use about half its lines and scenes (8-10 scenes).
