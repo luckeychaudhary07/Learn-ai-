@@ -1,40 +1,43 @@
 # How every episode teaches (The Wheels of Creativity: Hindi exam prep)
 
-Audience: Hindi-medium students preparing for Air Force Agniveer Vayu, UP Police Constable, UP SI, UPSSSC Lekhpal and similar exams (age about 17-28). Owner's goal (2026-12-21): the viewer should feel "I really learned something", and want the next part.
+Audience: Hindi-medium students preparing for Air Force Agniveer Vayu, UP Police Constable, UP SI, UPSSSC Lekhpal and similar exams (age about 17-28). Owner's goal (2026-12-21): the viewer should feel "I really learned something", so they follow by themselves. Never ask them to follow or subscribe.
 
-**LENGTH CHANGE (owner, 2026-12-21, after the first day):** every episode is now SHORT: 40-45 s (aim 40, hard limit 45 s). The 85 s reference episode is too long; keep its look, captions and teaching flow, but teach ONE small idea per part and split a topic into more parts (भाग 1, 2, 3 ...). End every episode with a short follow ask: "अगला भाग देखने के लिए फॉलो कर लो" (one line, last 2-3 s, after the cliffhanger).
+**Owner's final order (2026-12-21, evening; replaces the 40-45 s idea, which is cancelled):**
+- Keep the method of the first day's episodes (screens, teaching flow, story-cinema look, voice).
+- Each episode is about **1 minute** (aim 60 s; 50-70 s is fine).
+- **Captions in Hinglish** (Hindi written in Roman letters, e.g. "Aaj *1857 ki kranti* ka bhaag 1 hai"). **The voice explains in Hindi** (Devanagari text to Speko).
+- Every topic is a series: भाग 1, 2, 3 ... Part 1 of a series opens the series by saying what the viewer will learn in it ("इस सीरीज़ में तुम ... सीखोगे"), e.g. English, Geography, History, Reasoning, Maths.
 
 ## The method (from research on how the best teachers make things stick)
 Sources: learningscientists.org six strategies (spaced practice, retrieval practice, elaboration, interleaving, concrete examples, dual coding); worked-example effect (Wikipedia: "Worked examples improve learning by reducing cognitive load during skill acquisition").
 
-Each episode is 40-45 s, so do these in this order, each in 1-2 short lines:
-1. **Open with a real exam question** (first 3 s). Say which exam it came from, but ONLY if verified (see PYQ rules). Let the viewer try: "दो सेकंड सोचो" + a `(1.5)` pause line + `countdown(..., 2)` on screen.
-2. **Name the series and part** in one line: "रक्त संबंध, भाग एक".
-3. **Parts 2+**: one line with the answer to the previous part's practice question (no long recap).
-4. **ONE rule or idea only**, drawn as a picture while it is spoken (dual coding), with a quick desi example if it fits.
-5. **Quick worked solution** of the opening question in 2-3 steps on screen, then the answer stamp.
-6. **A named trick** in one line ("काटो ट्रिक", "B-M-D ट्रिक").
-7. **"अब तुम्हारी बारी"**: one short practice question, "जवाब कमेंट में". The answer comes at the start of the next part.
-8. **Cliffhanger + follow**, last 5-6 s: one line on what the NEXT part unlocks, then "अगला भाग देखने के लिए फॉलो कर लो". The final part of a series teases the next series.
+1. **Open with a real exam question** (first 3 s). Say which exam it came from, but ONLY if verified (see PYQ rules). Let the viewer try: "तीन सेकंड रुककर सोचो" + a `(2.5)` pause line + `countdown()` on screen. Trying first makes the answer stick.
+2. **Name the series and part**: "आज रक्त संबंध का भाग एक है". In **part 1**, add one line on what the whole series will teach ("इस सीरीज़ में तुम रिश्तों वाले हर सवाल को पेड़ से हल करना सीखोगे").
+3. **Parts 2+**: first give the answer to the previous part's practice question, then a one-line recap. This links the parts and is retrieval practice.
+4. **Concrete before abstract**: a desi everyday picture (दुकान, परिवार, रेल, खेत) before the rule.
+5. **At most 2 rules**, each drawn as a picture while it is spoken (dual coding). Numbered badges.
+6. **Worked example step by step**: every step appears on screen as it is said; then the answer stamp.
+7. **A named trick** ("काटो ट्रिक", "सीढ़ी ट्रिक") the viewer can repeat in one line.
+8. **"अब तुम्हारी बारी"**: one practice question, "जवाब कमेंट में लिखो". The answer comes at the start of the next part.
+9. **Cliffhanger, last 5-6 s**: what the NEXT part will let them do, ideally with its real PYQ, then "भाग N+1 में मिलते हैं". The final part of a series teases the next series. No follow/subscribe request.
 
 ## Language and screen
-- Spoken and on screen: simple Hindi in Devanagari, short sentences, "तुम". Common exam words may stay as they are said in coaching (ट्रिक, विकल्प, कमेंट).
-- SPEAKING is always Hindi. Never expand or translate things into English speech (do NOT say "PYQ यानी Previous Year Question").
-- WRITING on screen (captions, key words, cards) may use English letters where the thing is naturally English (owner, 2026-12-21, clarified):
-  - Abbreviations and full-form questions: if a question asks "बीएड की फुल फॉर्म क्या है?", write **B.Ed** (and the answer Bachelor of Education) in English, not बीएड in Devanagari.
-  - Scientific and technical names: "Mitochondria क्या है?" → write **Mitochondria** in English; the same for DNA, Cost Price, Error Spotting and similar terms when that is how students see them.
-  - English lessons: the words and sentences being taught are written in English, but the explanation is spoken in Hindi.
-  - Use your judgment for anything else where English writing reads better; everything else stays Devanagari.
-- How: in script.txt write `[Shown|बोला]`, e.g. `*[B.Ed|बीएड]*`, `[Mitochondria|माइटोकॉन्ड्रिया]`. Captions show the first part, the Hindi voice says the second (engine/tts_lines.py makes the Speko texts; vo.py makes the captions).
-- Full Hindi captions come automatically (director-hi.js). Key words also appear big with `kw`, `tag`, `stampT`. Keep scene content between y -80 and y 1040; captions live at y about 1180.
+- SPEAKING is always simple Hindi, short sentences, "तुम". Never expand or translate things into English speech (do NOT say "PYQ यानी Previous Year Question").
+- CAPTIONS are Hinglish in Roman letters (owner, 2026-12-21): Hindi words written the way people type them on WhatsApp ("Pehla niyam: hamesha bolne wale se shuru karo"). Things that are naturally English stay in normal English spelling: abbreviations and full forms (B.Ed, MLA), scientific/technical names (Mitochondria, Cost Price), and the words and sentences of English lessons.
+- Big key words and cards on screen (`kw`, `tag`, `stampT`, `qCard`, options) follow the captions: Hinglish in Roman letters.
+- How: write EVERY spoken line of script.txt as `[Hinglish caption|हिंदी बोली जाने वाली लाइन]`, with `*` key words inside the caption part, e.g.
+  `[Aaj *1857 ki kranti* ka bhaag 1 hai.|आज अठारह सौ सत्तावन की क्रांति का भाग एक है।]`
+  engine/tts_lines.py gives Speko the Devanagari part; vo.py makes the captions from the Hinglish part. `at('...')` cues in story.js use the Hinglish caption words. Pause lines like `(2.5)` stay bare. Do not use `[`, `]` or `|` inside a line.
+- Write numbers in the Devanagari part as words (अठारह सौ सत्तावन, दस मई) so the voice reads them right.
+- Keep scene content between y -80 and y 1040; captions live at y about 1180.
 
 ## PYQ and fact rules (never break)
 - Call something a PYQ, or name an exam/year, ONLY when a web source shows that exact question from that paper (Testbook "previously asked in" lines, Adda247/PW/answer-key pages of the paper). Save the URL in series.json. If sources disagree on the shift, give only the exam and date or year.
-- If no verified PYQ is found, say the topic is in the syllabus of these exams (verified: UP Police Constable has Numerical & Mental Ability and Reasoning sections; UP SI has Hindi, Law/Constitution/GK, Numerical & Mental Ability, Reasoning; Lekhpal has Hindi, GK, maths, data interpretation, computer, UP GK; Agniveer Vayu non-science has English and Reasoning & General Awareness) and label the question "अभ्यास प्रश्न". Never invent a paper, year or statistic.
+- If no verified PYQ is found, say the topic is in the syllabus of these exams (verified: UP Police Constable has Numerical & Mental Ability and Reasoning sections; UP SI has Hindi, Law/Constitution/GK, Numerical & Mental Ability, Reasoning; Lekhpal has Hindi, GK, maths, data interpretation, computer, UP GK; Agniveer Vayu non-science has English and Reasoning & General Awareness) and label the question "abhyas prashn" (अभ्यास प्रश्न). Never invent a paper, year or statistic.
 - Solve every question yourself and check the answer before it goes in a script.
 - Current affairs: each item checked with WebSearch on two reliable sources, dated, from the last 7 days.
 
 ## Shape and length
-- 40-45 s (hard limit 45 s; if vo.py prints D > 45, cut lines and redo), 10-13 script lines, about 100-120 Hindi words, one spoken phrase per line, `*word*` for coloured key words, `(1.5)` for a thinking pause.
+- About 60 s (50-70 s; if vo.py prints D > 70, cut lines and redo), 15-18 script lines, about 150-170 Hindi words, one spoken phrase per line, `(2.5)` for a thinking pause.
 - A new picture every 3-5 s; something always moves; family trees, number lines, maps, tables and option grids drawn with edu-hi.js helpers.
-- Reference episode: scripts/2026-12-21/1-rakt-sambandh-1/ (script.txt + story.js). The owner approved its screens, caption style and teaching flow (2026-12-21), then asked for SHORTER episodes (40-45 s, more parts, follow ask at the end). Keep its look, but use about half its lines and scenes (8-10 scenes).
+- Reference episodes: scripts/2026-12-21/ (1-rakt-sambandh-1, 2-1857-kranti-1, 3-a-ya-an-1). The owner approved this look and teaching flow; they are about 85-89 s with Devanagari captions, so new episodes use fewer lines (about 60 s) and Hinglish captions.
