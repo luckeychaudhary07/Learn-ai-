@@ -3,14 +3,15 @@
 (cue times from dir/script.txt, one line per clip). A line like (2.5) is a silent pause of that many seconds
 and takes no clip. [Shown|बोला] = captions show "Shown" (e.g. English B.Ed, Mitochondria), the voice says "बोला";
 make the Speko texts with tts_lines.py. Works for Roman or Devanagari scripts."""
-import sys,re,json,subprocess,numpy as np
+import sys,os,re,json,subprocess,numpy as np
 d,*clips=sys.argv[1:];sr=24000
 L=[re.sub(r'\[([^|\]]+)\|[^\]]+\]',r'\1',l.strip()) for l in open(d+'/script.txt',encoding='utf8') if l.strip()]
 P=re.compile(r'^\((\d+(?:\.\d+)?)\)$')
 spoken=[l for l in L if not P.match(l)];assert len(spoken)==len(clips),(len(spoken),len(clips))
 def load(p): return np.frombuffer(subprocess.run(['ffmpeg','-v','error','-i',p,'-ac','1','-ar',str(sr),'-f','f32le','-'],capture_output=True,check=True).stdout,'float32')
 def wl(q): return len(re.sub(r'[^\w\u0900-\u097F]','',q))
-out=[np.zeros(int(.35*sr),'float32')];t=.35;W=[];ci=0
+LEAD=float(os.environ.get('LEAD','0.9'))  # silence at the start: the thumbnail frame (THUMB, 0.6 s) shows first
+out=[np.zeros(int(LEAD*sr),'float32')];t=LEAD;W=[];ci=0
 for i,l in enumerate(L):
     m=P.match(l)
     if m:

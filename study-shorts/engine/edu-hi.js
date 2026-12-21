@@ -26,3 +26,19 @@ function hudPill(c, s, t) { const f = HF(30), w = textW(c, s, f) + 44; ink(c, RR
 function withHUD(s) { for (const k of Object.keys(S)) { const f = S[k]; S[k] = (c, t, a, b) => { f(c, t, a, b); hudPill(c, s, t); }; } }
 // end card: next part teaser (no follow/subscribe ask)
 function nextCard(c, t, t0, n, teaser, col = '#ffd93b') { const u = pop(t, t0, 0.5); if (u <= 0) return; tf(c, 960, 420, u, -0.03, (c) => { ink(c, RR(-400, -260, 800, 560, 40), '#1e1a33', 8); txt(c, 'अगले भाग में', 0, -185, { f: HF(56), a: 'center', b: 'middle', c: '#fff' }); txt(c, 'भाग ' + n, 0, -95, { f: HF(110), a: 'center', b: 'middle', c: col, st: INK, sw: 10 }); para(c, teaser, 0, 40, 48, 680, '#ffffff'); }); }
+// ===== THUMBNAIL / COVER FRAME (first 0.6 s of every video, so Instagram picks a bright cover, not a black fade) =====
+// In story.js: const THUMB = { title: 'Rakt Sambandh', part: 1, hook: 'Nirmala ki kya lagti hai?', subject: 'REASONING', exams: 'UP Police • UP SI • Agniveer', col: '#5a3dc8' };
+// Drawn after the look's colour grade, so it stays colourful in every look (oldphoto too). No captions on it.
+function thumbCard(c, T, t) {
+  const col = T.col || '#5a3dc8', X0 = 490, X1 = 1430, Y0 = -300, Y1 = 1370;
+  c.fillStyle = lg(c, X0, Y0, X1, Y1, [[0, mix(col, '#000000', 0.15)], [0.55, col], [1, mix(col, '#000000', 0.55)]]); c.fillRect(X0 - 20, Y0 - 20, X1 - X0 + 40, Y1 - Y0 + 40);
+  c.save(); c.globalAlpha = 0.12; c.fillStyle = '#fff'; for (let i = 0; i < 9; i++) { c.beginPath(); c.moveTo(X0 + i * 240 - 600, Y1); c.lineTo(X0 + i * 240 - 480, Y1); c.lineTo(X0 + i * 240 + 600, Y0); c.lineTo(X0 + i * 240 + 480, Y0); c.fill(); } c.restore();
+  const chip = (s, x, y, px, bgc, fg) => { const f = HF(px), w = textW(c, s, f) + px * 1.3; ink(c, RR(x - w / 2, y - px * 0.85, w, px * 1.7, px * 0.5), bgc, 7); txt(c, s, x, y + px * 0.05, { f, a: 'center', b: 'middle', c: fg }); };
+  if (T.subject) chip(T.subject, 960, -40, 52, '#ffffff', '#14121c');
+  const tl = wrapT(c, T.title, HF(150), 860); let px = tl.length > 2 ? 118 : 150; const L = wrapT(c, T.title, HF(px), 860);
+  L.forEach((l, i) => { let p = px; const w = textW(c, l, HF(p)); if (w > 860) p = px * 860 / w; txt(c, l, 960, 160 + i * px * 1.08, { f: HF(p), a: 'center', b: 'middle', c: '#ffe14a', st: INK, sw: p * 0.16 }); });
+  const by = 160 + L.length * px * 1.08 + 120;
+  tf(c, 960, by, 1, -0.06, (c) => { ink(c, RR(-250, -90, 500, 180, 40), '#ff3a4a', 9); txt(c, (T.partWord || 'BHAAG') + ' ' + T.part, 0, 6, { f: HF(108), a: 'center', b: 'middle', c: '#ffffff', st: INK, sw: 14 }); });
+  if (T.hook) { const f = HF(56), HL = wrapT(c, T.hook, f, 800), hy = by + 170, hh = HL.length * 72 + 50; ink(c, RR(960 - 440, hy, 880, hh, 30), '#ffffff', 8); HL.forEach((l, i) => txt(c, l, 960, hy + 60 + i * 72, { f, a: 'center', b: 'middle', c: INK })); }
+  if (T.exams) chip(T.exams, 960, 1080, 40, '#14121c', '#ffe14a');
+}

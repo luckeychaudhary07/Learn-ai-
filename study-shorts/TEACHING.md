@@ -39,5 +39,6 @@ Sources: learningscientists.org six strategies (spaced practice, retrieval pract
 
 ## Shape and length
 - About 60 s (50-70 s; if vo.py prints D > 70, cut lines and redo), 15-18 script lines, about 150-170 Hindi words, one spoken phrase per line, `(2.5)` for a thinking pause.
+- The video opens with a 0.6 s thumbnail card (THUMB in story.js: series title, BHAAG N, short hook, subject, exams) so Instagram uses it as the cover; then the opening exam question.
 - A new picture every 3-5 s; something always moves; family trees, number lines, maps, tables and option grids drawn with edu-hi.js helpers.
 - Reference episodes: scripts/2026-12-21/ (1-rakt-sambandh-1, 2-1857-kranti-1, 3-a-ya-an-1). The owner approved this look and teaching flow; they are about 85-89 s with Devanagari captions, so new episodes use fewer lines (about 60 s) and Hinglish captions.
