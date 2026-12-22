@@ -145,5 +145,40 @@
   "youtube": null,
   "note": "Buffer refused YouTube: daily limit 1 (Free plan)",
   "dueAt": "2026-12-21T14:02:00+05:30"
+ },
+ {
+  "date": "2026-12-22",
+  "series": "A2 प्रतिशत से लाभ-हानि",
+  "part": 1,
+  "title": "प्रतिशत से लाभ-हानि भाग 1: प्रतिशत का असली मतलब + भिन्न-प्रतिशत टेबल",
+  "look": "storybook",
+  "file": "videos/2026-12-22/1-pratishat-1.mp4",
+  "instagram": "6b2a0a41b73269c56623ffa6",
+  "youtube": "6b2a0a50b73269c5662401ce",
+  "dueAt": "2026-12-22T14:00:00+05:30"
+ },
+ {
+  "date": "2026-12-22",
+  "series": "B2 भारत की नदियाँ",
+  "part": 1,
+  "title": "भारत की नदियाँ भाग 1: हिमालयी बनाम प्रायद्वीपीय",
+  "look": "pastel",
+  "file": "videos/2026-12-22/2-nadiyan-1.mp4",
+  "instagram": "6b2a0a42b73269c56623ffa8",
+  "youtube": null,
+  "note": "Buffer refused YouTube: daily limit 1 (Free plan)",
+  "dueAt": "2026-12-22T14:01:00+05:30"
+ },
+ {
+  "date": "2026-12-22",
+  "series": "C2 संधि",
+  "part": 1,
+  "title": "संधि भाग 1: संधि क्या है + पहचान",
+  "look": "desi",
+  "file": "videos/2026-12-22/3-sandhi-1.mp4",
+  "instagram": "6b2a0a428ce2727aa12304ee",
+  "youtube": null,
+  "note": "Buffer refused YouTube: daily limit 1 (Free plan)",
+  "dueAt": "2026-12-22T14:02:00+05:30"
  }
 ]
