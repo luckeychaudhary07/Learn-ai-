@@ -5,7 +5,7 @@ Audience: Hindi-medium students preparing for Air Force Agniveer Vayu, UP Police
 **Owner's final order (2026-12-21, evening; replaces the 40-45 s idea, which is cancelled):**
 - Keep the method of the first day's episodes (screens, teaching flow, story-cinema look, voice).
 - Each episode is about **1 minute** (aim 60 s; 50-70 s is fine).
-- **Captions in Hinglish** (Hindi written in Roman letters, e.g. "Aaj *1857 ki kranti* ka bhaag 1 hai"). **The voice explains in Hindi** (Devanagari text to Speko).
+- **Captions in Hindi (Devanagari)** (owner, 2026-12-22: "कैप्शंस को हिंदी में ही रहने दो"; this replaces the Hinglish-caption idea of 2026-12-21). **The voice explains in Hindi** (Devanagari text to Speko).
 - Every topic is a series: भाग 1, 2, 3 ... Part 1 of a series opens the series by saying what the viewer will learn in it ("इस सीरीज़ में तुम ... सीखोगे"), e.g. English, Geography, History, Reasoning, Maths.
 
 ## The method (from research on how the best teachers make things stick)
@@ -23,11 +23,11 @@ Sources: learningscientists.org six strategies (spaced practice, retrieval pract
 
 ## Language and screen
 - SPEAKING is always simple Hindi, short sentences, "तुम". Never expand or translate things into English speech (do NOT say "PYQ यानी Previous Year Question").
-- CAPTIONS are Hinglish in Roman letters (owner, 2026-12-21): Hindi words written the way people type them on WhatsApp ("Pehla niyam: hamesha bolne wale se shuru karo"). Things that are naturally English stay in normal English spelling: abbreviations and full forms (B.Ed, MLA), scientific/technical names (Mitochondria, Cost Price), and the words and sentences of English lessons.
-- Big key words and cards on screen (`kw`, `tag`, `stampT`, `qCard`, options) follow the captions: Hinglish in Roman letters.
-- How: write EVERY spoken line of script.txt as `[Hinglish caption|हिंदी बोली जाने वाली लाइन]`, with `*` key words inside the caption part, e.g.
-  `[Aaj *1857 ki kranti* ka bhaag 1 hai.|आज अठारह सौ सत्तावन की क्रांति का भाग एक है।]`
-  engine/tts_lines.py gives Speko the Devanagari part; vo.py makes the captions from the Hinglish part. `at('...')` cues in story.js use the Hinglish caption words. Pause lines like `(2.5)` stay bare. Do not use `[`, `]` or `|` inside a line.
+- CAPTIONS are Hindi in Devanagari (owner, 2026-12-22), exactly what the voice says, e.g. "आज *रक्त संबंध* का भाग एक है". Things that are naturally English stay in normal English spelling on screen: abbreviations and full forms (B.Ed, MLA, SSC CGL), scientific/technical names (Mitochondria, Cost Price), and the words and sentences of English lessons; write those lines as `[English shown|हिंदी बोली]` so the voice still says them in Hindi.
+- Big key words and cards on screen (`kw`, `tag`, `stampT`, `qCard`, options, THUMB title and hook) follow the captions: Hindi in Devanagari (numbers and English terms as above).
+- How: write each spoken line of script.txt in plain Devanagari, with `*` key words, e.g. `आज *अठारह सौ सत्तावन की क्रांति* का भाग एक है।` Only where the screen must show English or digits, use `[shown|बोला]` for that phrase or line, e.g.
+  `[यह सवाल *SSC CGL 2019* में आया था।|यह सवाल एसएससी सीजीएल दो हज़ार उन्नीस में आया था।]`
+  engine/tts_lines.py gives Speko the spoken (Devanagari) part; vo.py makes the captions from the shown part. `at('...')` cues in story.js use the caption words. Pause lines like `(2.5)` stay bare. Do not use `[`, `]` or `|` inside a line.
 - Write numbers in the Devanagari part as words (अठारह सौ सत्तावन, दस मई) so the voice reads them right.
 - Keep scene content between y -80 and y 1040; captions live at y about 1180.
 
@@ -41,4 +41,4 @@ Sources: learningscientists.org six strategies (spaced practice, retrieval pract
 - About 60 s (50-70 s; if vo.py prints D > 70, cut lines and redo), 15-18 script lines, about 150-170 Hindi words, one spoken phrase per line, `(2.5)` for a thinking pause.
 - The video opens with a 0.6 s thumbnail card (THUMB in story.js: series title, BHAAG N, short hook, subject, exams) so Instagram uses it as the cover; then the opening exam question.
 - A new picture every 3-5 s; something always moves; family trees, number lines, maps, tables and option grids drawn with edu-hi.js helpers.
-- Reference episodes: scripts/2026-12-21/ (1-rakt-sambandh-1, 2-1857-kranti-1, 3-a-ya-an-1). The owner approved this look and teaching flow; they are about 85-89 s with Devanagari captions, so new episodes use fewer lines (about 60 s) and Hinglish captions.
+- Reference episodes: scripts/2026-12-21/ (1-rakt-sambandh-1, 2-1857-kranti-1, 3-a-ya-an-1, Devanagari captions, about 85-89 s) for captions and on-screen text; scripts/2026-12-22/ for the 60 s length and the THUMB cover (their captions were Hinglish, which the owner then cancelled).
