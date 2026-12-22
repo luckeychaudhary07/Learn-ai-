@@ -25,7 +25,7 @@ function steps(c, rows, x, y, t, o = {}) { const px = o.px || 46, gap = o.gap ||
 function hudPill(c, s, t) { const f = HF(30), w = textW(c, s, f) + 44; ink(c, RR(520, -282, w, 58, 29), 'rgba(20,18,30,0.82)', 0); txt(c, s, 520 + w / 2, -252, { f, a: 'center', b: 'middle', c: '#ffd93b' }); }
 function withHUD(s) { for (const k of Object.keys(S)) { const f = S[k]; S[k] = (c, t, a, b) => { f(c, t, a, b); hudPill(c, s, t); }; } }
 // end card: next part teaser (no follow/subscribe ask)
-function nextCard(c, t, t0, n, teaser, col = '#ffd93b') { const u = pop(t, t0, 0.5); if (u <= 0) return; tf(c, 960, 420, u, -0.03, (c) => { ink(c, RR(-400, -260, 800, 560, 40), '#1e1a33', 8); txt(c, 'अगले भाग में', 0, -185, { f: HF(56), a: 'center', b: 'middle', c: '#fff' }); txt(c, 'भाग ' + n, 0, -95, { f: HF(110), a: 'center', b: 'middle', c: col, st: INK, sw: 10 }); para(c, teaser, 0, 40, 48, 680, '#ffffff'); }); }
+function nextCard(c, t, t0, n, teaser, col = '#ffd93b') { const u = pop(t, t0, 0.5); if (u <= 0) return; tf(c, 960, 420, u, -0.03, (c) => { ink(c, RR(-400, -260, 800, 560, 40), '#1e1a33', 8); txt(c, 'Agle bhaag mein', 0, -185, { f: HF(56), a: 'center', b: 'middle', c: '#fff' }); txt(c, 'BHAAG ' + n, 0, -95, { f: HF(110), a: 'center', b: 'middle', c: col, st: INK, sw: 10 }); para(c, teaser, 0, 40, 48, 680, '#ffffff'); }); }
 // ===== THUMBNAIL / COVER FRAME (first 0.6 s of every video, so Instagram picks a bright cover, not a black fade) =====
 // In story.js: const THUMB = { title: 'Rakt Sambandh', part: 1, hook: 'Nirmala ki kya lagti hai?', subject: 'REASONING', exams: 'UP Police • UP SI • Agniveer', col: '#5a3dc8' };
 // Drawn after the look's colour grade, so it stays colourful in every look (oldphoto too). No captions on it.
