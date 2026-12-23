@@ -227,5 +227,38 @@
   "youtube": null,
   "note": "Buffer refused YouTube: daily limit 1 (Free plan)",
   "dueAt": "2026-12-23T14:02:00+05:30"
+ },
+ {
+  "date": "2026-12-24",
+  "series": "A2 प्रतिशत से लाभ-हानि",
+  "part": 2,
+  "title": "लाभ-हानि भाग 2: लाभ% पहले लगाए पैसे पर (धीमा, 49 s)",
+  "look": "storybook",
+  "file": "videos/2026-12-24/1-labh-haani-2.mp4",
+  "instagram": "6b2c3eb22880381f191610a2",
+  "youtube_zernio": "6b2c3ec3d350576d9c3a8d33",
+  "dueAt": "2026-12-24T14:00:00+05:30"
+ },
+ {
+  "date": "2026-12-24",
+  "series": "B1 1857 की क्रांति",
+  "part": 2,
+  "title": "1857 की क्रांति भाग 2: लखनऊ, बेगम हज़रत महल (धीमा, 46 s)",
+  "look": "oldphoto",
+  "file": "videos/2026-12-24/2-1857-kranti-2.mp4",
+  "instagram": "6b2c3eb219ced2050a723e2e",
+  "youtube_zernio": "6b2c3edcf0eeaac035ffbb09",
+  "dueAt": "2026-12-24T14:01:00+05:30"
+ },
+ {
+  "date": "2026-12-24",
+  "series": "C2 संधि",
+  "part": 2,
+  "title": "संधि भाग 2: दीर्घ संधि, कवीश्वर (धीमा, 50 s)",
+  "look": "desi",
+  "file": "videos/2026-12-24/3-sandhi-2.mp4",
+  "instagram": "6b2c3eb22880381f191610a3",
+  "youtube_zernio": "6b2c3eddb6b844a833b96c0b",
+  "dueAt": "2026-12-24T14:02:00+05:30"
  }
 ]
