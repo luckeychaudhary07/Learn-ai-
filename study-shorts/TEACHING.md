@@ -2,9 +2,16 @@
 
 Audience: Hindi-medium students preparing for Air Force Agniveer Vayu, UP Police Constable, UP SI, UPSSSC Lekhpal and similar exams (age about 17-28). Owner's goal (2026-12-21): the viewer should feel "I really learned something", so they follow by themselves. Never ask them to follow or subscribe.
 
-**Owner's final order (2026-12-21, evening; replaces the 40-45 s idea, which is cancelled):**
+**Owner's order, 2026-12-24 (replaces the 1-minute length; follow this first):**
+- Each episode is about **40 seconds** (35-45 s, never 50 s or more).
+- A series has **at most 4 parts** (भाग 1-4). Never more parts for one topic.
+- Focus on the exams coming soon: **UP Police Constable and Air Force Agniveer Vayu** (and similar small exams). Pick **easy, single-step questions** that a viewer can solve and feel "मैं कर सकता हूँ" (motivation, likes). The opening question and the "अब तुम्हारी बारी" question are both easy and are fully explained. Prefer real UP Police Constable / Agniveer Vayu questions (verified, as below); otherwise an easy अभ्यास प्रश्न.
+- Never say on screen or in the voice that a question is easy ("यह बहुत आसान है" etc.). Just give it and teach it.
+- Shape of a 40 s episode (9-10 script lines, about 90-100 Hindi words): easy question (+ options) → "तीन सेकंड रुककर सोचो" + `(2.0)` → previous part's answer + "आज <सीरीज़> का भाग N है" (part 1: one line on what the series teaches) → ONE rule drawn as a picture → solve in 1-2 lines with the answer stamp → named trick in one line → "अब तुम्हारी बारी" easy question + "जवाब कमेंट में" → next part in one line.
+
+**Earlier order (2026-12-21, evening; replaces the 40-45 s idea, which is cancelled):**
 - Keep the method of the first day's episodes (screens, teaching flow, story-cinema look, voice).
-- Each episode is about **1 minute** (aim 60 s; 50-70 s is fine).
+- ~~Each episode is about 1 minute~~ (replaced 2026-12-24: about 40 s, see above).
 - **Captions in Hindi (Devanagari)** (owner, 2026-12-22: "कैप्शंस को हिंदी में ही रहने दो"; this replaces the Hinglish-caption idea of 2026-12-21). **The voice explains in Hindi** (Devanagari text to Speko).
 - Every topic is a series: भाग 1, 2, 3 ... Part 1 of a series opens the series by saying what the viewer will learn in it ("इस सीरीज़ में तुम ... सीखोगे"), e.g. English, Geography, History, Reasoning, Maths.
 
@@ -15,7 +22,7 @@ Sources: learningscientists.org six strategies (spaced practice, retrieval pract
 2. **Name the series and part**: "आज रक्त संबंध का भाग एक है". In **part 1**, add one line on what the whole series will teach ("इस सीरीज़ में तुम रिश्तों वाले हर सवाल को पेड़ से हल करना सीखोगे").
 3. **Parts 2+**: first give the answer to the previous part's practice question, then a one-line recap. This links the parts and is retrieval practice.
 4. **Concrete before abstract**: a desi everyday picture (दुकान, परिवार, रेल, खेत) before the rule.
-5. **At most 2 rules**, each drawn as a picture while it is spoken (dual coding). Numbered badges.
+5. **At most 2 rules (in 40 s usually 1)**, each drawn as a picture while it is spoken (dual coding). Numbered badges.
 6. **Worked example step by step**: every step appears on screen as it is said; then the answer stamp.
 7. **A named trick** ("काटो ट्रिक", "सीढ़ी ट्रिक") the viewer can repeat in one line.
 8. **"अब तुम्हारी बारी"**: one practice question, "जवाब कमेंट में लिखो". The answer comes at the start of the next part.
@@ -38,7 +45,7 @@ Sources: learningscientists.org six strategies (spaced practice, retrieval pract
 - Current affairs: each item checked with WebSearch on two reliable sources, dated, from the last 7 days.
 
 ## Shape and length
-- About 60 s (50-70 s; if vo.py prints D > 70, cut lines and redo), 15-18 script lines, about 150-170 Hindi words, one spoken phrase per line, `(2.5)` for a thinking pause.
+- About 40 s (35-45 s; if vo.py prints D > 45, cut lines or speed the clips with engine/tempo.sh 1.03-1.12 and redo), 9-10 script lines, about 90-100 Hindi words, one spoken phrase per line, `(2.0)` for the thinking pause, countdown of 2 s.
 - The video opens with a 0.6 s thumbnail card (THUMB in story.js: series title, BHAAG N, short hook, subject, exams) so Instagram uses it as the cover; then the opening exam question.
 - A new picture every 3-5 s; something always moves; family trees, number lines, maps, tables and option grids drawn with edu-hi.js helpers.
-- Reference episodes: scripts/2026-12-21/ (1-rakt-sambandh-1, 2-1857-kranti-1, 3-a-ya-an-1, Devanagari captions, about 85-89 s) for captions and on-screen text; scripts/2026-12-22/ for the 60 s length and the THUMB cover (their captions were Hinglish, which the owner then cancelled).
+- Reference episodes for the 40 s format: scripts/2026-12-24/ (1-labh-haani-2, 2-1857-kranti-2, 3-sandhi-2). Older: scripts/2026-12-21/ (1-rakt-sambandh-1, 2-1857-kranti-1, 3-a-ya-an-1, Devanagari captions, about 85-89 s) for captions and on-screen text; scripts/2026-12-22/ for the 60 s length and the THUMB cover (their captions were Hinglish, which the owner then cancelled).
