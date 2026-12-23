@@ -180,5 +180,52 @@
   "youtube": null,
   "note": "Buffer refused YouTube: daily limit 1 (Free plan)",
   "dueAt": "2026-12-22T14:02:00+05:30"
+ },
+ {
+  "date": "2026-12-23",
+  "series": "A1 रक्त संबंध",
+  "part": 2,
+  "title": "रक्त संबंध भाग 2: कोड वाले रिश्ते (+ − ×)",
+  "look": "softpop",
+  "file": "videos/2026-12-23/1-rakt-sambandh-2.mp4",
+  "instagram": "6b2b5d32c966e5f43c0e4f39",
+  "youtube": "6b2b5d3326d3a0dbe56af657",
+  "dueAt": "2026-12-23T14:00:00+05:30"
+ },
+ {
+  "date": "2026-12-23",
+  "series": "B3 हफ़्ते के करंट अफेयर्स",
+  "part": 1,
+  "title": "करंट अफेयर्स अंक 1 (16-23 दिसंबर 2026)",
+  "look": "neon",
+  "file": "videos/2026-12-23/2-current-affairs-ank-1.mp4",
+  "instagram": "6b2b5d33a7f3c17585bf55c4",
+  "youtube": null,
+  "note": "Buffer refused YouTube: daily limit 1 (Free plan)",
+  "sources": [
+   "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2353100&reg=3&lang=1",
+   "https://www.aninews.in/news/national/general-news/indian-air-force-inducts-indigenous-htt-40-ankur-basic-trainer-aircraft-at-air-force-station-tambaram20261222202026/",
+   "https://www.aninews.in/news/sports/cricket/india-defeat-sri-lanka-by-65-runs-to-retain-acc-womens-u19-asia-cup-title20261220183941/",
+   "https://dailynews.lk/2026/12/21/sports/1058470/india-defeat-sri-lanka-by-65-runs-to-retain-u-19-womens-asia-cup-title/",
+   "https://www.aninews.in/news/sports/others/president-droupadi-murmu-graces-kiyg-2026-closing-ceremony-maharashtra-clinch-championship-title20261222192645/",
+   "https://ianslive.in/kiyg-2026-president-droupadi-murmu-graces-closing-ceremony-maharashtra-champions-for-fourth-straight-time-ld--20261222220314",
+   "https://www.tribuneindia.com/news/india/azim-premji-to-receive-2026-indira-gandhi-prize-for-peace-disarmament-and-development",
+   "https://theprint.in/india/azim-premji-2026-award-indira-gandhi-prize/3133804/",
+   "https://www.barandbench.com/news/litigation/justices-ashwani-kumar-mishra-km-nataraj-take-oath-as-supreme-court-judges-apex-court-at-full-strength",
+   "https://www.theweek.in/news/india/2026/12/22/supreme-court-reaches-full-strength-of-38-line-of-cji-succession-clear-till-2034.html"
+  ],
+  "dueAt": "2026-12-23T14:01:00+05:30"
+ },
+ {
+  "date": "2026-12-23",
+  "series": "C1 English Error Spotting",
+  "part": 2,
+  "title": "Error Spotting भाग 2: The कब लगेगा",
+  "look": "comic",
+  "file": "videos/2026-12-23/3-the-kab-2.mp4",
+  "instagram": "6b2b5db5a30292cd834f2a8a",
+  "youtube": null,
+  "note": "Buffer refused YouTube: daily limit 1 (Free plan)",
+  "dueAt": "2026-12-23T14:02:00+05:30"
  }
 ]

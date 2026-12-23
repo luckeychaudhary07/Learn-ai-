@@ -6,7 +6,7 @@
     "A1",
     "A2"
    ],
-   "next": 2
+   "next": 3
   },
   "B": {
    "rot": [
@@ -14,17 +14,17 @@
     "B2",
     "B3"
    ],
-   "next": 2
+   "next": 3
   },
   "C": {
    "rot": [
     "C1",
     "C2"
    ],
-   "next": 2
+   "next": 3
   }
  },
- "current_affairs_issue": 0,
+ "current_affairs_issue": 1,
  "series": [
   {
    "id": "A1",
@@ -63,7 +63,12 @@
       "answer": "(D) P × Q − J + M",
       "source": "https://www.studyfry.com/up-police-constable-exam-23-august-2024-answer-key-shift-2"
      },
-     "status": "todo"
+     "status": "posted",
+     "file": "videos/2026-12-23/1-rakt-sambandh-2.mp4",
+     "date": "2026-12-23",
+     "practice": "A − B × C + D में, A, D का क्या लगता है? (+ बहन, − भाई, × माँ)",
+     "practice_answer": "मामा (A, B का भाई; B, C की माँ; C, D की बहन → B, D की माँ → A, D का मामा)",
+     "trick": "अगला निशान ट्रिक: किसी का लिंग = उसके ठीक बाद वाला निशान"
     },
     {
      "n": 3,
@@ -272,7 +277,56 @@
     "सभी परीक्षाएँ"
    ],
    "standalone": true,
-   "parts": [],
+   "parts": [
+    {
+     "n": 1,
+     "title": "अंक 1 (16-23 दिसंबर 2026)",
+     "status": "posted",
+     "date": "2026-12-23",
+     "file": "videos/2026-12-23/2-current-affairs-ank-1.mp4",
+     "pyq": null,
+     "question_label": "करंट अफेयर्स सवाल: वायुसेना का नया स्वदेशी ट्रेनर विमान → (B) अंकुर",
+     "items": [
+      {
+       "fact": "22 दिसंबर 2026: IAF ने AFS तांबरम में HAL HTT-40 अंकुर बेसिक ट्रेनर शामिल किया",
+       "sources": [
+        "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2353100&reg=3&lang=1",
+        "https://www.aninews.in/news/national/general-news/indian-air-force-inducts-indigenous-htt-40-ankur-basic-trainer-aircraft-at-air-force-station-tambaram20261222202026/"
+       ]
+      },
+      {
+       "fact": "20 दिसंबर 2026: अंडर-19 महिला T20 एशिया कप फ़ाइनल, भारत ने श्रीलंका को 65 रन से हराकर ख़िताब बचाया",
+       "sources": [
+        "https://www.aninews.in/news/sports/cricket/india-defeat-sri-lanka-by-65-runs-to-retain-acc-womens-u19-asia-cup-title20261220183941/",
+        "https://dailynews.lk/2026/12/21/sports/1058470/india-defeat-sri-lanka-by-65-runs-to-retain-u-19-womens-asia-cup-title/"
+       ]
+      },
+      {
+       "fact": "22 दिसंबर 2026: खेलो इंडिया यूथ गेम्स 2026, महाराष्ट्र लगातार चौथी बार चैंपियन",
+       "sources": [
+        "https://www.aninews.in/news/sports/others/president-droupadi-murmu-graces-kiyg-2026-closing-ceremony-maharashtra-clinch-championship-title20261222192645/",
+        "https://ianslive.in/kiyg-2026-president-droupadi-murmu-graces-closing-ceremony-maharashtra-champions-for-fourth-straight-time-ld--20261222220314"
+       ]
+      },
+      {
+       "fact": "22 दिसंबर 2026: अज़ीम प्रेमजी को इंदिरा गांधी शांति, निरस्त्रीकरण और विकास पुरस्कार 2026",
+       "sources": [
+        "https://www.tribuneindia.com/news/india/azim-premji-to-receive-2026-indira-gandhi-prize-for-peace-disarmament-and-development",
+        "https://theprint.in/india/azim-premji-2026-award-indira-gandhi-prize/3133804/"
+       ]
+      },
+      {
+       "fact": "जस्टिस अश्वनी कुमार मिश्रा और के.एम. नटराज की शपथ के बाद सुप्रीम कोर्ट पूरी क्षमता 38 पर",
+       "sources": [
+        "https://www.barandbench.com/news/litigation/justices-ashwani-kumar-mishra-km-nataraj-take-oath-as-supreme-court-judges-apex-court-at-full-strength",
+        "https://www.theweek.in/news/india/2026/12/22/supreme-court-reaches-full-strength-of-38-line-of-cji-succession-clear-till-2034.html"
+       ]
+      }
+     ],
+     "practice": "सुप्रीम कोर्ट में अब कुल कितने जज हैं?",
+     "practice_answer": "38 (मुख्य न्यायाधीश समेत, पूरी स्वीकृत क्षमता)"
+    }
+   ],
    "plan": "हर बार नया अंक (अंक 1, 2, ...). पिछले 7 दिनों की 5 ख़बरें जो परीक्षा में पूछी जा सकती हैं (नियुक्तियाँ, खेल, पुरस्कार, योजनाएँ, रक्षा/वायुसेना अभ्यास), हर ख़बर WebSearch से 2 भरोसेमंद स्रोतों से सत्यापित, तारीख़ के साथ; हर ख़बर से एक सवाल बनाओ; posted.json में स्रोत URL लिखो. आख़िर में: 'अगले हफ़्ते का अंक'."
   },
   {
@@ -303,7 +357,20 @@
      "n": 2,
      "title": "The कब लगाएँ",
      "plan": "अनोखी चीज़ें, नदियाँ/समुद्र/पर्वतमालाएँ, superlative, पहले बताई चीज़; कब नहीं लगाते.",
-     "status": "todo"
+     "status": "posted",
+     "file": "videos/2026-12-23/3-the-kab-2.mp4",
+     "date": "2026-12-23",
+     "pyq": null,
+     "question_label": "अभ्यास प्रश्न (इसका सत्यापित PYQ नहीं मिला): One of the great rivers / of China, a Hwang Ho, / originates from the / eastern face of Tibet → (B), the Hwang Ho",
+     "question_source": "https://www.adda247.com/question-answer/the-following-sentence-has-been-split-into-four-segments-identify-the-segment-that-contains-an-error-one-of-the-great-rivers-of-china-a-hwang-ho/q.v1.32e7a652-d955-462d-8c70-2326d3f641e5-en",
+     "pyq_mention": {
+      "exam": "एसएससी सीजीएल 2026",
+      "detail": "14 अक्टूबर 2026, पहली पाली: article error, \"powered by the three rows of oars\" में the बेवजह",
+      "answer": "Option 1",
+      "source": "https://testbook.com/question-answer/read-the-sentences-provided-in-options-a-b-c-an--6aeb728e19cb398d33f588c3"
+     },
+     "practice": "___ Pacific Ocean is the largest ocean.",
+     "practice_answer": "The (समुद्र/महासागर का नाम: The Pacific Ocean)"
     },
     {
      "n": 3,
