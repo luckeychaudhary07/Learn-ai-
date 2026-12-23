@@ -2,7 +2,16 @@
 
 Audience: Hindi-medium students preparing for Air Force Agniveer Vayu, UP Police Constable, UP SI, UPSSSC Lekhpal and similar exams (age about 17-28). Owner's goal (2026-12-21): the viewer should feel "I really learned something", so they follow by themselves. Never ask them to follow or subscribe.
 
-**Owner's order, 2026-12-24 (replaces the 1-minute length; follow this first):**
+**Owner's order, 2026-12-24 (second, after seeing the demo; this comes FIRST):**
+- The first 40 s demo taught too fast and too much. Teach as if the viewer is a 10-15 year old child: LESS content, explained SLOWLY, so the viewer feels "मज़ा आ रहा है, समझ में आ रहा है".
+- Length 40-50 s (never 50 s or more). Do NOT speed up the voice (no engine/tempo.sh above 1.0); keep the 0.5 s pause after every line (vo.py GAP default). If D > 50, cut content, not speed.
+- Shape (about 12-14 short lines, one small idea per line): the exam question (say which exam it came from when verified) + options → "तीन सेकंड सोचो" + `(2.0)` → "आज <सीरीज़> का भाग N है, चलो आराम से समझते हैं" → ONE small concept, broken into tiny steps, each step its own big picture on screen for 3-4 s → the answer → a small trick at the end (only if it helps), explained simply → a small easy question for the viewer ("जवाब कमेंट में") → one-line next part.
+- The previous part's practice answer goes in the post caption (first line), not in the voice, to keep the video light.
+- Part count is free (no 4-part limit any more), but each part teaches only one small thing.
+- Cover card is 0.3 s now (THUMB.d default 0.3; Buffer thumbnailOffset 100).
+- Reference: scripts/2026-12-24/3-sandhi-2-dheere (the slow demo).
+
+**Earlier order, 2026-12-24 morning (replaces the 1-minute length; follow this first):**
 - Each episode is about **40 seconds** (35-45 s, never 50 s or more).
 - A series has **at most 4 parts** (भाग 1-4). Never more parts for one topic.
 - Focus on the exams coming soon: **UP Police Constable and Air Force Agniveer Vayu** (and similar small exams). Pick **easy, single-step questions** that a viewer can solve and feel "मैं कर सकता हूँ" (motivation, likes). The opening question and the "अब तुम्हारी बारी" question are both easy and are fully explained. Prefer real UP Police Constable / Agniveer Vayu questions (verified, as below); otherwise an easy अभ्यास प्रश्न.
