@@ -1,3 +1,5 @@
+> **RETIRED 2026-12-24 evening (owner's order):** exam-prep videos are stopped. The channel now makes kids "Kyun?" science + English grammar shorts: read **KIDS.md** and AUTOMATION.md. This file and series.json are kept only as an archive.
+
 # How every episode teaches (The Wheels of Creativity: Hindi exam prep)
 
 Audience: Hindi-medium students preparing for Air Force Agniveer Vayu, UP Police Constable, UP SI, UPSSSC Lekhpal and similar exams (age about 17-28). Owner's goal (2026-12-21): the viewer should feel "I really learned something", so they follow by themselves. Never ask them to follow or subscribe.

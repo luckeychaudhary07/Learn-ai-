@@ -1,0 +1,298 @@
+{
+ "note": "Kids 'Kyun?' shorts from 2026-12-24 evening (owner's order). Daily 3 science + 1 grammar. Pick todo topics, research each fact (NCERT class 6-9 / Wikipedia / reliable source), save sources, set status posted after scheduling. Never repeat a posted topic. Add new creative 'kyun' topics when fewer than 12 todo remain.",
+ "looks_cycle": [
+  "softpop",
+  "storybook",
+  "comic",
+  "pastel",
+  "desi",
+  "goldenfilm"
+ ],
+ "next_look": 0,
+ "topics": [
+  {
+   "id": "aasmaan-neela",
+   "subject": "science",
+   "area": "physics",
+   "title": "Aasmaan neela kyun?",
+   "status": "posted",
+   "date": "2026-12-24",
+   "practice": "Shaam ko aasmaan naarangi kyun? (answer: shaam ko roshni zyada hawa paar karti hai, neeli raaste mein bikhar jaati hai, laal-naarangi hum tak pahunchti hai)",
+   "sources": [
+    "https://www.rmg.co.uk/stories/space-astronomy/why-sky-blue"
+   ]
+  },
+  {
+   "id": "ped-paani",
+   "subject": "science",
+   "area": "biology",
+   "title": "Ped paani upar kaise le jaata hai?",
+   "status": "posted",
+   "date": "2026-12-24",
+   "practice": "Cactus ki pattiyan kaante jaisi kyun? (answer: paani kam udey, transpiration kam ho)",
+   "sources": [
+    "https://www.shaalaa.com/question-bank-solutions/water-reaches-great-heights-in-the-trees-because-of-suction-pull-caused-by-_______15896"
+   ]
+  },
+  {
+   "id": "kutta-jeebh",
+   "subject": "science",
+   "area": "biology",
+   "title": "Kutta jeebh bahar kyun nikaalta hai?",
+   "status": "posted",
+   "date": "2026-12-24",
+   "practice": "Matke ka paani thanda kyun? (answer: matke ke chhedon se paani bhaap banta hai, evaporation se thandak)",
+   "sources": [
+    "https://www.akc.org/expert-advice/health/general-health/do-dogs-sweat/"
+   ]
+  },
+  {
+   "id": "an-hour",
+   "subject": "grammar",
+   "area": "articles",
+   "title": "'An hour' par 'a university' kyun?",
+   "status": "posted",
+   "date": "2026-12-24",
+   "practice": "___ honest boy (answer: an, H silent)",
+   "sources": []
+  },
+  {
+   "id": "pattiyan-hari",
+   "subject": "science",
+   "area": "biology",
+   "title": "Pattiyan hari kyun hoti hain? (chlorophyll)",
+   "status": "todo"
+  },
+  {
+   "id": "bhains-aant",
+   "subject": "science",
+   "area": "biology",
+   "title": "Bhains ki aant sher ki aant se lambi kyun? (herbivore vs carnivore digestion)",
+   "status": "todo"
+  },
+  {
+   "id": "kaan-sunte",
+   "subject": "science",
+   "area": "biology",
+   "title": "Hamare kaan kaise sunte hain? (vibration, eardrum)",
+   "status": "todo"
+  },
+  {
+   "id": "jeebh-swaad",
+   "subject": "science",
+   "area": "biology",
+   "title": "Jeebh swaad kaise leti hai? (taste buds)",
+   "status": "todo"
+  },
+  {
+   "id": "garmi-jaanwar",
+   "subject": "science",
+   "area": "biology",
+   "title": "Kaun sa jaanwar sabse zyada garmi sehta hai? (research first, only a verified answer)",
+   "status": "todo"
+  },
+  {
+   "id": "chhipkali-sardi",
+   "subject": "science",
+   "area": "biology",
+   "title": "Sardiyon mein chhipkali aur machhar kyun nahi dikhte? (cold-blooded, hibernation)",
+   "status": "todo"
+  },
+  {
+   "id": "cycle-girna",
+   "subject": "science",
+   "area": "physics",
+   "title": "Chalti cycle kyun nahi girti, khadi cycle kyun gir jaati hai? (research a kid-level verified explanation)",
+   "status": "todo"
+  },
+  {
+   "id": "mitochondria",
+   "subject": "science",
+   "area": "biology",
+   "title": "Mitochondria kya hai? (cell ka power house)",
+   "status": "todo"
+  },
+  {
+   "id": "cell-kya",
+   "subject": "science",
+   "area": "biology",
+   "title": "Cell kya hai? (zindagi ki sabse chhoti unit)",
+   "status": "todo"
+  },
+  {
+   "id": "tissue-kya",
+   "subject": "science",
+   "area": "biology",
+   "title": "Tissue kya hota hai? (same kaam wale cells ka group)",
+   "status": "todo"
+  },
+  {
+   "id": "dil-kaam",
+   "subject": "science",
+   "area": "biology",
+   "title": "Dil kya kaam karta hai? (pump)",
+   "status": "todo"
+  },
+  {
+   "id": "phephde",
+   "subject": "science",
+   "area": "biology",
+   "title": "Phephde kya karte hain? (oxygen andar, CO2 bahar)",
+   "status": "todo"
+  },
+  {
+   "id": "pankha",
+   "subject": "science",
+   "area": "physics",
+   "title": "Pankha kaise chalta hai? (electric motor)",
+   "status": "todo"
+  },
+  {
+   "id": "motor",
+   "subject": "science",
+   "area": "physics",
+   "title": "Motor kaise kaam karti hai? (magnet + current)",
+   "status": "todo"
+  },
+  {
+   "id": "electricity",
+   "subject": "science",
+   "area": "physics",
+   "title": "Electricity kya hai? (electrons ka behna)",
+   "status": "todo"
+  },
+  {
+   "id": "capacitor",
+   "subject": "science",
+   "area": "physics",
+   "title": "Capacitor kya hai? (charge store karne wala dabba)",
+   "status": "todo"
+  },
+  {
+   "id": "padarth",
+   "subject": "science",
+   "area": "chemistry",
+   "title": "Padarth kya hai? (jo jagah ghere aur jiska mass ho; solid, liquid, gas)",
+   "status": "todo"
+  },
+  {
+   "id": "chemical-reaction",
+   "subject": "science",
+   "area": "chemistry",
+   "title": "Chemical reaction kya hai? (naya padarth banta hai: doodh se dahi, lohe par jang)",
+   "status": "todo"
+  },
+  {
+   "id": "barf-tairti",
+   "subject": "science",
+   "area": "physics",
+   "title": "Barf paani par kyun tairti hai? (density)",
+   "status": "todo"
+  },
+  {
+   "id": "namak-ghulna",
+   "subject": "science",
+   "area": "chemistry",
+   "title": "Namak paani mein kahan gayab ho jaata hai? (solution)",
+   "status": "todo"
+  },
+  {
+   "id": "bijli-kadak",
+   "subject": "science",
+   "area": "physics",
+   "title": "Bijli pehle dikhti hai, awaaz baad mein kyun? (light fast, sound slow)",
+   "status": "todo"
+  },
+  {
+   "id": "pyaaz-aansu",
+   "subject": "science",
+   "area": "chemistry",
+   "title": "Pyaaz kaatne par aansu kyun aate hain?",
+   "status": "todo"
+  },
+  {
+   "id": "ullu-raat",
+   "subject": "science",
+   "area": "biology",
+   "title": "Ullu raat mein kaise dekhta hai?",
+   "status": "todo"
+  },
+  {
+   "id": "magnet",
+   "subject": "science",
+   "area": "physics",
+   "title": "Magnet lohe ko kyun kheenchta hai?",
+   "status": "todo"
+  },
+  {
+   "id": "is-are",
+   "subject": "grammar",
+   "area": "grammar",
+   "title": "Is ya are: 'The news ___ good' (news singular)",
+   "status": "todo"
+  },
+  {
+   "id": "child-children",
+   "subject": "grammar",
+   "area": "grammar",
+   "title": "Child ka plural 'childs' kyun nahi?",
+   "status": "todo"
+  },
+  {
+   "id": "much-many",
+   "subject": "grammar",
+   "area": "grammar",
+   "title": "Much ya many: paani gin nahi sakte, toffee gin sakte hain",
+   "status": "todo"
+  },
+  {
+   "id": "was-were",
+   "subject": "grammar",
+   "area": "grammar",
+   "title": "'I was' par 'you were' kyun?",
+   "status": "todo"
+  },
+  {
+   "id": "comparative",
+   "subject": "grammar",
+   "area": "grammar",
+   "title": "Good ka 'gooder' kyun nahi, 'better' kyun?",
+   "status": "todo"
+  },
+  {
+   "id": "his-her",
+   "subject": "grammar",
+   "area": "grammar",
+   "title": "His aur her mein farq",
+   "status": "todo"
+  },
+  {
+   "id": "few-little",
+   "subject": "grammar",
+   "area": "grammar",
+   "title": "Few ya little",
+   "status": "todo"
+  },
+  {
+   "id": "since-for",
+   "subject": "grammar",
+   "area": "grammar",
+   "title": "Since ya for",
+   "status": "todo"
+  },
+  {
+   "id": "noun",
+   "subject": "grammar",
+   "area": "grammar",
+   "title": "Noun kya hai? (naam wale shabd)",
+   "status": "todo"
+  },
+  {
+   "id": "verb",
+   "subject": "grammar",
+   "area": "grammar",
+   "title": "Verb kya hai? (kaam wale shabd)",
+   "status": "todo"
+  }
+ ]
+}
