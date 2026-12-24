@@ -1,0 +1,700 @@
+{
+ "note": "Kids series format (owner, 2026-12-24 night, approved): every topic/chapter = a series of 4-9 parts (never 10+), each part ONE small idea, 40-50 s, Hook -> Retention -> Payoff, practice question for comments, Hindi captions. Daily 4 = one part from each active series: A science 14:00, B science 14:01, C maths 14:02, D maths 14:03. Never two parts of one series on one day. When a series is finished, the slot takes the next series of its subject from the queue (pick a look not used by the other active series). Previous part's practice answer = first line of the post caption.",
+ "slots": {
+  "A": {
+   "subject": "science",
+   "time": "14:00",
+   "series": "S-koshika"
+  },
+  "B": {
+   "subject": "science",
+   "time": "14:01",
+   "series": "S-padarth"
+  },
+  "C": {
+   "subject": "maths",
+   "time": "14:02",
+   "series": "M-labh-haani"
+  },
+  "D": {
+   "subject": "maths",
+   "time": "14:03",
+   "series": "M-ghadi"
+  }
+ },
+ "queue": {
+  "science": [
+   "S-shareer",
+   "S-mishran",
+   "S-paramanu",
+   "S-abhikriya",
+   "S-kheti",
+   "S-bijli"
+  ],
+  "maths": [
+   "M-formule",
+   "M-naav",
+   "M-ausat",
+   "M-byaaj",
+   "M-chaal"
+  ]
+ },
+ "series": {
+  "S-koshika": {
+   "name": "कोशिका",
+   "subject": "science",
+   "look": "softpop",
+   "col": "#ff6a5a",
+   "parts": [
+    {
+     "n": 1,
+     "title": "कोशिका क्या है?",
+     "plan": "ईंटों से दीवार = कोशिकाओं से जीव; सबसे छोटी इकाई; 1665 रॉबर्ट हुक, कॉर्क, छत्ते जैसे खाने; अमीबा = 1 कोशिका",
+     "status": "ready",
+     "date": "2026-12-25",
+     "file": "videos/2026-12-25/1-koshika-1.mp4",
+     "practice_q": "क्या पत्थर कोशिकाओं से बना होता है?",
+     "practice_answer": "नहीं, पत्थर निर्जीव है, उसमें कोशिकाएँ नहीं होतीं"
+    },
+    {
+     "n": 2,
+     "title": "कोशिका का गेट: Cell Membrane",
+     "plan": "कौन अंदर-बाहर जाए वो तय करती है (स्कूल का गेट-कीपर); पतली, लचीली",
+     "status": "todo"
+    },
+    {
+     "n": 3,
+     "title": "कंट्रोल रूम: Nucleus",
+     "plan": "कोशिका का दिमाग/कंट्रोल रूम; सारे काम के निर्देश",
+     "status": "todo"
+    },
+    {
+     "n": 4,
+     "title": "पावर हाउस: Mitochondria",
+     "plan": "खाने से ऊर्जा बनाता है, इसलिए कोशिका का पावर हाउस",
+     "status": "todo"
+    },
+    {
+     "n": 5,
+     "title": "पत्तियाँ हरी क्यों? पादप कोशिका",
+     "plan": "Cell Wall (मज़बूत दीवार) + Chloroplast (हरा, chlorophyll, खाना बनाता)",
+     "status": "todo"
+    },
+    {
+     "n": 6,
+     "title": "Vacuole: कोशिका की पानी की टंकी",
+     "plan": "पौधों की कोशिका में बड़ी रसधानी; पौधा तना रहता है",
+     "status": "todo"
+    },
+    {
+     "n": 7,
+     "title": "Tissue: कोशिकाओं की टीम",
+     "plan": "एक जैसा काम करने वाली कोशिकाओं का समूह; जैसे क्रिकेट टीम; मांसपेशी, खून",
+     "status": "todo"
+    }
+   ]
+  },
+  "S-padarth": {
+   "name": "पदार्थ",
+   "subject": "science",
+   "look": "desi",
+   "col": "#2a9ad0",
+   "parts": [
+    {
+     "n": 1,
+     "title": "पदार्थ क्या है?",
+     "plan": "जगह घेरे + द्रव्यमान; किताब/पानी/पत्थर; गुब्बारा, भरी गेंद भारी; हवा भी पदार्थ",
+     "status": "ready",
+     "date": "2026-12-25",
+     "file": "videos/2026-12-25/2-padarth-1.mp4",
+     "practice_q": "ख़ुशबू पदार्थ है या नहीं?",
+     "practice_answer": "हाँ, ख़ुशबू के कण हवा में फैलते हैं, जगह घेरते हैं: पदार्थ है"
+    },
+    {
+     "n": 2,
+     "title": "पदार्थ छोटे-छोटे कणों से बना है",
+     "plan": "चीनी पानी में घुलकर कहाँ गई? कणों के बीच की जगह में",
+     "status": "todo"
+    },
+    {
+     "n": 3,
+     "title": "कण हमेशा हिलते रहते हैं",
+     "plan": "अगरबत्ती/ख़ुशबू पूरे कमरे में क्यों फैलती है (diffusion); गर्म पानी में तेज़",
+     "status": "todo"
+    },
+    {
+     "n": 4,
+     "title": "ठोस, द्रव और गैस",
+     "plan": "कण कितने पास: ठोस (कसकर), द्रव (थोड़े दूर, बहते), गैस (बहुत दूर, भागते)",
+     "status": "todo"
+    },
+    {
+     "n": 5,
+     "title": "अवस्था बदलना",
+     "plan": "बर्फ → पानी → भाप; गर्मी देने पर कण दूर; 0°C पर बर्फ पिघलती, 100°C पर पानी उबलता",
+     "status": "todo"
+    },
+    {
+     "n": 6,
+     "title": "वाष्पीकरण से ठंडक",
+     "plan": "मटका, पसीना, गीले कपड़े; पानी उड़ते समय गर्मी ले जाता",
+     "status": "todo"
+    }
+   ]
+  },
+  "M-labh-haani": {
+   "name": "प्रतिशत से लाभ-हानि",
+   "hud": "लाभ-हानि",
+   "subject": "maths",
+   "look": "storybook",
+   "col": "#d9531e",
+   "parts": [
+    {
+     "n": 1,
+     "title": "प्रतिशत का मतलब",
+     "plan": "सौ में से कितना; 40/50 = 80% > 75/100; ट्रिक: नीचे को 100 बनाओ",
+     "status": "ready",
+     "date": "2026-12-25",
+     "file": "videos/2026-12-25/3-labh-haani-1.mp4",
+     "practice_q": "20 में से 15, कितने प्रतिशत?",
+     "practice_answer": "15/20 = 75/100 = 75%"
+    },
+    {
+     "n": 2,
+     "title": "भिन्न से प्रतिशत सेकंड में",
+     "plan": "½ = 50%, ¼ = 25%, ⅕ = 20%, ⅛ = 12.5%, ⅓ = 33.33%; रोटी/पिज़्ज़ा के टुकड़े",
+     "status": "todo"
+    },
+    {
+     "n": 3,
+     "title": "क्रय मूल्य, विक्रय मूल्य, लाभ, हानि",
+     "plan": "दुकानदार ने ₹ में ख़रीदा (CP), बेचा (SP); SP > CP = लाभ, SP < CP = हानि",
+     "status": "todo"
+    },
+    {
+     "n": 4,
+     "title": "लाभ प्रतिशत",
+     "plan": "लाभ% = लाभ/CP × 100, हमेशा CP पर (नया सवाल, पुराने exam वाले से अलग)",
+     "status": "todo"
+    },
+    {
+     "n": 5,
+     "title": "हानि प्रतिशत",
+     "plan": "हानि% = हानि/CP × 100",
+     "status": "todo"
+    },
+    {
+     "n": 6,
+     "title": "छूट (Discount)",
+     "plan": "अंकित मूल्य (MP) पर छूट; ₹ में बचत",
+     "status": "todo"
+    },
+    {
+     "n": 7,
+     "title": "लगातार दो छूट",
+     "plan": "20% + 10% = 30% नहीं, 28%; पहली छूट के बाद बचे दाम पर दूसरी",
+     "status": "todo"
+    }
+   ]
+  },
+  "M-ghadi": {
+   "name": "घड़ी के सवाल",
+   "hud": "घड़ी",
+   "subject": "maths",
+   "look": "comic",
+   "col": "#2f6ad0",
+   "parts": [
+    {
+     "n": 1,
+     "title": "हर खाना 30°",
+     "plan": "गोला 360°, 12 अंक, 360 ÷ 12 = 30°; 3 बजे = 3 खाने = 90° (समकोण)",
+     "status": "ready",
+     "date": "2026-12-25",
+     "file": "videos/2026-12-25/4-ghadi-1.mp4",
+     "practice_q": "4 बजे सुइयों के बीच कितना कोण?",
+     "practice_answer": "4 खाने × 30° = 120°"
+    },
+    {
+     "n": 2,
+     "title": "सुइयाँ हर मिनट कितना घूमती हैं?",
+     "plan": "मिनट की सुई 60 मिनट में 360° = 6° प्रति मिनट; घंटे की सुई 12 घंटे में 360° = 30° प्रति घंटा = ½° प्रति मिनट",
+     "status": "todo"
+    },
+    {
+     "n": 3,
+     "title": "घंटे की सुई भी चलती है!",
+     "plan": "3:30 पर घंटे की सुई 3 और 4 के बीच (आधे रास्ते); कोण = 75° (|30×3 − 5.5×30| = |90 − 165| = 75)",
+     "status": "todo"
+    },
+    {
+     "n": 4,
+     "title": "घड़ी का फ़ॉर्मूला",
+     "plan": "कोण = |30H − 5.5M|; उदाहरण 2:20 → |60 − 110| = 50°",
+     "status": "todo"
+    },
+    {
+     "n": 5,
+     "title": "12 घंटे में सुइयाँ कितनी बार मिलती हैं?",
+     "plan": "11 बार (हर 65 5/11 मिनट); 12 नहीं, क्योंकि 11 और 1 के बीच नहीं मिलतीं, 12 बजे ही मिलती हैं",
+     "status": "todo"
+    }
+   ]
+  },
+  "S-shareer": {
+   "name": "हमारा शरीर कैसे चलता है",
+   "hud": "हमारा शरीर",
+   "subject": "science",
+   "look": "pastel",
+   "col": "#e8467a",
+   "parts": [
+    {
+     "n": 1,
+     "title": "दिल: शरीर का पंप",
+     "plan": "दिल खून को पंप करता है; मुट्ठी जितना",
+     "status": "todo"
+    },
+    {
+     "n": 2,
+     "title": "खून का सफ़र",
+     "plan": "नसें: धमनी (दिल से), शिरा (दिल की ओर)",
+     "status": "todo"
+    },
+    {
+     "n": 3,
+     "title": "फेफड़े: साँस का घर",
+     "plan": "ऑक्सीजन अंदर, कार्बन डाइऑक्साइड बाहर",
+     "status": "todo"
+    },
+    {
+     "n": 4,
+     "title": "भैंस की आँत शेर से लंबी क्यों?",
+     "plan": "घास पचाने में देर (शाकाहारी लंबी आँत), मांस जल्दी (मांसाहारी छोटी) — research first",
+     "status": "todo"
+    },
+    {
+     "n": 5,
+     "title": "पेट और पाचन",
+     "plan": "मुँह → ग्रासनली → आमाशय → छोटी आँत → बड़ी आँत",
+     "status": "todo"
+    },
+    {
+     "n": 6,
+     "title": "किडनी: शरीर की छलनी",
+     "plan": "खून साफ़ करके पेशाब बनाती",
+     "status": "todo"
+    },
+    {
+     "n": 7,
+     "title": "दिमाग और नसें",
+     "plan": "संदेश दिमाग तक, जवाब मांसपेशियों तक",
+     "status": "todo"
+    },
+    {
+     "n": 8,
+     "title": "कान कैसे सुनते हैं? जीभ स्वाद कैसे लेती है?",
+     "plan": "कंपन → कान का परदा; taste buds (research first)",
+     "status": "todo"
+    }
+   ]
+  },
+  "S-mishran": {
+   "name": "मिश्रण अलग करने की विधियाँ",
+   "hud": "मिश्रण",
+   "subject": "science",
+   "look": "goldenfilm",
+   "col": "#c08a1a",
+   "parts": [
+    {
+     "n": 1,
+     "title": "छानना",
+     "plan": "चाय की छलनी; बड़े कण अलग",
+     "status": "todo"
+    },
+    {
+     "n": 2,
+     "title": "निथारना",
+     "plan": "मिट्टी वाला पानी, ऊपर का साफ़ पानी",
+     "status": "todo"
+    },
+    {
+     "n": 3,
+     "title": "वाष्पीकरण",
+     "plan": "समुद्र के पानी से नमक",
+     "status": "todo"
+    },
+    {
+     "n": 4,
+     "title": "क्रोमैटोग्राफी",
+     "plan": "स्याही में कितने रंग?",
+     "status": "todo"
+    },
+    {
+     "n": 5,
+     "title": "आसवन",
+     "plan": "भाप बनाकर ठंडा करना, साफ़ पानी",
+     "status": "todo"
+    },
+    {
+     "n": 6,
+     "title": "प्रभाजी आसवन",
+     "plan": "अलग-अलग क्वथनांक वाले द्रव अलग (हवा/पेट्रोलियम)",
+     "status": "todo"
+    }
+   ]
+  },
+  "S-paramanu": {
+   "name": "परमाणु और अणु",
+   "hud": "परमाणु",
+   "subject": "science",
+   "look": "softpop",
+   "col": "#6a3df0",
+   "parts": [
+    {
+     "n": 1,
+     "title": "सब कुछ परमाणु से बना है",
+     "plan": "",
+     "status": "todo"
+    },
+    {
+     "n": 2,
+     "title": "परमाणु कितना छोटा है?",
+     "plan": "(research a verified comparison)",
+     "status": "todo"
+    },
+    {
+     "n": 3,
+     "title": "इलेक्ट्रॉन, प्रोटॉन, न्यूट्रॉन",
+     "plan": "",
+     "status": "todo"
+    },
+    {
+     "n": 4,
+     "title": "अणु क्या है?",
+     "plan": "",
+     "status": "todo"
+    },
+    {
+     "n": 5,
+     "title": "पानी का अणु H₂O",
+     "plan": "",
+     "status": "todo"
+    }
+   ]
+  },
+  "S-abhikriya": {
+   "name": "रासायनिक अभिक्रिया",
+   "hud": "अभिक्रिया",
+   "subject": "science",
+   "look": "comic",
+   "col": "#e8642a",
+   "parts": [
+    {
+     "n": 1,
+     "title": "भौतिक और रासायनिक बदलाव",
+     "plan": "बर्फ पिघलना vs दूध से दही",
+     "status": "todo"
+    },
+    {
+     "n": 2,
+     "title": "लोहे पर जंग क्यों लगता है?",
+     "plan": "लोहा + ऑक्सीजन + नमी",
+     "status": "todo"
+    },
+    {
+     "n": 3,
+     "title": "जलना भी अभिक्रिया है",
+     "plan": "",
+     "status": "todo"
+    },
+    {
+     "n": 4,
+     "title": "अभिक्रिया के संकेत",
+     "plan": "गैस, रंग, गर्मी",
+     "status": "todo"
+    },
+    {
+     "n": 5,
+     "title": "सिरका + बेकिंग सोडा = झाग!",
+     "plan": "",
+     "status": "todo"
+    }
+   ]
+  },
+  "S-kheti": {
+   "name": "खेती और फ़सल",
+   "hud": "खेती",
+   "subject": "science",
+   "look": "desi",
+   "col": "#3fae4a",
+   "parts": [
+    {
+     "n": 1,
+     "title": "मिट्टी तैयार करना",
+     "plan": "जुताई क्यों?",
+     "status": "todo"
+    },
+    {
+     "n": 2,
+     "title": "अच्छे बीज कैसे चुनें?",
+     "plan": "पानी में डालो, ख़राब बीज तैरते",
+     "status": "todo"
+    },
+    {
+     "n": 3,
+     "title": "खाद और उर्वरक",
+     "plan": "फ़र्क़",
+     "status": "todo"
+    },
+    {
+     "n": 4,
+     "title": "राइज़ोबियम: दाल की जड़ों का दोस्त",
+     "plan": "नाइट्रोजन स्थिरीकरण",
+     "status": "todo"
+    },
+    {
+     "n": 5,
+     "title": "सिंचाई",
+     "plan": "ड्रिप, स्प्रिंकलर",
+     "status": "todo"
+    },
+    {
+     "n": 6,
+     "title": "कटाई और भंडारण",
+     "plan": "नीम की पत्तियाँ",
+     "status": "todo"
+    }
+   ]
+  },
+  "S-bijli": {
+   "name": "बिजली, चुंबक और मोटर",
+   "hud": "बिजली",
+   "subject": "science",
+   "look": "goldenfilm",
+   "col": "#ffb21e",
+   "parts": [
+    {
+     "n": 1,
+     "title": "बिजली क्या है?",
+     "plan": "इलेक्ट्रॉनों का बहना",
+     "status": "todo"
+    },
+    {
+     "n": 2,
+     "title": "सर्किट: बिजली का रास्ता",
+     "plan": "बल्ब तभी जलता जब रास्ता पूरा",
+     "status": "todo"
+    },
+    {
+     "n": 3,
+     "title": "चुंबक के दो ध्रुव",
+     "plan": "N, S; समान ध्रुव दूर",
+     "status": "todo"
+    },
+    {
+     "n": 4,
+     "title": "बिजली से चुंबक",
+     "plan": "तार में करंट = चुंबक",
+     "status": "todo"
+    },
+    {
+     "n": 5,
+     "title": "मोटर कैसे घूमती है?",
+     "plan": "चुंबक + करंट = घुमाव",
+     "status": "todo"
+    },
+    {
+     "n": 6,
+     "title": "पंखा कैसे चलता है?",
+     "plan": "अंदर मोटर",
+     "status": "todo"
+    }
+   ]
+  },
+  "M-formule": {
+   "name": "जादुई फ़ॉर्मूले",
+   "hud": "फ़ॉर्मूले",
+   "subject": "maths",
+   "look": "pastel",
+   "col": "#7a3dd0",
+   "parts": [
+    {
+     "n": 1,
+     "title": "(a+b)² चौकोर से",
+     "plan": "a² + 2ab + b² को टाइल से",
+     "status": "todo"
+    },
+    {
+     "n": 2,
+     "title": "21² बिना गुणा",
+     "plan": "(20+1)² = 400 + 40 + 1 = 441",
+     "status": "todo"
+    },
+    {
+     "n": 3,
+     "title": "(a−b)²",
+     "plan": "99² = 10000 − 200 + 1 = 9801",
+     "status": "todo"
+    },
+    {
+     "n": 4,
+     "title": "a² − b²",
+     "plan": "99 × 101 = 100² − 1² = 9999",
+     "status": "todo"
+    },
+    {
+     "n": 5,
+     "title": "5 पर ख़त्म संख्या का वर्ग",
+     "plan": "35² = 3×4 | 25 = 1225",
+     "status": "todo"
+    },
+    {
+     "n": 6,
+     "title": "11 से गुणा ट्रिक",
+     "plan": "23 × 11 = 2 (2+3) 3 = 253",
+     "status": "todo"
+    }
+   ]
+  },
+  "M-naav": {
+   "name": "नाव और धारा",
+   "hud": "नाव-धारा",
+   "subject": "maths",
+   "look": "goldenfilm",
+   "col": "#1a9ac0",
+   "parts": [
+    {
+     "n": 1,
+     "title": "दूरी = चाल × समय",
+     "plan": "",
+     "status": "todo"
+    },
+    {
+     "n": 2,
+     "title": "धारा के साथ: नाव + धारा",
+     "plan": "",
+     "status": "todo"
+    },
+    {
+     "n": 3,
+     "title": "धारा के उलटी: नाव − धारा",
+     "plan": "",
+     "status": "todo"
+    },
+    {
+     "n": 4,
+     "title": "नाव और धारा की चाल निकालो",
+     "plan": "नाव = (D+U)/2, धारा = (D−U)/2",
+     "status": "todo"
+    },
+    {
+     "n": 5,
+     "title": "समय वाला सवाल",
+     "plan": "",
+     "status": "todo"
+    }
+   ]
+  },
+  "M-ausat": {
+   "name": "औसत",
+   "subject": "maths",
+   "look": "storybook",
+   "col": "#2a9a5a",
+   "parts": [
+    {
+     "n": 1,
+     "title": "औसत क्या है?",
+     "plan": "",
+     "status": "todo"
+    },
+    {
+     "n": 2,
+     "title": "औसत सेकंड में",
+     "plan": "",
+     "status": "todo"
+    },
+    {
+     "n": 3,
+     "title": "एक नया नंबर जुड़ा तो?",
+     "plan": "",
+     "status": "todo"
+    },
+    {
+     "n": 4,
+     "title": "औसत ट्रिक",
+     "plan": "",
+     "status": "todo"
+    }
+   ]
+  },
+  "M-byaaj": {
+   "name": "साधारण ब्याज",
+   "subject": "maths",
+   "look": "desi",
+   "col": "#b07a2a",
+   "parts": [
+    {
+     "n": 1,
+     "title": "ब्याज क्या है?",
+     "plan": "",
+     "status": "todo"
+    },
+    {
+     "n": 2,
+     "title": "SI = P × R × T / 100",
+     "plan": "",
+     "status": "todo"
+    },
+    {
+     "n": 3,
+     "title": "दुगुना कब होगा?",
+     "plan": "",
+     "status": "todo"
+    },
+    {
+     "n": 4,
+     "title": "ब्याज के सवाल",
+     "plan": "",
+     "status": "todo"
+    }
+   ]
+  },
+  "M-chaal": {
+   "name": "चाल, समय और दूरी",
+   "subject": "maths",
+   "look": "comic",
+   "col": "#e8343c",
+   "parts": [
+    {
+     "n": 1,
+     "title": "चाल क्या है?",
+     "plan": "",
+     "status": "todo"
+    },
+    {
+     "n": 2,
+     "title": "km/h से m/s",
+     "plan": "× 5/18",
+     "status": "todo"
+    },
+    {
+     "n": 3,
+     "title": "औसत चाल",
+     "plan": "",
+     "status": "todo"
+    },
+    {
+     "n": 4,
+     "title": "ट्रेन पुल पार करे",
+     "plan": "",
+     "status": "todo"
+    },
+    {
+     "n": 5,
+     "title": "दो ट्रेनें आमने-सामने",
+     "plan": "",
+     "status": "todo"
+    }
+   ]
+  }
+ }
+}
