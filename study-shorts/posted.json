@@ -260,5 +260,53 @@
   "instagram": "6b2c3eb22880381f191610a3",
   "youtube_zernio": "6b2c3eddb6b844a833b96c0b",
   "dueAt": "2026-12-24T14:02:00+05:30"
+ },
+ {
+  "date": "2026-12-24",
+  "format": "kids",
+  "subject": "science",
+  "title": "Aasmaan neela kyun?",
+  "look": "softpop",
+  "file": "videos/2026-12-24/kids-1-aasmaan-neela.mp4",
+  "instagram": "6b2d18be19ced2050ab7748e",
+  "youtube_zernio": "6b2d18c009ccd766f49232a3",
+  "dueAt": "2026-12-24T18:50:00+05:30",
+  "note": "first kids day; posted in the evening because the owner's order came after 18:00"
+ },
+ {
+  "date": "2026-12-24",
+  "format": "kids",
+  "subject": "science",
+  "title": "Ped paani upar kaise le jaata hai?",
+  "look": "storybook",
+  "file": "videos/2026-12-24/kids-2-ped-paani.mp4",
+  "instagram": "6b2d18becf4001168b7b67cf",
+  "youtube_zernio": "6b2d18c27ea9989d0cc05422",
+  "dueAt": "2026-12-24T18:51:00+05:30",
+  "note": "first kids day; posted in the evening because the owner's order came after 18:00"
+ },
+ {
+  "date": "2026-12-24",
+  "format": "kids",
+  "subject": "science",
+  "title": "Kutta jeebh bahar kyun nikaalta hai?",
+  "look": "comic",
+  "file": "videos/2026-12-24/kids-3-kutta-jeebh.mp4",
+  "instagram": "6b2d18bfcf4001168b7b67d0",
+  "youtube_zernio": "6b2d18c4c766ca31517a4999",
+  "dueAt": "2026-12-24T18:52:00+05:30",
+  "note": "first kids day; posted in the evening because the owner's order came after 18:00"
+ },
+ {
+  "date": "2026-12-24",
+  "format": "kids",
+  "subject": "grammar",
+  "title": "'An hour' par 'a university' kyun?",
+  "look": "pastel",
+  "file": "videos/2026-12-24/kids-4-an-hour.mp4",
+  "instagram": "6b2d18bf19ced2050ab77490",
+  "youtube_zernio": "6b2d18c56d67f10cb0f6ef78",
+  "dueAt": "2026-12-24T18:53:00+05:30",
+  "note": "first kids day; posted in the evening because the owner's order came after 18:00"
  }
 ]

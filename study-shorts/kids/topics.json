@@ -8,7 +8,7 @@
   "desi",
   "goldenfilm"
  ],
- "next_look": 0,
+ "next_look": 4,
  "topics": [
   {
    "id": "aasmaan-neela",
@@ -20,7 +20,9 @@
    "practice": "Shaam ko aasmaan naarangi kyun? (answer: shaam ko roshni zyada hawa paar karti hai, neeli raaste mein bikhar jaati hai, laal-naarangi hum tak pahunchti hai)",
    "sources": [
     "https://www.rmg.co.uk/stories/space-astronomy/why-sky-blue"
-   ]
+   ],
+   "file": "videos/2026-12-24/kids-1-aasmaan-neela.mp4",
+   "look": "softpop"
   },
   {
    "id": "ped-paani",
@@ -32,7 +34,9 @@
    "practice": "Cactus ki pattiyan kaante jaisi kyun? (answer: paani kam udey, transpiration kam ho)",
    "sources": [
     "https://www.shaalaa.com/question-bank-solutions/water-reaches-great-heights-in-the-trees-because-of-suction-pull-caused-by-_______15896"
-   ]
+   ],
+   "file": "videos/2026-12-24/kids-2-ped-paani.mp4",
+   "look": "storybook"
   },
   {
    "id": "kutta-jeebh",
@@ -44,7 +48,9 @@
    "practice": "Matke ka paani thanda kyun? (answer: matke ke chhedon se paani bhaap banta hai, evaporation se thandak)",
    "sources": [
     "https://www.akc.org/expert-advice/health/general-health/do-dogs-sweat/"
-   ]
+   ],
+   "file": "videos/2026-12-24/kids-3-kutta-jeebh.mp4",
+   "look": "comic"
   },
   {
    "id": "an-hour",
@@ -54,7 +60,9 @@
    "status": "posted",
    "date": "2026-12-24",
    "practice": "___ honest boy (answer: an, H silent)",
-   "sources": []
+   "sources": [],
+   "file": "videos/2026-12-24/kids-4-an-hour.mp4",
+   "look": "pastel"
   },
   {
    "id": "pattiyan-hari",
