@@ -1,5 +1,5 @@
 {
- "note": "Kids 'Kyun?' shorts from 2026-12-24 evening (owner's order). Daily 3 science + 1 grammar. Pick todo topics, research each fact (NCERT class 6-9 / Wikipedia / reliable source), save sources, set status posted after scheduling. Never repeat a posted topic. Add new creative 'kyun' topics when fewer than 12 todo remain.",
+ "note": "Kids shorts. From 2026-12-25 (owner, 2026-12-24 night): daily 2 science + 2 maths, Hindi (Devanagari) captions; grammar paused. Pick todo topics, research/solve each, save sources, set status posted after scheduling. Never repeat a posted topic. Add new topics when fewer than 10 todo of a subject remain.",
  "looks_cycle": [
   "softpop",
   "storybook",
@@ -237,69 +237,209 @@
    "subject": "grammar",
    "area": "grammar",
    "title": "Is ya are: 'The news ___ good' (news singular)",
-   "status": "todo"
+   "status": "paused"
   },
   {
    "id": "child-children",
    "subject": "grammar",
    "area": "grammar",
    "title": "Child ka plural 'childs' kyun nahi?",
-   "status": "todo"
+   "status": "paused"
   },
   {
    "id": "much-many",
    "subject": "grammar",
    "area": "grammar",
    "title": "Much ya many: paani gin nahi sakte, toffee gin sakte hain",
-   "status": "todo"
+   "status": "paused"
   },
   {
    "id": "was-were",
    "subject": "grammar",
    "area": "grammar",
    "title": "'I was' par 'you were' kyun?",
-   "status": "todo"
+   "status": "paused"
   },
   {
    "id": "comparative",
    "subject": "grammar",
    "area": "grammar",
    "title": "Good ka 'gooder' kyun nahi, 'better' kyun?",
-   "status": "todo"
+   "status": "paused"
   },
   {
    "id": "his-her",
    "subject": "grammar",
    "area": "grammar",
    "title": "His aur her mein farq",
-   "status": "todo"
+   "status": "paused"
   },
   {
    "id": "few-little",
    "subject": "grammar",
    "area": "grammar",
    "title": "Few ya little",
-   "status": "todo"
+   "status": "paused"
   },
   {
    "id": "since-for",
    "subject": "grammar",
    "area": "grammar",
    "title": "Since ya for",
-   "status": "todo"
+   "status": "paused"
   },
   {
    "id": "noun",
    "subject": "grammar",
    "area": "grammar",
    "title": "Noun kya hai? (naam wale shabd)",
-   "status": "todo"
+   "status": "paused"
   },
   {
    "id": "verb",
    "subject": "grammar",
    "area": "grammar",
    "title": "Verb kya hai? (kaam wale shabd)",
+   "status": "paused"
+  },
+  {
+   "id": "pratishat-matlab",
+   "subject": "maths",
+   "area": "maths",
+   "title": "प्रतिशत मतलब क्या? (50 में से 40 नंबर = कितने %?)",
+   "status": "todo"
+  },
+  {
+   "id": "labh-pratishat",
+   "subject": "maths",
+   "area": "maths",
+   "title": "लाभ प्रतिशत: हमेशा ख़रीद (CP) पर",
+   "status": "todo"
+  },
+  {
+   "id": "haani-pratishat",
+   "subject": "maths",
+   "area": "maths",
+   "title": "हानि प्रतिशत",
+   "status": "todo"
+  },
+  {
+   "id": "chhoot",
+   "subject": "maths",
+   "area": "maths",
+   "title": "छूट (discount): ₹ पर सीधी छूट",
+   "status": "todo"
+  },
+  {
+   "id": "do-baar-chhoot",
+   "subject": "maths",
+   "area": "maths",
+   "title": "20% + 10% छूट = 30% नहीं! (लगातार दो छूट)",
+   "status": "todo"
+  },
+  {
+   "id": "badha-ghata",
+   "subject": "maths",
+   "area": "maths",
+   "title": "10% बढ़ाया फिर 10% घटाया: वही दाम नहीं, 1% कम",
+   "status": "todo"
+  },
+  {
+   "id": "pandrah-pratishat",
+   "subject": "maths",
+   "area": "maths",
+   "title": "15% सेकंड में: 10% + 5% ट्रिक",
+   "status": "todo"
+  },
+  {
+   "id": "a-plus-b-square",
+   "subject": "maths",
+   "area": "maths",
+   "title": "(a+b)² = a² + 2ab + b² (चौकोर से समझो; 11² या 21² बिना गुणा)",
+   "status": "todo"
+  },
+  {
+   "id": "a-minus-b-square",
+   "subject": "maths",
+   "area": "maths",
+   "title": "(a−b)² = a² − 2ab + b² (99² आसानी से)",
+   "status": "todo"
+  },
+  {
+   "id": "a2-b2",
+   "subject": "maths",
+   "area": "maths",
+   "title": "a² − b² = (a+b)(a−b): 99 × 101 सेकंड में",
+   "status": "todo"
+  },
+  {
+   "id": "paanch-varg",
+   "subject": "maths",
+   "area": "maths",
+   "title": "5 पर ख़त्म होने वाली संख्या का वर्ग (25², 35²) ट्रिक",
+   "status": "todo"
+  },
+  {
+   "id": "gyarah-guna",
+   "subject": "maths",
+   "area": "maths",
+   "title": "11 से गुणा ट्रिक",
+   "status": "todo"
+  },
+  {
+   "id": "naav-dhaara",
+   "subject": "maths",
+   "area": "maths",
+   "title": "नाव और धारा: धारा के साथ = नाव + धारा, उलटी = नाव − धारा",
+   "status": "todo"
+  },
+  {
+   "id": "ghadi-kon",
+   "subject": "maths",
+   "area": "maths",
+   "title": "घड़ी: 3 बजे सुइयों के बीच कितना कोण? (हर घंटा = 30°)",
+   "status": "todo"
+  },
+  {
+   "id": "ghadi-kon-formula",
+   "subject": "maths",
+   "area": "maths",
+   "title": "घड़ी का फ़ॉर्मूला |30H − 5.5M| (जैसे 3:30)",
+   "status": "todo"
+  },
+  {
+   "id": "ghadi-milna",
+   "subject": "maths",
+   "area": "maths",
+   "title": "12 घंटे में सुइयाँ कितनी बार मिलती हैं? (11 बार)",
+   "status": "todo"
+  },
+  {
+   "id": "ausat",
+   "subject": "maths",
+   "area": "maths",
+   "title": "औसत (average) सेकंड में",
+   "status": "todo"
+  },
+  {
+   "id": "chaal-samay-doori",
+   "subject": "maths",
+   "area": "maths",
+   "title": "चाल × समय = दूरी (km/h से m/s: × 5/18)",
+   "status": "todo"
+  },
+  {
+   "id": "saadharan-byaaj",
+   "subject": "maths",
+   "area": "maths",
+   "title": "साधारण ब्याज: SI = P × R × T / 100",
+   "status": "todo"
+  },
+  {
+   "id": "anupaat",
+   "subject": "maths",
+   "area": "maths",
+   "title": "अनुपात (ratio) से बँटवारा",
    "status": "todo"
   }
  ]
