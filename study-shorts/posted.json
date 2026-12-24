@@ -316,5 +316,57 @@
   "note": "first kids day; posted in the evening because the owner's order came after 18:00",
   "youtube_video_id": "ghk4BWl7GNM",
   "status": "published"
+ },
+ {
+  "date": "2026-12-25",
+  "format": "kids",
+  "series": "S-koshika कोशिका",
+  "part": 1,
+  "subject": "science",
+  "look": "softpop",
+  "file": "videos/2026-12-25/1-koshika-1.mp4",
+  "instagram": "6b2d36b57d6a8c0c2275ee84",
+  "youtube_zernio": "6b2d36b7e12fda0dc09c807d",
+  "dueAt": "2026-12-25T14:00:00+05:30",
+  "note": "made and scheduled on 2026-12-24 night (owner approved the series plan)"
+ },
+ {
+  "date": "2026-12-25",
+  "format": "kids",
+  "series": "S-padarth पदार्थ",
+  "part": 1,
+  "subject": "science",
+  "look": "desi",
+  "file": "videos/2026-12-25/2-padarth-1.mp4",
+  "instagram": "6b2d36b6a2e9933895ebafb4",
+  "youtube_zernio": "6b2d36b98958f7ecdceae04b",
+  "dueAt": "2026-12-25T14:01:00+05:30",
+  "note": "made and scheduled on 2026-12-24 night (owner approved the series plan)"
+ },
+ {
+  "date": "2026-12-25",
+  "format": "kids",
+  "series": "M-labh-haani प्रतिशत से लाभ-हानि",
+  "part": 1,
+  "subject": "maths",
+  "look": "storybook",
+  "file": "videos/2026-12-25/3-labh-haani-1.mp4",
+  "instagram": "6b2d36b69b795f9a8da895fb",
+  "youtube_zernio": "6b2d36ba18f6c3912a1bb794",
+  "dueAt": "2026-12-25T14:02:00+05:30",
+  "note": "made and scheduled on 2026-12-24 night (owner approved the series plan)"
+ },
+ {
+  "date": "2026-12-25",
+  "format": "kids",
+  "series": "M-ghadi घड़ी के सवाल",
+  "part": 1,
+  "subject": "maths",
+  "look": "comic",
+  "file": "videos/2026-12-25/4-ghadi-1.mp4",
+  "instagram": "6b2d36b7a2e9933895ebafb6",
+  "youtube_zernio": "6b2d36bd9d10b2db20638edb",
+  "dueAt": "2026-12-25T14:03:00+05:30",
+  "note": "made and scheduled on 2026-12-24 night (owner approved the series plan)"
  }
 ]

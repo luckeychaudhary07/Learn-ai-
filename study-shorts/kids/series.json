@@ -50,11 +50,17 @@
      "n": 1,
      "title": "कोशिका क्या है?",
      "plan": "ईंटों से दीवार = कोशिकाओं से जीव; सबसे छोटी इकाई; 1665 रॉबर्ट हुक, कॉर्क, छत्ते जैसे खाने; अमीबा = 1 कोशिका",
-     "status": "ready",
+     "status": "posted",
      "date": "2026-12-25",
      "file": "videos/2026-12-25/1-koshika-1.mp4",
      "practice_q": "क्या पत्थर कोशिकाओं से बना होता है?",
-     "practice_answer": "नहीं, पत्थर निर्जीव है, उसमें कोशिकाएँ नहीं होतीं"
+     "practice_answer": "नहीं, पत्थर निर्जीव है, उसमें कोशिकाएँ नहीं होतीं",
+     "instagram": "6b2d36b57d6a8c0c2275ee84",
+     "youtube_zernio": "6b2d36b7e12fda0dc09c807d",
+     "dueAt": "2026-12-25T14:00:00+05:30",
+     "sources": [
+      "https://ucmp.berkeley.edu/history/hooke.html"
+     ]
     },
     {
      "n": 2,
@@ -104,11 +110,14 @@
      "n": 1,
      "title": "पदार्थ क्या है?",
      "plan": "जगह घेरे + द्रव्यमान; किताब/पानी/पत्थर; गुब्बारा, भरी गेंद भारी; हवा भी पदार्थ",
-     "status": "ready",
+     "status": "posted",
      "date": "2026-12-25",
      "file": "videos/2026-12-25/2-padarth-1.mp4",
      "practice_q": "ख़ुशबू पदार्थ है या नहीं?",
-     "practice_answer": "हाँ, ख़ुशबू के कण हवा में फैलते हैं, जगह घेरते हैं: पदार्थ है"
+     "practice_answer": "हाँ, ख़ुशबू के कण हवा में फैलते हैं, जगह घेरते हैं: पदार्थ है",
+     "instagram": "6b2d36b6a2e9933895ebafb4",
+     "youtube_zernio": "6b2d36b98958f7ecdceae04b",
+     "dueAt": "2026-12-25T14:01:00+05:30"
     },
     {
      "n": 2,
@@ -153,11 +162,14 @@
      "n": 1,
      "title": "प्रतिशत का मतलब",
      "plan": "सौ में से कितना; 40/50 = 80% > 75/100; ट्रिक: नीचे को 100 बनाओ",
-     "status": "ready",
+     "status": "posted",
      "date": "2026-12-25",
      "file": "videos/2026-12-25/3-labh-haani-1.mp4",
      "practice_q": "20 में से 15, कितने प्रतिशत?",
-     "practice_answer": "15/20 = 75/100 = 75%"
+     "practice_answer": "15/20 = 75/100 = 75%",
+     "instagram": "6b2d36b69b795f9a8da895fb",
+     "youtube_zernio": "6b2d36ba18f6c3912a1bb794",
+     "dueAt": "2026-12-25T14:02:00+05:30"
     },
     {
      "n": 2,
@@ -208,11 +220,14 @@
      "n": 1,
      "title": "हर खाना 30°",
      "plan": "गोला 360°, 12 अंक, 360 ÷ 12 = 30°; 3 बजे = 3 खाने = 90° (समकोण)",
-     "status": "ready",
+     "status": "posted",
      "date": "2026-12-25",
      "file": "videos/2026-12-25/4-ghadi-1.mp4",
      "practice_q": "4 बजे सुइयों के बीच कितना कोण?",
-     "practice_answer": "4 खाने × 30° = 120°"
+     "practice_answer": "4 खाने × 30° = 120°",
+     "instagram": "6b2d36b7a2e9933895ebafb6",
+     "youtube_zernio": "6b2d36bd9d10b2db20638edb",
+     "dueAt": "2026-12-25T14:03:00+05:30"
     },
     {
      "n": 2,
