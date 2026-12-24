@@ -1,5 +1,5 @@
 {
- "note": "IDEAS ONLY since 2026-12-24 night: the daily videos now come from kids/series.json (series with parts). Use these as hooks or new series ideas.",
+ "note": "IDEAS ONLY: the daily videos come from kids/series.json. Since 2026-12-24 20:50 the plan is 3 maths + 1 rotating part (science / English trick / study trick), so the `paused` grammar topics may be used as ideas for the English trick series.",
  "looks_cycle": [
   "softpop",
   "storybook",

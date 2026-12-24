@@ -1,25 +1,36 @@
 {
- "note": "Kids series format (owner, 2026-12-24 night, approved): every topic/chapter = a series of 4-9 parts (never 10+), each part ONE small idea, 40-50 s, Hook -> Retention -> Payoff, practice question for comments, Hindi captions. Daily 4 = one part from each active series: A science 14:00, B science 14:01, C maths 14:02, D maths 14:03. Never two parts of one series on one day. When a series is finished, the slot takes the next series of its subject from the queue (pick a look not used by the other active series). Previous part's practice answer = first line of the post caption.",
+ "note": "Kids series format. NEWEST PLAN (owner, 2026-12-24 20:50, starts with the reels of 2026-12-26): daily 4 = 3 MATHS parts (slot A 14:00, B 14:01, C 14:02) + 1 ROTATING part (slot D 14:03: science, English trick, study trick, then again). Why: the reel '500 की साइकिल 600 में बेची' reached about 10,000 views; see KIDS.md. Every topic = a series of 4-9 parts (never 10+), each part ONE small idea, 40-48 s, understandable alone. Never two parts of one series on one day. When a maths series is finished, its slot takes the next one from queue.maths (a look not used by the other active maths series). 'hook' = the question to open with, 'options' = the four choices, 'trap' = the wrong option people get from the usual mistake, 'answer' = checked answer, 'practice_q'/'practice_answer' = the closing question. Solve everything again before making the part.",
  "slots": {
   "A": {
-   "subject": "science",
+   "subject": "maths",
    "time": "14:00",
-   "series": "S-koshika"
+   "series": "M-chhoot"
   },
   "B": {
-   "subject": "science",
+   "subject": "maths",
    "time": "14:01",
-   "series": "S-padarth"
+   "series": "M-labh-haani"
   },
   "C": {
    "subject": "maths",
    "time": "14:02",
-   "series": "M-labh-haani"
+   "series": "M-ghadi"
   },
   "D": {
-   "subject": "maths",
    "time": "14:03",
-   "series": "M-ghadi"
+   "rotation": [
+    "science",
+    "english",
+    "study"
+   ],
+   "rotation_start": "2026-12-26",
+   "rule": "kind = rotation[(date - rotation_start in days) mod 3]. science: of the series in 'science', the one whose last posted part is oldest (tie: first in the list). english and study: the next part of the series given.",
+   "science": [
+    "S-padarth",
+    "S-koshika"
+   ],
+   "english": "E-trick",
+   "study": "T-padhai"
   }
  },
  "queue": {
@@ -66,6 +77,13 @@
      "n": 2,
      "title": "कोशिका का गेट: Cell Membrane",
      "plan": "कौन अंदर-बाहर जाए वो तय करती है (स्कूल का गेट-कीपर); पतली, लचीली",
+     "hook": "किशमिश पानी में रखो तो फूल क्यों जाती है?",
+     "options": [
+      "हवा भर जाती है",
+      "पानी अंदर घुस जाता है",
+      "गर्म हो जाती है"
+     ],
+     "answer": "पानी झिल्ली (Cell Membrane) से अंदर जाता है (research first, NCERT osmosis activity)",
      "status": "todo"
     },
     {
@@ -123,6 +141,13 @@
      "n": 2,
      "title": "पदार्थ छोटे-छोटे कणों से बना है",
      "plan": "चीनी पानी में घुलकर कहाँ गई? कणों के बीच की जगह में",
+     "hook": "चीनी चाय में घुल गई। आख़िर गई कहाँ?",
+     "options": [
+      "ग़ायब हो गई",
+      "पानी के कणों के बीच",
+      "भाप बन गई"
+     ],
+     "answer": "पानी के कणों के बीच",
      "status": "todo"
     },
     {
@@ -175,36 +200,68 @@
      "n": 2,
      "title": "भिन्न से प्रतिशत सेकंड में",
      "plan": "½ = 50%, ¼ = 25%, ⅕ = 20%, ⅛ = 12.5%, ⅓ = 33.33%; रोटी/पिज़्ज़ा के टुकड़े",
+     "hook": "₹240 का 25% कितना? बिना कॉपी-पेन के!",
+     "options": [
+      "₹60",
+      "₹48",
+      "₹25",
+      "₹80"
+     ],
+     "trap": "₹25",
+     "answer": "₹60",
+     "practice_q": "₹160 का 12.5% कितना?",
+     "practice_answer": "₹20",
      "status": "todo"
     },
     {
      "n": 3,
      "title": "क्रय मूल्य, विक्रय मूल्य, लाभ, हानि",
-     "plan": "दुकानदार ने ₹ में ख़रीदा (CP), बेचा (SP); SP > CP = लाभ, SP < CP = हानि",
+     "plan": "ख़रीद मूल्य में ऊपर का ख़र्च भी जुड़ता है: 300 + 60 = 360; 400 − 360 = 40 लाभ; बेचा > लगाया = लाभ, बेचा < लगाया = हानि",
+     "hook": "₹300 में घड़ी ख़रीदी, ₹60 मरम्मत में लगे, ₹400 में बेची। लाभ कितना?",
+     "options": [
+      "₹100",
+      "₹40",
+      "₹60",
+      "₹160"
+     ],
+     "trap": "₹100 (मरम्मत भूल गए)",
+     "answer": "₹40",
+     "practice_q": "₹500 में साइकिल ली, ₹100 मरम्मत, ₹650 में बेची, लाभ?",
+     "practice_answer": "₹50",
      "status": "todo"
     },
     {
      "n": 4,
      "title": "लाभ प्रतिशत",
      "plan": "लाभ% = लाभ/CP × 100, हमेशा CP पर (नया सवाल, पुराने exam वाले से अलग)",
+     "hook": "10 पेन ₹100 में ख़रीदे, हर पेन ₹12 में बेचा। लाभ कितने प्रतिशत?",
+     "options": [
+      "2%",
+      "20%",
+      "12%",
+      "16.67%"
+     ],
+     "trap": "16.67% (बेचने वाले दाम पर निकाला)",
+     "answer": "20%",
+     "practice_q": "₹40 की किताब ₹50 में बेची, लाभ कितने प्रतिशत?",
+     "practice_answer": "25%",
      "status": "todo"
     },
     {
      "n": 5,
      "title": "हानि प्रतिशत",
      "plan": "हानि% = हानि/CP × 100",
-     "status": "todo"
-    },
-    {
-     "n": 6,
-     "title": "छूट (Discount)",
-     "plan": "अंकित मूल्य (MP) पर छूट; ₹ में बचत",
-     "status": "todo"
-    },
-    {
-     "n": 7,
-     "title": "लगातार दो छूट",
-     "plan": "20% + 10% = 30% नहीं, 28%; पहली छूट के बाद बचे दाम पर दूसरी",
+     "hook": "₹500 का बल्ला ₹400 में बेचना पड़ा। हानि कितने प्रतिशत?",
+     "options": [
+      "25%",
+      "20%",
+      "10%",
+      "100%"
+     ],
+     "trap": "25% (400 पर निकाला)",
+     "answer": "20%",
+     "practice_q": "₹200 की गेंद ₹150 में बेची, हानि कितने प्रतिशत?",
+     "practice_answer": "25%",
      "status": "todo"
     }
    ]
@@ -233,24 +290,68 @@
      "n": 2,
      "title": "सुइयाँ हर मिनट कितना घूमती हैं?",
      "plan": "मिनट की सुई 60 मिनट में 360° = 6° प्रति मिनट; घंटे की सुई 12 घंटे में 360° = 30° प्रति घंटा = ½° प्रति मिनट",
+     "hook": "मिनट की सुई 10 मिनट में कितने डिग्री घूमती है?",
+     "options": [
+      "10°",
+      "60°",
+      "30°",
+      "100°"
+     ],
+     "trap": "10°",
+     "answer": "60°",
+     "practice_q": "25 मिनट में मिनट की सुई कितना घूमी?",
+     "practice_answer": "150°",
      "status": "todo"
     },
     {
      "n": 3,
      "title": "घंटे की सुई भी चलती है!",
      "plan": "3:30 पर घंटे की सुई 3 और 4 के बीच (आधे रास्ते); कोण = 75° (|30×3 − 5.5×30| = |90 − 165| = 75)",
+     "hook": "3:30 बजे सुइयों के बीच कितना कोण?",
+     "options": [
+      "90°",
+      "75°",
+      "105°",
+      "60°"
+     ],
+     "trap": "90°",
+     "answer": "75°",
+     "practice_q": "6:30 बजे कितना कोण?",
+     "practice_answer": "15°",
      "status": "todo"
     },
     {
      "n": 4,
      "title": "घड़ी का फ़ॉर्मूला",
      "plan": "कोण = |30H − 5.5M|; उदाहरण 2:20 → |60 − 110| = 50°",
+     "hook": "2:20 बजे सुइयों के बीच कितना कोण? 5 सेकंड का फ़ॉर्मूला!",
+     "options": [
+      "60°",
+      "50°",
+      "70°",
+      "110°"
+     ],
+     "trap": "60°",
+     "answer": "50°",
+     "practice_q": "4:40 बजे कितना कोण?",
+     "practice_answer": "100°",
      "status": "todo"
     },
     {
      "n": 5,
      "title": "12 घंटे में सुइयाँ कितनी बार मिलती हैं?",
      "plan": "11 बार (हर 65 5/11 मिनट); 12 नहीं, क्योंकि 11 और 1 के बीच नहीं मिलतीं, 12 बजे ही मिलती हैं",
+     "hook": "12 घंटे में दोनों सुइयाँ कितनी बार मिलती हैं?",
+     "options": [
+      "12",
+      "11",
+      "24",
+      "13"
+     ],
+     "trap": "12",
+     "answer": "11",
+     "practice_q": "24 घंटे में कितनी बार?",
+     "practice_answer": "22 बार",
      "status": "todo"
     }
    ]
@@ -707,6 +808,232 @@
      "n": 5,
      "title": "दो ट्रेनें आमने-सामने",
      "plan": "",
+     "status": "todo"
+    }
+   ]
+  },
+  "M-chhoot": {
+   "name": "छूट के सवाल",
+   "hud": "छूट",
+   "subject": "maths",
+   "look": "goldenfilm",
+   "col": "#c0392b",
+   "parts": [
+    {
+     "n": 1,
+     "title": "20% छूट के बाद कितने देने हैं?",
+     "plan": "लाभ-हानि भाग 2 (viral reel) के अंत में इसी 'छूट का हिसाब' का वादा था। 1000 का 20% = 200 छूट, 1000 − 200 = 800; ट्रिक: 20% छूट = 80% दो",
+     "hook": "₹1000 के जूते पर 20% छूट, कितने रुपये देने होंगे?",
+     "options": [
+      "₹980",
+      "₹800",
+      "₹200",
+      "₹880"
+     ],
+     "trap": "₹980 (सीधे 20 घटा दिया)",
+     "answer": "₹800",
+     "practice_q": "₹500 के बैग पर 10% छूट, कितने देने होंगे?",
+     "practice_answer": "₹450",
+     "status": "todo"
+    },
+    {
+     "n": 2,
+     "title": "20% + 10% छूट = 30%?",
+     "plan": "1000 → 20% छूट → 800 → 10% छूट (80) → 720; कुल छूट 280 = 28%; दूसरी छूट बचे हुए दाम पर",
+     "hook": "पहले 20% छूट, फिर 10% और छूट। कुल कितनी छूट?",
+     "options": [
+      "30%",
+      "28%",
+      "32%",
+      "25%"
+     ],
+     "trap": "30%",
+     "answer": "28%",
+     "practice_q": "10% + 10% छूट, कुल कितनी?",
+     "practice_answer": "19%",
+     "status": "todo"
+    },
+    {
+     "n": 3,
+     "title": "1 के साथ 1 मुफ़्त = कितनी छूट?",
+     "plan": "2 चीज़ों का दाम 200, दिए 100; छूट 100/200 = 50%",
+     "hook": "1 के साथ 1 मुफ़्त! असल में कितने प्रतिशत छूट?",
+     "options": [
+      "100%",
+      "50%",
+      "25%",
+      "75%"
+     ],
+     "trap": "100%",
+     "answer": "50%",
+     "practice_q": "2 के साथ 1 मुफ़्त, कितने प्रतिशत छूट?",
+     "practice_answer": "33.33% (3 में से 1)",
+     "status": "todo"
+    },
+    {
+     "n": 4,
+     "title": "10% बढ़ाया, फिर 10% घटाया",
+     "plan": "100 → 110 → 110 का 10% = 11 → 99; यानी 1% कम",
+     "hook": "₹100 का दाम 10% बढ़ा, फिर 10% घटा। अब कितना?",
+     "options": [
+      "₹100",
+      "₹99",
+      "₹101",
+      "₹90"
+     ],
+     "trap": "₹100",
+     "answer": "₹99",
+     "practice_q": "₹100 पर 20% बढ़ाओ, फिर 20% घटाओ, कितना बचा?",
+     "practice_answer": "₹96",
+     "status": "todo"
+    },
+    {
+     "n": 5,
+     "title": "छूट के बाद असली दाम",
+     "plan": "₹800 = असली दाम का 80%; 10% = 100; असली दाम 1000",
+     "hook": "20% छूट के बाद जूते ₹800 में मिले। असली दाम?",
+     "options": [
+      "₹960",
+      "₹1000",
+      "₹820",
+      "₹880"
+     ],
+     "trap": "₹960 (800 में 20% जोड़ दिया)",
+     "answer": "₹1000",
+     "practice_q": "10% छूट के बाद ₹450 दिए, असली दाम?",
+     "practice_answer": "₹500",
+     "status": "todo"
+    },
+    {
+     "n": 6,
+     "title": "छूट देकर भी दुकानदार को लाभ कैसे?",
+     "plan": "₹100 की चीज़, दाम लिखा 140, 25% छूट = 35, बेची 105 में; लाभ 5%",
+     "hook": "दुकानदार ने दाम 40% बढ़ाकर लिखा, फिर 25% छूट दी। लाभ कितना?",
+     "options": [
+      "15%",
+      "5%",
+      "10%",
+      "हानि"
+     ],
+     "trap": "15% (40 − 25)",
+     "answer": "5%",
+     "practice_q": "दाम 50% बढ़ाकर लिखा, 20% छूट दी, लाभ?",
+     "practice_answer": "20%",
+     "status": "todo"
+    }
+   ]
+  },
+  "E-trick": {
+   "name": "English की ट्रिक",
+   "hud": "English",
+   "subject": "english",
+   "look": "pastel",
+   "col": "#2f6ad0",
+   "note": "One common mistake, one trick, 3 tiny steps worth saving. The tenses reel (2026-12-15) reached 3,097 views and 113 saves.",
+   "parts": [
+    {
+     "n": 1,
+     "title": "Did you went? या Did you go?",
+     "plan": "did आ गया तो verb सादा (V1): did में past पहले से है",
+     "hook": "Did you went to school? इसमें ग़लती कहाँ है?",
+     "answer": "Did you go to school?",
+     "practice_q": "सही करो: I did not saw him.",
+     "practice_answer": "I did not see him.",
+     "status": "todo"
+    },
+    {
+     "n": 2,
+     "title": "Yesterday दिखे तो?",
+     "plan": "yesterday / last / ago = V2 (past), have नहीं",
+     "hook": "I have seen him yesterday. सही या ग़लत?",
+     "answer": "ग़लत: I saw him yesterday.",
+     "practice_q": "सही करो: She has come last night.",
+     "practice_answer": "She came last night.",
+     "status": "todo"
+    },
+    {
+     "n": 3,
+     "title": "Since या For?",
+     "plan": "शुरू होने का समय = since; कितनी देर = for",
+     "hook": "I have been here ___ 2 hours. Since या For?",
+     "answer": "for",
+     "practice_q": "___ Monday: since या for?",
+     "practice_answer": "since",
+     "status": "todo"
+    },
+    {
+     "n": 4,
+     "title": "He don't या He doesn't?",
+     "plan": "he, she, it = doesn't; I, you, we, they = don't; does के बाद verb सादा",
+     "hook": "He don't like milk. ग़लती पकड़ो!",
+     "answer": "He doesn't like milk.",
+     "practice_q": "She ___ play. don't या doesn't?",
+     "practice_answer": "doesn't",
+     "status": "todo"
+    },
+    {
+     "n": 5,
+     "title": "Much या Many?",
+     "plan": "गिन सकते हो = many; गिन नहीं सकते = much",
+     "hook": "How ___ water? Much या Many?",
+     "answer": "much",
+     "practice_q": "How ___ books?",
+     "practice_answer": "many",
+     "status": "todo"
+    },
+    {
+     "n": 6,
+     "title": "In, On या At? (समय)",
+     "plan": "महीना/साल = in; दिन/तारीख़ = on; घड़ी का समय = at",
+     "hook": "I was born ___ Monday. In, On या At?",
+     "answer": "on",
+     "practice_q": "___ 5 o'clock?",
+     "practice_answer": "at",
+     "status": "todo"
+    }
+   ]
+  },
+  "T-padhai": {
+   "name": "पढ़ाई की ट्रिक",
+   "hud": "पढ़ाई",
+   "subject": "study",
+   "look": "desi",
+   "col": "#2e8f3a",
+   "note": "Start with the child's problem, then 3 steps worth saving. Research first: only methods with a reliable source, save the URL, never promise marks. Already posted (do not repeat): Pomodoro, Feynman, Active Recall, 1-3-7 revision. Feynman reel: 54 saves.",
+   "parts": [
+    {
+     "n": 1,
+     "title": "ग़लतियों वाली कॉपी",
+     "plan": "हर ग़लत सवाल + ग़लती क्यों हुई + सही तरीका; हफ़्ते में एक बार दोहराओ",
+     "hook": "वही ग़लती हर test में दोबारा क्यों होती है?",
+     "status": "todo"
+    },
+    {
+     "n": 2,
+     "title": "सवाल मिलाकर करो",
+     "plan": "एक ही तरह के 20 सवाल नहीं, अलग-अलग तरह के मिलाकर (interleaving, research first)",
+     "hook": "घर पर सब आता है, exam में क्यों अटक जाते हो?",
+     "status": "todo"
+    },
+    {
+     "n": 3,
+     "title": "रात भर जागना या सोना?",
+     "plan": "नींद और याददाश्त (research first)",
+     "hook": "Exam से पहले रात भर जागे, फिर भी भूल गए?",
+     "status": "todo"
+    },
+    {
+     "n": 4,
+     "title": "चित्र बनाकर याद करो",
+     "plan": "शब्द + चित्र साथ (dual coding, research first)",
+     "hook": "Definition रट ली, अगले दिन ग़ायब?",
+     "status": "todo"
+    },
+    {
+     "n": 5,
+     "title": "Exam में पहले कौन सा सवाल?",
+     "plan": "पूरा पेपर देखो, जो आता है वो पहले, बाकी निशान लगाओ (research first)",
+     "hook": "पहले ही सवाल में 10 मिनट चले गए?",
      "status": "todo"
     }
    ]
