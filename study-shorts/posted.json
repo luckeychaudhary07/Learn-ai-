@@ -368,5 +368,57 @@
   "youtube_zernio": "6b2d36bd9d10b2db20638edb",
   "dueAt": "2026-12-25T14:03:00+05:30",
   "note": "made and scheduled on 2026-12-24 night (owner approved the series plan)"
+ },
+ {
+  "date": "2026-12-26",
+  "format": "kids",
+  "series": "M-chhoot छूट के सवाल",
+  "part": 1,
+  "subject": "maths",
+  "look": "goldenfilm",
+  "file": "videos/2026-12-26/1-chhoot-1.mp4",
+  "instagram": "6b2f50491190b2fe84e2fe26",
+  "youtube_zernio": "6b2f505f784f77289881f786",
+  "dueAt": "2026-12-26T14:00:00+05:30",
+  "title": "₹1000 के जूते पर 20% छूट, कितने रुपये देने होंगे?"
+ },
+ {
+  "date": "2026-12-26",
+  "format": "kids",
+  "series": "M-labh-haani प्रतिशत से लाभ-हानि",
+  "part": 2,
+  "subject": "maths",
+  "look": "storybook",
+  "file": "videos/2026-12-26/2-labh-haani-2.mp4",
+  "instagram": "6b2f504a3b7750b7ead931d6",
+  "youtube_zernio": "6b2f50622a7f1e27dabfb290",
+  "dueAt": "2026-12-26T14:01:00+05:30",
+  "title": "₹240 के पिज़्ज़ा का 25% भाई ने खाया, कितने रुपये का खाया?"
+ },
+ {
+  "date": "2026-12-26",
+  "format": "kids",
+  "series": "M-ghadi घड़ी के सवाल",
+  "part": 2,
+  "subject": "maths",
+  "look": "comic",
+  "file": "videos/2026-12-26/3-ghadi-2.mp4",
+  "instagram": "6b2f504a1190b2fe84e2fe28",
+  "youtube_zernio": "6b2f5064866876672931686e",
+  "dueAt": "2026-12-26T14:02:00+05:30",
+  "title": "घड़ी में 2 बजे हैं; 10 मिनट बाद मिनट की सुई कितने डिग्री घूमेगी?"
+ },
+ {
+  "date": "2026-12-26",
+  "format": "kids",
+  "series": "S-padarth पदार्थ",
+  "part": 2,
+  "subject": "science",
+  "look": "desi",
+  "file": "videos/2026-12-26/4-padarth-2.mp4",
+  "instagram": "6b2f504a73b72b98a4f93e63",
+  "youtube_zernio": "6b2f506620f2c0f461db55ec",
+  "dueAt": "2026-12-26T14:03:00+05:30",
+  "title": "चाय में चीनी घोली। चीनी अब दिखती नहीं, आख़िर गई कहाँ?"
  }
 ]
