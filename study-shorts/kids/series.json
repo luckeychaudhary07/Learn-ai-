@@ -246,11 +246,14 @@
      "answer": "₹40",
      "practice_q": "₹500 में साइकिल ली, ₹100 मरम्मत, ₹650 में बेची, लाभ?",
      "practice_answer": "₹50",
-     "status": "ready",
+     "status": "posted",
      "date": "2026-12-27",
      "file": "videos/2026-12-27/2-labh-haani-3.mp4",
      "note": "घड़ी की जगह पंखा लिया (उसी दिन घड़ी सीरीज़ भी थी)",
-     "check": "CP 360, SP 400, लाभ 40; दूसरा तरीका 400−300=100, 100−60=40. अभ्यास 650−600=50"
+     "check": "CP 360, SP 400, लाभ 40; दूसरा तरीका 400−300=100, 100−60=40. अभ्यास 650−600=50",
+     "instagram": "6b30a2677c55a0d3257a56d4",
+     "youtube_zernio": "6b30a27f23f20639e8cab02d",
+     "dueAt": "2026-12-27T14:01:00+05:30"
     },
     {
      "n": 4,
@@ -345,10 +348,13 @@
      "answer": "75°",
      "practice_q": "6:30 बजे कितना कोण?",
      "practice_answer": "15°",
-     "status": "ready",
+     "status": "posted",
      "date": "2026-12-27",
      "file": "videos/2026-12-27/3-ghadi-3.mp4",
-     "check": "घंटे की सुई 3.5×30=105°, मिनट 180°, अंतर 75°; दूसरा तरीका |30×3−5.5×30|=75. अभ्यास 6:30: 195−180=15°"
+     "check": "घंटे की सुई 3.5×30=105°, मिनट 180°, अंतर 75°; दूसरा तरीका |30×3−5.5×30|=75. अभ्यास 6:30: 195−180=15°",
+     "instagram": "6b30a26808ffecf39ec8b044",
+     "youtube_zernio": "6b30a280be36c75cf71c99ed",
+     "dueAt": "2026-12-27T14:02:00+05:30"
     },
     {
      "n": 4,
@@ -886,10 +892,13 @@
      "answer": "28%",
      "practice_q": "10% + 10% छूट, कुल कितनी?",
      "practice_answer": "19%",
-     "status": "ready",
+     "status": "posted",
      "date": "2026-12-27",
      "file": "videos/2026-12-27/1-chhoot-2.mp4",
-     "check": "1000→800→720, छूट 280 = 28%; दूसरा तरीका 0.8×0.9 = 0.72 → 28%. अभ्यास 0.9×0.9 = 0.81 → 19% (10+10−1)"
+     "check": "1000→800→720, छूट 280 = 28%; दूसरा तरीका 0.8×0.9 = 0.72 → 28%. अभ्यास 0.9×0.9 = 0.81 → 19% (10+10−1)",
+     "instagram": "6b30a26708ffecf39ec8b03c",
+     "youtube_zernio": "6b30a27d9793ebba59735d0c",
+     "dueAt": "2026-12-27T14:00:00+05:30"
     },
     {
      "n": 3,
@@ -977,7 +986,7 @@
      "answer": "Did you go to school?",
      "practice_q": "सही करो: I did not saw him.",
      "practice_answer": "I did not see him.",
-     "status": "ready",
+     "status": "posted",
      "options": [
       "Did you went?",
       "Did you go?",
@@ -990,7 +999,10 @@
      "sources": [
       "https://learnenglish.britishcouncil.org/english-grammar/past-simple",
       "https://continuingstudies.uvic.ca/elc/studyzone/330/grammar/pastnq"
-     ]
+     ],
+     "instagram": "6b30a26837f76de5f0c70419",
+     "youtube_zernio": "6b30a28279ee7bd2ec511016",
+     "dueAt": "2026-12-27T14:03:00+05:30"
     },
     {
      "n": 2,

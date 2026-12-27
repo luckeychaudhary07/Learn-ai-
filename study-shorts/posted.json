@@ -420,5 +420,57 @@
   "youtube_zernio": "6b2f506620f2c0f461db55ec",
   "dueAt": "2026-12-26T14:03:00+05:30",
   "title": "चाय में चीनी घोली। चीनी अब दिखती नहीं, आख़िर गई कहाँ?"
+ },
+ {
+  "date": "2026-12-27",
+  "format": "kids",
+  "subject": "maths",
+  "series": "M-chhoot",
+  "part": 2,
+  "title": "₹1000 की जैकेट पर 20% फिर 10% छूट, कुल कितनी छूट?",
+  "look": "goldenfilm",
+  "file": "videos/2026-12-27/1-chhoot-2.mp4",
+  "instagram": "6b30a26708ffecf39ec8b03c",
+  "youtube_zernio": "6b30a27d9793ebba59735d0c",
+  "dueAt": "2026-12-27T14:00:00+05:30"
+ },
+ {
+  "date": "2026-12-27",
+  "format": "kids",
+  "subject": "maths",
+  "series": "M-labh-haani",
+  "part": 3,
+  "title": "₹300 का पंखा, ₹60 मरम्मत, ₹400 में बेचा: लाभ कितना?",
+  "look": "storybook",
+  "file": "videos/2026-12-27/2-labh-haani-3.mp4",
+  "instagram": "6b30a2677c55a0d3257a56d4",
+  "youtube_zernio": "6b30a27f23f20639e8cab02d",
+  "dueAt": "2026-12-27T14:01:00+05:30"
+ },
+ {
+  "date": "2026-12-27",
+  "format": "kids",
+  "subject": "maths",
+  "series": "M-ghadi",
+  "part": 3,
+  "title": "3:30 बजे घड़ी की सुइयों के बीच कितना कोण?",
+  "look": "comic",
+  "file": "videos/2026-12-27/3-ghadi-3.mp4",
+  "instagram": "6b30a26808ffecf39ec8b044",
+  "youtube_zernio": "6b30a280be36c75cf71c99ed",
+  "dueAt": "2026-12-27T14:02:00+05:30"
+ },
+ {
+  "date": "2026-12-27",
+  "format": "kids",
+  "subject": "english",
+  "series": "E-trick",
+  "part": 1,
+  "title": "Did you went to school? ग़लती कहाँ है?",
+  "look": "pastel",
+  "file": "videos/2026-12-27/4-english-1.mp4",
+  "instagram": "6b30a26837f76de5f0c70419",
+  "youtube_zernio": "6b30a28279ee7bd2ec511016",
+  "dueAt": "2026-12-27T14:03:00+05:30"
  }
 ]
