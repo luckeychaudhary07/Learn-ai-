@@ -1,3 +1,5 @@
+> **ARCHIVE, NOT IN FORCE since 2026-12-28.** The rules in force are in `../FORMAT.md`. Kept only for the history and the reference episodes.
+
 # Kids shorts (The Wheels of Creativity): 3 maths + 1 rotating SERIES part, daily
 
 **NEWEST owner's order, 2026-12-24 20:50 (this comes FIRST and wins over everything below; valid for the reels of 2026-12-26 and later. The four parts of 2026-12-25 were already scheduled and stay as they are):**

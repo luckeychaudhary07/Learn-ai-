@@ -1,5 +1,5 @@
 {
- "note": "Kids series format. NEWEST PLAN (owner, 2026-12-24 20:50, starts with the reels of 2026-12-26): daily 4 = 3 MATHS parts (slot A 14:00, B 14:01, C 14:02) + 1 ROTATING part (slot D 14:03: science, English trick, study trick, then again). Why: the reel '500 की साइकिल 600 में बेची' reached about 10,000 views; see KIDS.md. Every topic = a series of 4-9 parts (never 10+), each part ONE small idea, 40-48 s, understandable alone. Never two parts of one series on one day. When a maths series is finished, its slot takes the next one from queue.maths (a look not used by the other active maths series). 'hook' = the question to open with, 'options' = the four choices, 'trap' = the wrong option people get from the usual mistake, 'answer' = checked answer, 'practice_q'/'practice_answer' = the closing question. Solve everything again before making the part.",
+ "note": "Since 2026-12-28 for viewers aged 13+ (rules: ../FORMAT.md; 'kids' in this path is only an old file name). Daily 4 = 3 MATHS parts (slot A 14:00, B 16:30, C 19:00) + 1 ROTATING part (slot D 21:00: science, English trick, study trick). Every topic = a series of 4-9 parts (never 10+), each part ONE small idea, 40-48 s, understandable alone. Never two parts of one series on one day. When a maths series is finished, its slot takes the next one from queue.maths (a look not used by the other active maths series). 'hook' = the question or situation to open with, 'options' = the four choices (only used in the SAWAAL format), 'trap' = the wrong answer people get from the usual mistake, 'answer' = checked answer, 'practice_q'/'practice_answer' = the closing question. A part without a hook, or with a plan below the 13+ level, gets a new hook first. Solve everything again before making the part.",
  "slots": {
   "A": {
    "subject": "maths",
@@ -8,16 +8,16 @@
   },
   "B": {
    "subject": "maths",
-   "time": "14:01",
+   "time": "16:30",
    "series": "M-labh-haani"
   },
   "C": {
    "subject": "maths",
-   "time": "14:02",
+   "time": "19:00",
    "series": "M-ghadi"
   },
   "D": {
-   "time": "14:03",
+   "time": "21:00",
    "rotation": [
     "science",
     "english",
@@ -90,31 +90,41 @@
      "n": 3,
      "title": "कंट्रोल रूम: Nucleus",
      "plan": "कोशिका का दिमाग/कंट्रोल रूम; सारे काम के निर्देश",
-     "status": "todo"
+     "status": "todo",
+     "hook": "खून की लाल कोशिका में Nucleus क्यों नहीं होता?",
+     "level": "13+; hook new 2026-12-28, research and solve before making"
     },
     {
      "n": 4,
      "title": "पावर हाउस: Mitochondria",
      "plan": "खाने से ऊर्जा बनाता है, इसलिए कोशिका का पावर हाउस",
-     "status": "todo"
+     "status": "todo",
+     "hook": "दौड़ने वाले की मांसपेशी में mitochondria ज़्यादा क्यों होते हैं?",
+     "level": "13+; hook new 2026-12-28, research and solve before making"
     },
     {
      "n": 5,
      "title": "पत्तियाँ हरी क्यों? पादप कोशिका",
      "plan": "Cell Wall (मज़बूत दीवार) + Chloroplast (हरा, chlorophyll, खाना बनाता)",
-     "status": "todo"
+     "status": "todo",
+     "hook": "पत्ती हरी है, तो जड़ हरी क्यों नहीं?",
+     "level": "13+; hook new 2026-12-28, research and solve before making"
     },
     {
      "n": 6,
      "title": "Vacuole: कोशिका की पानी की टंकी",
      "plan": "पौधों की कोशिका में बड़ी रसधानी; पौधा तना रहता है",
-     "status": "todo"
+     "status": "todo",
+     "hook": "पानी न मिले तो पौधा झुक क्यों जाता है?",
+     "level": "13+; hook new 2026-12-28, research and solve before making"
     },
     {
      "n": 7,
      "title": "Tissue: कोशिकाओं की टीम",
      "plan": "एक जैसा काम करने वाली कोशिकाओं का समूह; जैसे क्रिकेट टीम; मांसपेशी, खून",
-     "status": "todo"
+     "status": "todo",
+     "hook": "कटी उँगली भर जाती है, फिर दिल की चोट पूरी क्यों नहीं भरती?",
+     "level": "13+; hook new 2026-12-28, research and solve before making"
     }
    ]
   },
@@ -167,25 +177,33 @@
      "n": 3,
      "title": "कण हमेशा हिलते रहते हैं",
      "plan": "अगरबत्ती/ख़ुशबू पूरे कमरे में क्यों फैलती है (diffusion); गर्म पानी में तेज़",
-     "status": "todo"
+     "status": "todo",
+     "hook": "गर्म पानी में चाय की पत्ती का रंग जल्दी क्यों फैलता है?",
+     "level": "13+; hook new 2026-12-28, research and solve before making"
     },
     {
      "n": 4,
      "title": "ठोस, द्रव और गैस",
      "plan": "कण कितने पास: ठोस (कसकर), द्रव (थोड़े दूर, बहते), गैस (बहुत दूर, भागते)",
-     "status": "todo"
+     "status": "todo",
+     "hook": "गैस सिलेंडर में इतनी गैस समाती कैसे है?",
+     "level": "13+; hook new 2026-12-28, research and solve before making"
     },
     {
      "n": 5,
      "title": "अवस्था बदलना",
      "plan": "बर्फ → पानी → भाप; गर्मी देने पर कण दूर; 0°C पर बर्फ पिघलती, 100°C पर पानी उबलता",
-     "status": "todo"
+     "status": "todo",
+     "hook": "Pressure cooker में दाल जल्दी क्यों गलती है?",
+     "level": "13+; hook new 2026-12-28, research and solve before making"
     },
     {
      "n": 6,
      "title": "वाष्पीकरण से ठंडक",
      "plan": "मटका, पसीना, गीले कपड़े; पानी उड़ते समय गर्मी ले जाता",
-     "status": "todo"
+     "status": "todo",
+     "hook": "मटके का पानी बिना बिजली के ठंडा कैसे होता है?",
+     "level": "13+; hook new 2026-12-28, research and solve before making"
     }
    ]
   },
@@ -403,19 +421,25 @@
      "n": 1,
      "title": "दिल: शरीर का पंप",
      "plan": "दिल खून को पंप करता है; मुट्ठी जितना",
-     "status": "todo"
+     "status": "todo",
+     "hook": "दौड़ते ही धड़कन तेज़ क्यों हो जाती है?",
+     "level": "13+; hook new 2026-12-28, research and solve before making"
     },
     {
      "n": 2,
      "title": "खून का सफ़र",
      "plan": "नसें: धमनी (दिल से), शिरा (दिल की ओर)",
-     "status": "todo"
+     "status": "todo",
+     "hook": "नसें नीली दिखती हैं, खून तो लाल है?",
+     "level": "13+; hook new 2026-12-28, research and solve before making"
     },
     {
      "n": 3,
      "title": "फेफड़े: साँस का घर",
      "plan": "ऑक्सीजन अंदर, कार्बन डाइऑक्साइड बाहर",
-     "status": "todo"
+     "status": "todo",
+     "hook": "पहाड़ पर साँस क्यों फूलती है?",
+     "level": "13+; hook new 2026-12-28, research and solve before making"
     },
     {
      "n": 4,
@@ -427,19 +451,25 @@
      "n": 5,
      "title": "पेट और पाचन",
      "plan": "मुँह → ग्रासनली → आमाशय → छोटी आँत → बड़ी आँत",
-     "status": "todo"
+     "status": "todo",
+     "hook": "खाना पेट में गलता है, पेट ख़ुद क्यों नहीं गलता?",
+     "level": "13+; hook new 2026-12-28, research and solve before making"
     },
     {
      "n": 6,
      "title": "किडनी: शरीर की छलनी",
      "plan": "खून साफ़ करके पेशाब बनाती",
-     "status": "todo"
+     "status": "todo",
+     "hook": "कम पानी पीने पर पेशाब पीला क्यों होता है?",
+     "level": "13+; hook new 2026-12-28, research and solve before making"
     },
     {
      "n": 7,
      "title": "दिमाग और नसें",
      "plan": "संदेश दिमाग तक, जवाब मांसपेशियों तक",
-     "status": "todo"
+     "status": "todo",
+     "hook": "गर्म तवा छूते ही हाथ सोचने से पहले हट कैसे जाता है?",
+     "level": "13+; hook new 2026-12-28, research and solve before making"
     },
     {
      "n": 8,
@@ -756,25 +786,33 @@
      "n": 1,
      "title": "औसत क्या है?",
      "plan": "",
-     "status": "todo"
+     "status": "todo",
+     "hook": "4 दोस्तों की सैलरी ₹20,000, एक की ₹1,20,000। औसत सच बताता है?",
+     "level": "13+; hook new 2026-12-28, research and solve before making"
     },
     {
      "n": 2,
      "title": "औसत सेकंड में",
      "plan": "",
-     "status": "todo"
+     "status": "todo",
+     "hook": "5 test के marks का औसत बिना जोड़े कैसे निकालें?",
+     "level": "13+; hook new 2026-12-28, research and solve before making"
     },
     {
      "n": 3,
      "title": "एक नया नंबर जुड़ा तो?",
      "plan": "",
-     "status": "todo"
+     "status": "todo",
+     "hook": "औसत 60 है, अगले test में कितने लाओ कि औसत 65 हो जाए?",
+     "level": "13+; hook new 2026-12-28, research and solve before making"
     },
     {
      "n": 4,
      "title": "औसत ट्रिक",
      "plan": "",
-     "status": "todo"
+     "status": "todo",
+     "hook": "जाते समय 40, आते समय 60 की चाल। औसत 50 क्यों नहीं?",
+     "level": "13+; hook new 2026-12-28, research and solve before making"
     }
    ]
   },
@@ -788,25 +826,33 @@
      "n": 1,
      "title": "ब्याज क्या है?",
      "plan": "",
-     "status": "todo"
+     "status": "todo",
+     "hook": "₹10,000 उधार, 2 रुपये सैकड़ा ब्याज। साल का कितने प्रतिशत?",
+     "level": "13+; hook new 2026-12-28, research and solve before making"
     },
     {
      "n": 2,
      "title": "SI = P × R × T / 100",
      "plan": "",
-     "status": "todo"
+     "status": "todo",
+     "hook": "₹5000 पर 8% साधारण ब्याज, 3 साल में कितना?",
+     "level": "13+; hook new 2026-12-28, research and solve before making"
     },
     {
      "n": 3,
      "title": "दुगुना कब होगा?",
      "plan": "",
-     "status": "todo"
+     "status": "todo",
+     "hook": "10% साधारण ब्याज पर पैसा दुगुना कितने साल में?",
+     "level": "13+; hook new 2026-12-28, research and solve before making"
     },
     {
      "n": 4,
      "title": "ब्याज के सवाल",
      "plan": "",
-     "status": "todo"
+     "status": "todo",
+     "hook": "\"0% EMI\" पर ₹500 processing fee। सच में कितना ब्याज?",
+     "level": "13+; hook new 2026-12-28, research and solve before making"
     }
    ]
   },
@@ -820,7 +866,9 @@
      "n": 1,
      "title": "चाल क्या है?",
      "plan": "",
-     "status": "todo"
+     "status": "todo",
+     "hook": "30 km का रास्ता 45 मिनट में। चाल कितनी?",
+     "level": "13+; hook new 2026-12-28, research and solve before making"
     },
     {
      "n": 2,
@@ -832,19 +880,25 @@
      "n": 3,
      "title": "औसत चाल",
      "plan": "",
-     "status": "todo"
+     "status": "todo",
+     "hook": "पहला घंटा 40, दूसरा घंटा 60 की चाल। औसत चाल कितनी?",
+     "level": "13+; hook new 2026-12-28, research and solve before making"
     },
     {
      "n": 4,
      "title": "ट्रेन पुल पार करे",
      "plan": "",
-     "status": "todo"
+     "status": "todo",
+     "hook": "200 m लंबी ट्रेन 300 m का पुल पार करे, कितनी दूरी चली?",
+     "level": "13+; hook new 2026-12-28, research and solve before making"
     },
     {
      "n": 5,
      "title": "दो ट्रेनें आमने-सामने",
      "plan": "",
-     "status": "todo"
+     "status": "todo",
+     "hook": "दो ट्रेनें आमने-सामने, 60 और 40 की चाल। मिलने की चाल कितनी?",
+     "level": "13+; hook new 2026-12-28, research and solve before making"
     }
    ]
   },
@@ -1101,5 +1155,16 @@
     }
    ]
   }
+ },
+ "audience": "13+",
+ "formats": {
+  "order": [
+   "SAWAAL",
+   "GALTI",
+   "KAHANI",
+   "KARKE"
+  ],
+  "start": "2026-12-28",
+  "rule": "format of slot s (A 0, B 1, C 2, D 3) = order[(s + days since start) mod 4]; see ../FORMAT.md §3"
  }
 }
