@@ -288,7 +288,17 @@
      "answer": "20%",
      "practice_q": "₹40 की किताब ₹50 में बेची, लाभ कितने प्रतिशत?",
      "practice_answer": "25%",
-     "status": "todo"
+     "status": "posted",
+     "check": "CP/पेन 10, लाभ 2, 2/10 = 20% (ट्रैप 2/12 = 16.67%); दूसरा तरीका कुल 100 → 120, 20/100 = 20%. ₹12.50 पर 25%. अभ्यास 10/40 = 25%",
+     "note": "B और C के format आपस में बदले (FORMAT.md §3 की इजाज़त): दुकान वाला सवाल KAHANI में, घड़ी GALTI में",
+     "voice2": "Sneha 6b02ffe5-e3cb-48c0-a023-c72f85953375",
+     "date": "2026-12-28",
+     "file": "videos/2026-12-28/2-labh-haani-4.mp4",
+     "instagram": "6b31f419d04507edc8c8b5b5",
+     "youtube_zernio": "6b31f433e7aa08cc01c5d8c7",
+     "dueAt": "2026-12-28T16:30:00+05:30",
+     "style": "KAHANI",
+     "slot": "B"
     },
     {
      "n": 5,
@@ -389,7 +399,15 @@
      "answer": "50°",
      "practice_q": "4:40 बजे कितना कोण?",
      "practice_answer": "100°",
-     "status": "todo"
+     "status": "posted",
+     "check": "2:20: घंटे की सुई 60+10 = 70°, मिनट 120°, कोण 50°; दूसरा तरीका |60−110| = 50. 9:30: |270−165| = 105 (285 vs 180). अभ्यास 4:40: |120−220| = 100 (140 vs 240)",
+     "date": "2026-12-28",
+     "file": "videos/2026-12-28/3-ghadi-4.mp4",
+     "instagram": "6b31f41a65381f754b8ae6a1",
+     "youtube_zernio": "6b31f435f9b1660608c858b3",
+     "dueAt": "2026-12-28T19:00:00+05:30",
+     "style": "GALTI",
+     "slot": "C"
     },
     {
      "n": 5,
@@ -958,7 +976,7 @@
      "n": 3,
      "title": "1 के साथ 1 मुफ़्त = कितनी छूट?",
      "plan": "2 चीज़ों का दाम 200, दिए 100; छूट 100/200 = 50%",
-     "hook": "1 के साथ 1 मुफ़्त! असल में कितने प्रतिशत छूट?",
+     "hook": "₹500 की टी-शर्ट, ऑफ़र: 1 के साथ 1 मुफ़्त! असल में कितने प्रतिशत छूट?",
      "options": [
       "100%",
       "50%",
@@ -969,7 +987,15 @@
      "answer": "50%",
      "practice_q": "2 के साथ 1 मुफ़्त, कितने प्रतिशत छूट?",
      "practice_answer": "33.33% (3 में से 1)",
-     "status": "todo"
+     "status": "posted",
+     "check": "माल ₹1000, दिए ₹500, छूट 500/1000 = 50%; दूसरा तरीका मुफ़्त 1 ÷ कुल 2 = 50%. अभ्यास 2+1: 1/3 = 33.33%",
+     "date": "2026-12-28",
+     "file": "videos/2026-12-28/1-chhoot-3.mp4",
+     "instagram": "6b31f419d04507edc8c8b5ad",
+     "youtube_zernio": "6b31f4318b7a9c181f9d8e8e",
+     "dueAt": "2026-12-28T14:00:00+05:30",
+     "style": "SAWAAL",
+     "slot": "A"
     },
     {
      "n": 4,
@@ -1123,7 +1149,21 @@
      "title": "ग़लतियों वाली कॉपी",
      "plan": "हर ग़लत सवाल + ग़लती क्यों हुई + सही तरीका; हफ़्ते में एक बार दोहराओ",
      "hook": "वही ग़लती हर test में दोबारा क्यों होती है?",
-     "status": "todo"
+     "status": "posted",
+     "practice_q": "पिछले test की एक ग़लती से करके देखो: वजह क्या निकली?",
+     "practice_answer": "(खुला सवाल, हर किसी का अपना जवाब)",
+     "sources": [
+      "https://www.kpu.ca/sites/default/files/Learning%20Centres/Test_UseErrorLogs_SA.pdf",
+      "https://www.edutopia.org/article/tapping-into-the-metacognition-of-mistakes",
+      "https://www.kqed.org/mindshift/63278/the-surprising-effectiveness-of-having-kids-study-why-they-failed"
+     ],
+     "date": "2026-12-28",
+     "file": "videos/2026-12-28/4-padhai-1.mp4",
+     "instagram": "6b31f41a7b4f623d92c74029",
+     "youtube_zernio": "6b31f436b699a9f95a93211d",
+     "dueAt": "2026-12-28T21:00:00+05:30",
+     "style": "KARKE",
+     "slot": "D"
     },
     {
      "n": 2,
