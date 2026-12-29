@@ -9,12 +9,12 @@
   "B": {
    "subject": "maths",
    "time": "16:30",
-   "series": "M-labh-haani"
+   "series": "M-formule"
   },
   "C": {
    "subject": "maths",
    "time": "19:00",
-   "series": "M-ghadi"
+   "series": "M-naav"
   },
   "D": {
    "time": "21:00",
@@ -43,8 +43,6 @@
    "S-bijli"
   ],
   "maths": [
-   "M-formule",
-   "M-naav",
    "M-ausat",
    "M-byaaj",
    "M-chaal"
@@ -77,14 +75,30 @@
      "n": 2,
      "title": "कोशिका का गेट: Cell Membrane",
      "plan": "कौन अंदर-बाहर जाए वो तय करती है (स्कूल का गेट-कीपर); पतली, लचीली",
-     "hook": "किशमिश पानी में रखो तो फूल क्यों जाती है?",
+     "hook": "फूली किशमिश को बहुत नमकीन पानी में डालो, तो क्या होगा?",
      "options": [
-      "हवा भर जाती है",
-      "पानी अंदर घुस जाता है",
-      "गर्म हो जाती है"
+      "और फूलेगी",
+      "सिकुड़ जाएगी",
+      "फट जाएगी",
+      "वैसी ही रहेगी"
      ],
-     "answer": "पानी झिल्ली (Cell Membrane) से अंदर जाता है (research first, NCERT osmosis activity)",
-     "status": "todo"
+     "answer": "सिकुड़ जाएगी (पानी बाहर निकलता है, परासरण)",
+     "status": "posted",
+     "trap": "और फूलेगी",
+     "practice_q": "कटे खीरे पर नमक डालो, तो प्लेट में पानी कहाँ से आता है?",
+     "practice_answer": "खीरे की कोशिकाओं से: बाहर नमक ज़्यादा, तो पानी परासरण से बाहर निकलता है",
+     "sources": [
+      "https://sathee.iitk.ac.in/ncert-books/ncert-books-theory/class-09/nbt-science-09/sci-09-chapter-5-the-fundamental-unit-of-life",
+      "https://vp.hbcse.tifr.res.in/wp-content/uploads/2019/12/Learning-from-Raisins_Teachers.pdf"
+     ],
+     "level": "13+: सादा/नमकीन पानी, selectively permeable membrane (NCERT Activity 5.4)",
+     "date": "2026-12-29",
+     "file": "videos/2026-12-29/4-koshika-2.mp4",
+     "instagram": "6b334607f01cea63a0d7700f",
+     "youtube_zernio": "6b3346211d346469450dc684",
+     "dueAt": "2026-12-29T21:00:00+05:30",
+     "style": "SAWAAL",
+     "slot": "D"
     },
     {
      "n": 3,
@@ -304,7 +318,7 @@
      "n": 5,
      "title": "हानि प्रतिशत",
      "plan": "हानि% = हानि/CP × 100",
-     "hook": "₹500 का बल्ला ₹400 में बेचना पड़ा। हानि कितने प्रतिशत?",
+     "hook": "करन का ₹500 वाला बल्ला, दुकान वाला ₹400 दे रहा है। घाटा कितने %?",
      "options": [
       "25%",
       "20%",
@@ -315,7 +329,16 @@
      "answer": "20%",
      "practice_q": "₹200 की गेंद ₹150 में बेची, हानि कितने प्रतिशत?",
      "practice_answer": "25%",
-     "status": "todo"
+     "status": "posted",
+     "check": "हानि 100, 100/500=20%; दूसरा तरीका 400/500=80% → 20% कम. अभ्यास 50/200=25% (150/200=75%)",
+     "voice2": "Sneha 6b02ffe5-e3cb-48c0-a023-c72f85953375 (पूजा)",
+     "date": "2026-12-29",
+     "file": "videos/2026-12-29/2-labh-haani-5.mp4",
+     "instagram": "6b33460613c76ae0621f83a9",
+     "youtube_zernio": "6b33461ea5fe4236bcb1f2e8",
+     "dueAt": "2026-12-29T16:30:00+05:30",
+     "style": "KAHANI",
+     "slot": "B"
     }
    ]
   },
@@ -422,9 +445,17 @@
      ],
      "trap": "12",
      "answer": "11",
-     "practice_q": "24 घंटे में कितनी बार?",
+     "practice_q": "24 घंटे में सुइयाँ कितनी बार मिलती हैं?",
      "practice_answer": "22 बार",
-     "status": "todo"
+     "status": "posted",
+     "check": "मिलन 12k/11 घंटे: 1:05:27, 2:10:55 ... 10:54:33, 12:00 → 11; दूसरा तरीका 360/5.5 = 65 5/11 मिनट, 720/(65 5/11) = 11. 24 घंटे: 22",
+     "date": "2026-12-29",
+     "file": "videos/2026-12-29/3-ghadi-5.mp4",
+     "instagram": "6b33460628d8733306e67ea9",
+     "youtube_zernio": "6b33462093ee1fcf63d9bb67",
+     "dueAt": "2026-12-29T19:00:00+05:30",
+     "style": "KARKE",
+     "slot": "C"
     }
    ]
   },
@@ -759,7 +790,7 @@
    "name": "नाव और धारा",
    "hud": "नाव-धारा",
    "subject": "maths",
-   "look": "goldenfilm",
+   "look": "desi",
    "col": "#1a9ac0",
    "parts": [
     {
@@ -1001,18 +1032,26 @@
      "n": 4,
      "title": "10% बढ़ाया, फिर 10% घटाया",
      "plan": "100 → 110 → 110 का 10% = 11 → 99; यानी 1% कम",
-     "hook": "₹100 का दाम 10% बढ़ा, फिर 10% घटा। अब कितना?",
+     "hook": "₹2000 का हेडफ़ोन: 10% बढ़ा, फिर 10% घटा। दाम वापस ₹2000?",
      "options": [
       "₹100",
       "₹99",
       "₹101",
       "₹90"
      ],
-     "trap": "₹100",
-     "answer": "₹99",
-     "practice_q": "₹100 पर 20% बढ़ाओ, फिर 20% घटाओ, कितना बचा?",
+     "trap": "₹2000 (दूसरा 10% पुराने दाम पर लगाया)",
+     "answer": "₹1980",
+     "practice_q": "₹100 पर 20% बढ़ा, फिर 20% घटा, किसी ने लिखा ₹100, सही?",
      "practice_answer": "₹96",
-     "status": "todo"
+     "status": "posted",
+     "check": "2000→2200→2200−220=1980; दूसरा तरीका 2000×1.1×0.9=2000×0.99=1980. उदाहरण 2: 500×0.9=450, ×1.1=495. अभ्यास 100×1.2×0.8=96 (120−24)",
+     "date": "2026-12-29",
+     "file": "videos/2026-12-29/1-chhoot-4.mp4",
+     "instagram": "6b33460613c76ae0621f83a1",
+     "youtube_zernio": "6b33461d84b1a49e63b050e2",
+     "dueAt": "2026-12-29T14:00:00+05:30",
+     "style": "GALTI",
+     "slot": "A"
     },
     {
      "n": 5,
@@ -1206,5 +1245,6 @@
   ],
   "start": "2026-12-28",
   "rule": "format of slot s (A 0, B 1, C 2, D 3) = order[(s + days since start) mod 4]; see ../FORMAT.md §3"
- }
+ },
+ "note_2026_12_29": "M-labh-haani and M-ghadi finished on 2026-12-29; slot B now M-formule, slot C now M-naav (parts still need 13+ hooks, options, trap, answer, practice before making)."
 }
