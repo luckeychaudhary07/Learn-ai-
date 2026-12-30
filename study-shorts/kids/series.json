@@ -745,46 +745,121 @@
    "name": "जादुई फ़ॉर्मूले",
    "hud": "फ़ॉर्मूले",
    "subject": "maths",
-   "look": "pastel",
+   "look": "storybook",
    "col": "#7a3dd0",
    "parts": [
     {
      "n": 1,
-     "title": "(a+b)² चौकोर से",
+     "title": "(a+b)² टाइलों से",
      "plan": "a² + 2ab + b² को टाइल से",
-     "status": "todo"
+     "status": "posted",
+     "hook": "13 × 13 फ़ुट कमरे में मिस्त्री ने 109 टाइलें गिनीं, सही?",
+     "trap": "109 (10² + 3², 2ab भूले)",
+     "answer": "169 = 100 + 30 + 30 + 9",
+     "practice_q": "12 × 12 को 10 और 2 में बाँटकर टाइलें गिनो",
+     "practice_answer": "144 (100 + 20 + 20 + 4)",
+     "check": "13×13=169; 100+2×30+9=169. अभ्यास 12×12=144=100+40+4",
+     "level": "13+: फ़र्श की टाइलें, मिस्त्री की ग़लती, KARKE",
+     "file": "videos/2026-12-30/2-formule-1.mp4",
+     "instagram": "6b34972257756705bf9bdc9e",
+     "youtube_zernio": "6b34973b29d227cffa56e0b6",
+     "dueAt": "2026-12-30T16:30:00+05:30",
+     "style": "KARKE",
+     "slot": "B",
+     "date": "2026-12-30"
     },
     {
      "n": 2,
      "title": "21² बिना गुणा",
      "plan": "(20+1)² = 400 + 40 + 1 = 441",
-     "status": "todo"
+     "status": "todo",
+     "hook": "21 × 21 बिना कैलकुलेटर, कितना?",
+     "options": [
+      "401",
+      "441",
+      "421",
+      "442"
+     ],
+     "trap": "401 (20² + 1², 2ab भूले)",
+     "answer": "441",
+     "practice_q": "31² बिना गुणा?",
+     "practice_answer": "961",
+     "check": "(20+1)² = 400+40+1 = 441; 21×21 = 420+21 = 441. अभ्यास 900+60+1 = 961 (31×31 = 930+31)"
     },
     {
      "n": 3,
      "title": "(a−b)²",
      "plan": "99² = 10000 − 200 + 1 = 9801",
-     "status": "todo"
+     "status": "todo",
+     "hook": "99² दिमाग़ में, कितना?",
+     "options": [
+      "9999",
+      "9801",
+      "9601",
+      "9800"
+     ],
+     "trap": "9999 (100² − 1, 2ab भूले)",
+     "answer": "9801",
+     "practice_q": "98² बिना गुणा?",
+     "practice_answer": "9604",
+     "check": "(100−1)² = 10000−200+1 = 9801; 99×99 = 9900−99 = 9801. अभ्यास 10000−400+4 = 9604 (98×98 = 9800−196)"
     },
     {
      "n": 4,
      "title": "a² − b²",
      "plan": "99 × 101 = 100² − 1² = 9999",
-     "status": "todo"
+     "status": "todo",
+     "hook": "99 × 101 सेकंड में?",
+     "options": [
+      "10000",
+      "9999",
+      "10001",
+      "9989"
+     ],
+     "trap": "10000 (बस 100² लिख दिया)",
+     "answer": "9999",
+     "practice_q": "48 × 52 बिना गुणा?",
+     "practice_answer": "2496",
+     "check": "(100−1)(100+1) = 10000−1 = 9999; 99×101 = 9999 (99×100+99). अभ्यास 50²−2² = 2500−4 = 2496 (48×52 = 2400+96)"
     },
     {
      "n": 5,
      "title": "5 पर ख़त्म संख्या का वर्ग",
      "plan": "35² = 3×4 | 25 = 1225",
-     "status": "todo"
+     "status": "todo",
+     "hook": "35² तीन सेकंड में?",
+     "options": [
+      "925",
+      "1225",
+      "1525",
+      "1215"
+     ],
+     "trap": "925 (30² + 5²)",
+     "answer": "1225",
+     "practice_q": "65² बिना गुणा?",
+     "practice_answer": "4225",
+     "check": "3×4=12 | 25 → 1225; 35×35 = 1050+175 = 1225. अभ्यास 6×7=42 | 25 → 4225 (65×65 = 3900+325)"
     },
     {
      "n": 6,
      "title": "11 से गुणा ट्रिक",
      "plan": "23 × 11 = 2 (2+3) 3 = 253",
-     "status": "todo"
+     "status": "todo",
+     "hook": "47 × 11 सेकंड में?",
+     "options": [
+      "417",
+      "517",
+      "4117",
+      "507"
+     ],
+     "trap": "4117 (4, 11, 7 सीधे लिख दिए, हासिल भूले)",
+     "answer": "517",
+     "practice_q": "23 × 11 बिना गुणा?",
+     "practice_answer": "253",
+     "check": "4 (4+7=11) 7 → हासिल: 517; 47×11 = 470+47 = 517. अभ्यास 2 (5) 3 = 253 (230+23)"
     }
-   ]
+   ],
+   "look_note": "2026-12-30: storybook (pastel is E-trick, same day slot D)"
   },
   "M-naav": {
    "name": "नाव और धारा",
@@ -795,33 +870,101 @@
    "parts": [
     {
      "n": 1,
-     "title": "दूरी = चाल × समय",
-     "plan": "",
-     "status": "todo"
+     "title": "दूरी = चाल × समय (इकाई)",
+     "plan": "मोटरबोट 18 km/h, 40 मिनट → 2/3 घंटा → 12 km",
+     "status": "posted",
+     "hook": "18 km/h की मोटरबोट 40 मिनट चली: 720 km, 7.2 km, 12 km या 22 km?",
+     "options": [
+      "720 km",
+      "7.2 km",
+      "12 km",
+      "22 km"
+     ],
+     "trap": "720 (मिनट को घंटा माना) और 7.2 (40 मिनट = 0.4 घंटा)",
+     "answer": "12 km",
+     "practice_q": "बाइक 45 km/h से 20 मिनट चली, कितने km?",
+     "practice_answer": "15 km",
+     "check": "40/60 = 2/3; 18×2/3 = 12; दूसरा तरीका 10 मिनट में 3 km → 40 में 12. अभ्यास 45/3 = 15 (0.75 km/मिनट × 20 = 15)",
+     "level": "13+: इकाई का जाल (मिनट/घंटा), दो ग़लत विकल्प बड़ों की आम ग़लती",
+     "file": "videos/2026-12-30/3-naav-1.mp4",
+     "instagram": "6b34972283506ddadd1a235d",
+     "youtube_zernio": "6b34973d7497585f6a5694b7",
+     "dueAt": "2026-12-30T19:00:00+05:30",
+     "style": "SAWAAL",
+     "slot": "C",
+     "date": "2026-12-30"
     },
     {
      "n": 2,
      "title": "धारा के साथ: नाव + धारा",
-     "plan": "",
-     "status": "todo"
+     "plan": "धारा के साथ चाल = नाव + धारा",
+     "status": "todo",
+     "hook": "शांत पानी में नाव 10 km/h, धारा 2 km/h। धारा के साथ 36 km कितने घंटे में?",
+     "options": [
+      "3.6 घंटे",
+      "3 घंटे",
+      "4.5 घंटे",
+      "2 घंटे"
+     ],
+     "trap": "3.6 (धारा भूल गए, 36 ÷ 10)",
+     "answer": "3 घंटे (36 ÷ 12)",
+     "practice_q": "नाव 15 km/h, धारा 3 km/h, धारा के साथ 54 km कितने घंटे?",
+     "practice_answer": "3 घंटे (54 ÷ 18)",
+     "check": "10+2=12, 36/12=3; जाँच 12×3=36. अभ्यास 18×3=54"
     },
     {
      "n": 3,
      "title": "धारा के उलटी: नाव − धारा",
-     "plan": "",
-     "status": "todo"
+     "plan": "धारा के उलटी चाल = नाव − धारा",
+     "status": "todo",
+     "hook": "नाव 10 km/h, धारा 2 km/h। धारा के उलटी 24 km कितने घंटे में?",
+     "options": [
+      "2 घंटे",
+      "3 घंटे",
+      "2.4 घंटे",
+      "4 घंटे"
+     ],
+     "trap": "2 (उलटी में भी जोड़ दिया, 24 ÷ 12)",
+     "answer": "3 घंटे (24 ÷ 8)",
+     "practice_q": "नाव 15 km/h, धारा 3 km/h, उलटी 36 km कितने घंटे?",
+     "practice_answer": "3 घंटे (36 ÷ 12)",
+     "check": "10−2=8, 24/8=3; 8×3=24. अभ्यास 12×3=36"
     },
     {
      "n": 4,
      "title": "नाव और धारा की चाल निकालो",
      "plan": "नाव = (D+U)/2, धारा = (D−U)/2",
-     "status": "todo"
+     "status": "todo",
+     "hook": "धारा के साथ 12 km/h, उलटी 8 km/h। नाव की अपनी चाल?",
+     "options": [
+      "20 km/h",
+      "10 km/h",
+      "4 km/h",
+      "12 km/h"
+     ],
+     "trap": "20 (D + U, 2 से भाग भूले)",
+     "answer": "नाव 10 km/h, धारा 2 km/h",
+     "practice_q": "साथ 18 km/h, उलटी 12 km/h: नाव और धारा की चाल?",
+     "practice_answer": "नाव 15, धारा 3",
+     "check": "(12+8)/2=10, (12−8)/2=2; जाँच 10+2=12, 10−2=8. अभ्यास (18+12)/2=15, (18−12)/2=3"
     },
     {
      "n": 5,
      "title": "समय वाला सवाल",
-     "plan": "",
-     "status": "todo"
+     "plan": "आना-जाना: दोनों तरफ़ का समय अलग",
+     "status": "todo",
+     "hook": "नाव 10 km/h, धारा 2 km/h, 24 km जाकर वापस आई। कुल समय?",
+     "options": [
+      "4.8 घंटे",
+      "5 घंटे",
+      "4 घंटे",
+      "6 घंटे"
+     ],
+     "trap": "4.8 (48 ÷ 10, धारा भूले)",
+     "answer": "5 घंटे (24÷12 + 24÷8 = 2 + 3)",
+     "practice_q": "नाव 15, धारा 3, 36 km जाकर वापस: कुल समय?",
+     "practice_answer": "5 घंटे (2 + 3)",
+     "check": "24/12=2, 24/8=3 → 5. अभ्यास 36/18=2, 36/12=3 → 5"
     }
    ]
   },
@@ -1057,7 +1200,7 @@
      "n": 5,
      "title": "छूट के बाद असली दाम",
      "plan": "₹800 = असली दाम का 80%; 10% = 100; असली दाम 1000",
-     "hook": "20% छूट के बाद जूते ₹800 में मिले। असली दाम?",
+     "hook": "20% छूट के बाद ₹800 दिए: असली दाम ₹960 या ₹1000?",
      "options": [
       "₹960",
       "₹1000",
@@ -1066,9 +1209,18 @@
      ],
      "trap": "₹960 (800 में 20% जोड़ दिया)",
      "answer": "₹1000",
-     "practice_q": "10% छूट के बाद ₹450 दिए, असली दाम?",
-     "practice_answer": "₹500",
-     "status": "todo"
+     "practice_q": "25% छूट के बाद ₹600 दिए, असली दाम कितना?",
+     "practice_answer": "₹800",
+     "status": "posted",
+     "check": "800 = 80% → 10% = 100 → 1000; दूसरा तरीका 800 ÷ 0.8 = 1000; 960 पर 20% छूट = 768 ≠ 800. अभ्यास 600 ÷ 0.75 = 800 (800 − 200 = 600)",
+     "level": "13+: सेल का बिल, राहुल-प्रिया का फ़ैसला (कल पूरे दाम पर लेता तो ₹40 कम पड़ते)",
+     "file": "videos/2026-12-30/1-chhoot-5.mp4",
+     "instagram": "6b349721929979eff79e05a8",
+     "youtube_zernio": "6b349739b74b3347fb28ef6c",
+     "dueAt": "2026-12-30T14:00:00+05:30",
+     "style": "KAHANI",
+     "slot": "A",
+     "date": "2026-12-30"
     },
     {
      "n": 6,
@@ -1127,11 +1279,24 @@
      "n": 2,
      "title": "Yesterday दिखे तो?",
      "plan": "yesterday / last / ago = V2 (past), have नहीं",
-     "hook": "I have seen him yesterday. सही या ग़लत?",
-     "answer": "ग़लत: I saw him yesterday.",
+     "hook": "ऑफ़िस ग्रुप मैसेज की 3 line, कौन सी ग़लत? (I have submitted it yesterday.)",
+     "answer": "I submitted it yesterday.",
      "practice_q": "सही करो: She has come last night.",
      "practice_answer": "She came last night.",
-     "status": "todo"
+     "status": "posted",
+     "trap": "have + V3 के साथ yesterday",
+     "sources": [
+      "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/present-perfect",
+      "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/past-simple"
+     ],
+     "level": "13+: ऑफ़िस ग्रुप मैसेज, GALTI; दूसरा उदाहरण We have met two days ago → We met two days ago",
+     "file": "videos/2026-12-30/4-english-2.mp4",
+     "instagram": "6b349723ea7c68aecbf6eda6",
+     "youtube_zernio": "6b34973e53379e08c6a258b5",
+     "dueAt": "2026-12-30T21:00:00+05:30",
+     "style": "GALTI",
+     "slot": "D",
+     "date": "2026-12-30"
     },
     {
      "n": 3,
@@ -1246,5 +1411,6 @@
   "start": "2026-12-28",
   "rule": "format of slot s (A 0, B 1, C 2, D 3) = order[(s + days since start) mod 4]; see ../FORMAT.md §3"
  },
- "note_2026_12_29": "M-labh-haani and M-ghadi finished on 2026-12-29; slot B now M-formule, slot C now M-naav (parts still need 13+ hooks, options, trap, answer, practice before making)."
+ "note_2026_12_29": "M-labh-haani and M-ghadi finished on 2026-12-29; slot B now M-formule, slot C now M-naav (parts still need 13+ hooks, options, trap, answer, practice before making).",
+ "note_2026_12_30": "M-formule look changed pastel → storybook (E-trick uses pastel). M-formule and M-naav parts now have 13+ hooks, options, trap, answer, practice (solved twice, see check)."
 }
