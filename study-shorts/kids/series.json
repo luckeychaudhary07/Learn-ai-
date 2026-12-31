@@ -4,7 +4,7 @@
   "A": {
    "subject": "maths",
    "time": "14:00",
-   "series": "M-chhoot"
+   "series": "M-ausat"
   },
   "B": {
    "subject": "maths",
@@ -43,7 +43,6 @@
    "S-bijli"
   ],
   "maths": [
-   "M-ausat",
    "M-byaaj",
    "M-chaal"
   ]
@@ -772,7 +771,7 @@
      "n": 2,
      "title": "21² बिना गुणा",
      "plan": "(20+1)² = 400 + 40 + 1 = 441",
-     "status": "todo",
+     "status": "posted",
      "hook": "21 × 21 बिना कैलकुलेटर, कितना?",
      "options": [
       "401",
@@ -784,7 +783,15 @@
      "answer": "441",
      "practice_q": "31² बिना गुणा?",
      "practice_answer": "961",
-     "check": "(20+1)² = 400+40+1 = 441; 21×21 = 420+21 = 441. अभ्यास 900+60+1 = 961 (31×31 = 930+31)"
+     "check": "(20+1)² = 400+40+1 = 441; 21×21 = 420+21 = 441. अभ्यास 900+60+1 = 961 (31×31 = 930+31)",
+     "level": "13+: शादी हॉल की 21×21 कुर्सियाँ, 401 का जाल",
+     "date": "2026-12-31",
+     "file": "videos/2026-12-31/2-formule-2.mp4",
+     "instagram": "6b35e9206fcef7f14c5c640b",
+     "youtube_zernio": "6b35e93b5a47c77a09d1c39e",
+     "dueAt": "2026-12-31T16:30:00+05:30",
+     "style": "SAWAAL",
+     "slot": "B"
     },
     {
      "n": 3,
@@ -898,7 +905,7 @@
      "n": 2,
      "title": "धारा के साथ: नाव + धारा",
      "plan": "धारा के साथ चाल = नाव + धारा",
-     "status": "todo",
+     "status": "posted",
      "hook": "शांत पानी में नाव 10 km/h, धारा 2 km/h। धारा के साथ 36 km कितने घंटे में?",
      "options": [
       "3.6 घंटे",
@@ -908,9 +915,17 @@
      ],
      "trap": "3.6 (धारा भूल गए, 36 ÷ 10)",
      "answer": "3 घंटे (36 ÷ 12)",
-     "practice_q": "नाव 15 km/h, धारा 3 km/h, धारा के साथ 54 km कितने घंटे?",
+     "practice_q": "नाव 15, धारा 3, साथ में 54 km: किसी ने 3.6 घंटे लिखा, सही कितना?",
      "practice_answer": "3 घंटे (54 ÷ 18)",
-     "check": "10+2=12, 36/12=3; जाँच 12×3=36. अभ्यास 18×3=54"
+     "check": "10+2=12, 36/12=3; 12×3=36. उदाहरण 2: 8+4=12, 24/12=2. अभ्यास 15+3=18, 54/18=3 (54/15=3.6 ग़लत)",
+     "level": "13+: किसी का 3 line का ग़लत हल, line 2 में धारा भूले; दूसरा उदाहरण नाव 8, धारा 4, 24 km = 2 घंटे",
+     "date": "2026-12-31",
+     "file": "videos/2026-12-31/3-naav-2.mp4",
+     "instagram": "6b35e9210ddb17bb3e401898",
+     "youtube_zernio": "6b35e93c380255dff03d0a57",
+     "dueAt": "2026-12-31T19:00:00+05:30",
+     "style": "GALTI",
+     "slot": "C"
     },
     {
      "n": 3,
@@ -971,42 +986,88 @@
   "M-ausat": {
    "name": "औसत",
    "subject": "maths",
-   "look": "storybook",
+   "look": "goldenfilm",
    "col": "#2a9a5a",
    "parts": [
     {
      "n": 1,
      "title": "औसत क्या है?",
-     "plan": "",
+     "plan": "5 लोग: चार की सैलरी ₹20,000, एक की ₹1,20,000. कुल 2,00,000 ÷ 5 = 40,000; औसत किसी की असली सैलरी नहीं",
      "status": "todo",
      "hook": "4 दोस्तों की सैलरी ₹20,000, एक की ₹1,20,000। औसत सच बताता है?",
-     "level": "13+; hook new 2026-12-28, research and solve before making"
+     "level": "13+; solved twice 2026-12-31",
+     "options": [
+      "₹20,000",
+      "₹40,000",
+      "₹70,000",
+      "₹1,40,000"
+     ],
+     "trap": "₹70,000 ((20,000 + 1,20,000) ÷ 2, लोगों की गिनती भूले)",
+     "answer": "₹40,000",
+     "practice_q": "तीन की सैलरी ₹10,000, एक की ₹50,000: औसत?",
+     "practice_answer": "₹20,000",
+     "check": "4×20000+120000=200000, ÷5=40000; दूसरा तरीका 20000 + 100000÷5 = 40000. अभ्यास 80000÷4=20000; 10000+40000÷4=20000"
     },
     {
      "n": 2,
      "title": "औसत सेकंड में",
-     "plan": "",
+     "plan": "marks 72, 75, 78, 70, 80: 75 मान लो, अंतर −3, 0, +3, −5, +5 = 0 → औसत 75",
      "status": "todo",
      "hook": "5 test के marks का औसत बिना जोड़े कैसे निकालें?",
-     "level": "13+; hook new 2026-12-28, research and solve before making"
+     "level": "13+; solved twice 2026-12-31",
+     "options": [
+      "75",
+      "76",
+      "74",
+      "78"
+     ],
+     "trap": "76 (बिना जाँचे बीच का अंदाज़ा)",
+     "answer": "75",
+     "practice_q": "48, 52, 50, 47, 53 का औसत बिना जोड़े?",
+     "practice_answer": "50",
+     "check": "जोड़ 375÷5=75; अंतर का जोड़ 0. अभ्यास जोड़ 250÷5=50; 50 से अंतर −2+2+0−3+3=0"
     },
     {
      "n": 3,
      "title": "एक नया नंबर जुड़ा तो?",
-     "plan": "",
+     "plan": "4 test का औसत 60, 5वें में कितने कि औसत 65? चाहिए 325, हैं 240 → 85",
      "status": "todo",
      "hook": "औसत 60 है, अगले test में कितने लाओ कि औसत 65 हो जाए?",
-     "level": "13+; hook new 2026-12-28, research and solve before making"
+     "level": "13+; solved twice 2026-12-31",
+     "options": [
+      "65",
+      "70",
+      "85",
+      "80"
+     ],
+     "trap": "70 (बस 60 + 5 + 5)",
+     "answer": "85",
+     "practice_q": "3 test का औसत 70, चौथे में कितने कि औसत 75?",
+     "practice_answer": "90",
+     "check": "5×65=325, 4×60=240, 325−240=85; दूसरा तरीका 60 + 5×5 = 85. अभ्यास 300−210=90; 70+4×5=90"
     },
     {
      "n": 4,
      "title": "औसत ट्रिक",
-     "plan": "",
+     "plan": "जाते 40 km/h, आते 60 km/h, बराबर दूरी: औसत 2×40×60÷100 = 48",
      "status": "todo",
      "hook": "जाते समय 40, आते समय 60 की चाल। औसत 50 क्यों नहीं?",
-     "level": "13+; hook new 2026-12-28, research and solve before making"
+     "level": "13+; solved twice 2026-12-31",
+     "options": [
+      "50",
+      "48",
+      "45",
+      "52"
+     ],
+     "trap": "50 ((40+60)÷2)",
+     "answer": "48 km/h",
+     "practice_q": "जाते 30, आते 60 km/h: औसत चाल?",
+     "practice_answer": "40 km/h",
+     "check": "120 km: 3 घंटे + 2 घंटे = 5, 240÷5=48; सूत्र 2×40×60/100=48. अभ्यास 60 km: 2+1=3 घंटे, 120÷3=40; 2×30×60/90=40"
     }
-   ]
+   ],
+   "hud": "औसत",
+   "look_note": "2026-12-31: storybook → goldenfilm (M-formule is storybook)"
   },
   "M-byaaj": {
    "name": "साधारण ब्याज",
@@ -1235,9 +1296,18 @@
      ],
      "trap": "15% (40 − 25)",
      "answer": "5%",
-     "practice_q": "दाम 50% बढ़ाकर लिखा, 20% छूट दी, लाभ?",
+     "practice_q": "दाम 50% बढ़ाकर लिखा, फिर 20% छूट दी: लाभ कितने प्रतिशत?",
      "practice_answer": "20%",
-     "status": "todo"
+     "status": "posted",
+     "check": "1000→1400→1400−350=1050, लाभ 50 = 5%; दूसरा तरीका 1.4×0.75=1.05. अभ्यास 1.5×0.8=1.2 → 20% (100→150→120)",
+     "level": "13+: दुकान का पावर बैंक, सेल बोर्ड, फ़ोन कैलकुलेटर से करके देखो (KARKE)",
+     "date": "2026-12-31",
+     "file": "videos/2026-12-31/1-chhoot-6.mp4",
+     "instagram": "6b35e920066df54c82e555f8",
+     "youtube_zernio": "6b35e939fe041c84a8e96c31",
+     "dueAt": "2026-12-31T14:00:00+05:30",
+     "style": "KARKE",
+     "slot": "A"
     }
    ]
   },
@@ -1344,7 +1414,7 @@
    "name": "पढ़ाई की ट्रिक",
    "hud": "पढ़ाई",
    "subject": "study",
-   "look": "desi",
+   "look": "comic",
    "col": "#2e8f3a",
    "note": "Start with the child's problem, then 3 steps worth saving. Research first: only methods with a reliable source, save the URL, never promise marks. Already posted (do not repeat): Pomodoro, Feynman, Active Recall, 1-3-7 revision. Feynman reel: 54 saves.",
    "parts": [
@@ -1372,9 +1442,27 @@
     {
      "n": 2,
      "title": "सवाल मिलाकर करो",
-     "plan": "एक ही तरह के 20 सवाल नहीं, अलग-अलग तरह के मिलाकर (interleaving, research first)",
+     "plan": "अमन: एक ही तरह के 20 सवाल, पेपर में मिले-जुले, अटका. नेहा: चुनना नहीं आता; मिलाकर अभ्यास (interleaving). अभ्यास में ग़लतियाँ ज़्यादा, बाद के test में बेहतर. नया पाठ पहली बार: कुछ एक जैसे सवाल ठीक. कोई अंक/वादा नहीं.",
      "hook": "घर पर सब आता है, exam में क्यों अटक जाते हो?",
-     "status": "todo"
+     "status": "posted",
+     "practice_q": "तुम कैसे करते हो: एक जैसे सवाल या मिलाकर?",
+     "practice_answer": "(खुला सवाल, हर किसी का अपना जवाब)",
+     "sources": [
+      "https://ies.ed.gov/use-work/awards/interleaved-mathematics-practice",
+      "https://link.springer.com/article/10.3758/s13423-014-0588-3",
+      "https://www.unh.edu/teaching-learning-resource-hub/sites/default/files/media/2023-06/itow-spaced-and-interleaved-mathematics-practice-rohrer-hartwig.pdf"
+     ],
+     "voices": {
+      "narrator_aman": "cb9c954d-bcaa-43ed-82bf-aeb5e88a3cb5",
+      "neha": "6b02ffe5-e3cb-48c0-a023-c72f85953375"
+     },
+     "date": "2026-12-31",
+     "file": "videos/2026-12-31/4-padhai-2.mp4",
+     "instagram": "6b35e9212d966fc1e302922c",
+     "youtube_zernio": "6b35e93d6e2a368b7e5652d1",
+     "dueAt": "2026-12-31T21:00:00+05:30",
+     "style": "KAHANI",
+     "slot": "D"
     },
     {
      "n": 3,
@@ -1397,7 +1485,8 @@
      "hook": "पहले ही सवाल में 10 मिनट चले गए?",
      "status": "todo"
     }
-   ]
+   ],
+   "look_note": "2026-12-31: desi → comic (M-naav uses desi in slot C)"
   }
  },
  "audience": "13+",
@@ -1412,5 +1501,6 @@
   "rule": "format of slot s (A 0, B 1, C 2, D 3) = order[(s + days since start) mod 4]; see ../FORMAT.md §3"
  },
  "note_2026_12_29": "M-labh-haani and M-ghadi finished on 2026-12-29; slot B now M-formule, slot C now M-naav (parts still need 13+ hooks, options, trap, answer, practice before making).",
- "note_2026_12_30": "M-formule look changed pastel → storybook (E-trick uses pastel). M-formule and M-naav parts now have 13+ hooks, options, trap, answer, practice (solved twice, see check)."
+ "note_2026_12_30": "M-formule look changed pastel → storybook (E-trick uses pastel). M-formule and M-naav parts now have 13+ hooks, options, trap, answer, practice (solved twice, see check).",
+ "note_2026_12_31": "M-chhoot finished on 2026-12-31 (भाग 6). Slot A now M-ausat (look goldenfilm), parts 1-4 planned and solved twice. T-padhai look now comic."
 }
