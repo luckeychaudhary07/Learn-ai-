@@ -144,7 +144,7 @@
   "S-padarth": {
    "name": "पदार्थ",
    "subject": "science",
-   "look": "desi",
+   "look": "pastel",
    "col": "#2a9ad0",
    "parts": [
     {
@@ -190,9 +190,22 @@
      "n": 3,
      "title": "कण हमेशा हिलते रहते हैं",
      "plan": "अगरबत्ती/ख़ुशबू पूरे कमरे में क्यों फैलती है (diffusion); गर्म पानी में तेज़",
-     "status": "todo",
+     "status": "posted",
      "hook": "गर्म पानी में चाय की पत्ती का रंग जल्दी क्यों फैलता है?",
-     "level": "13+; hook new 2026-12-28, research and solve before making"
+     "level": "13+: KARKE, ठंडा बनाम गुनगुना पानी, टी-बैग; गतिज ऊर्जा, विसरण; घर पर खाने के रंग की बूँद (आग/रसायन नहीं)",
+     "date": "2027-01-01",
+     "file": "videos/2027-01-01/4-padarth-3.mp4",
+     "instagram": "6b373a5c85d68a419c08a1a8",
+     "youtube_zernio": "6b373a78d06885e089172697",
+     "dueAt": "2027-01-01T21:00:00+05:30",
+     "style": "KARKE",
+     "slot": "D",
+     "practice_q": "ठंडे और गुनगुने पानी में खाने के रंग की एक बूँद, बिना हिलाए: किसमें पहले फैलेगा?",
+     "practice_answer": "गुनगुने पानी में, क्योंकि गर्मी से कण तेज़ चलते हैं (विसरण तेज़)",
+     "answer": "गुनगुने पानी में; गर्मी से कणों की गतिज ऊर्जा बढ़ती है, विसरण तेज़",
+     "sources": [
+      "https://sathee.iitk.ac.in/ncert-books/ncert-books-theory/class-09/nbt-science-09/sci-09-chapter-1-matter-in-our-surroundings (NCERT Class 9 Ch 1: §1.2.2 particles move faster as temperature rises; diffusion definition; Activity 1.5 hot/cold water; \"on heating, diffusion becomes faster\"; §1.3.3 smell of hot cooked food reaches us in seconds)"
+     ]
     },
     {
      "n": 4,
@@ -218,7 +231,8 @@
      "hook": "मटके का पानी बिना बिजली के ठंडा कैसे होता है?",
      "level": "13+; hook new 2026-12-28, research and solve before making"
     }
-   ]
+   ],
+   "look_note": "2027-01-01: desi → pastel (M-naav is desi, same day)"
   },
   "M-labh-haani": {
    "name": "प्रतिशत से लाभ-हानि",
@@ -797,7 +811,7 @@
      "n": 3,
      "title": "(a−b)²",
      "plan": "99² = 10000 − 200 + 1 = 9801",
-     "status": "todo",
+     "status": "posted",
      "hook": "99² दिमाग़ में, कितना?",
      "options": [
       "9999",
@@ -807,9 +821,17 @@
      ],
      "trap": "9999 (100² − 1, 2ab भूले)",
      "answer": "9801",
-     "practice_q": "98² बिना गुणा?",
-     "practice_answer": "9604",
-     "check": "(100−1)² = 10000−200+1 = 9801; 99×99 = 9900−99 = 9801. अभ्यास 10000−400+4 = 9604 (98×98 = 9800−196)"
+     "practice_q": "किसी ने लिखा 98² = 9996, सही करो",
+     "practice_answer": "9604 (10000 − 400 + 4)",
+     "check": "(100−1)² = 10000−200+1 = 9801; 99×99 = 9900−99 = 9801. अभ्यास 10000−400+4 = 9604 (98×98 = 9800−196)",
+     "date": "2027-01-01",
+     "file": "videos/2027-01-01/2-formule-3.mp4",
+     "instagram": "6b373a5b4ded4d9c91c6afbc",
+     "youtube_zernio": "6b373a75375dd890718eacad",
+     "dueAt": "2027-01-01T16:30:00+05:30",
+     "style": "GALTI",
+     "slot": "B",
+     "level": "13+: थोक दुकान, मुनीम का 3 line का ग़लत हल; दूसरा उदाहरण 49² = 2401"
     },
     {
      "n": 4,
@@ -931,7 +953,7 @@
      "n": 3,
      "title": "धारा के उलटी: नाव − धारा",
      "plan": "धारा के उलटी चाल = नाव − धारा",
-     "status": "todo",
+     "status": "posted",
      "hook": "नाव 10 km/h, धारा 2 km/h। धारा के उलटी 24 km कितने घंटे में?",
      "options": [
       "2 घंटे",
@@ -943,7 +965,16 @@
      "answer": "3 घंटे (24 ÷ 8)",
      "practice_q": "नाव 15 km/h, धारा 3 km/h, उलटी 36 km कितने घंटे?",
      "practice_answer": "3 घंटे (36 ÷ 12)",
-     "check": "10−2=8, 24/8=3; 8×3=24. अभ्यास 12×3=36"
+     "check": "10−2=8, 24/8=3; 8×3=24. अभ्यास 12×3=36",
+     "date": "2027-01-01",
+     "file": "videos/2027-01-01/3-naav-3.mp4",
+     "instagram": "6b373a5b1ce30ac4b7db5566",
+     "youtube_zernio": "6b373a76a5dd7b7d651df3a3",
+     "dueAt": "2027-01-01T19:00:00+05:30",
+     "style": "KAHANI",
+     "slot": "C",
+     "level": "13+: घाट पर काव्या और नाविक, डेढ़ बजे की बस; 11 बजे चलती तो 2 बजे पहुँचती",
+     "voices": "main cb9c954d (कथा + नाविक), Sneha 6b02ffe5 (काव्या)"
     },
     {
      "n": 4,
@@ -993,7 +1024,7 @@
      "n": 1,
      "title": "औसत क्या है?",
      "plan": "5 लोग: चार की सैलरी ₹20,000, एक की ₹1,20,000. कुल 2,00,000 ÷ 5 = 40,000; औसत किसी की असली सैलरी नहीं",
-     "status": "todo",
+     "status": "posted",
      "hook": "4 दोस्तों की सैलरी ₹20,000, एक की ₹1,20,000। औसत सच बताता है?",
      "level": "13+; solved twice 2026-12-31",
      "options": [
@@ -1006,7 +1037,14 @@
      "answer": "₹40,000",
      "practice_q": "तीन की सैलरी ₹10,000, एक की ₹50,000: औसत?",
      "practice_answer": "₹20,000",
-     "check": "4×20000+120000=200000, ÷5=40000; दूसरा तरीका 20000 + 100000÷5 = 40000. अभ्यास 80000÷4=20000; 10000+40000÷4=20000"
+     "check": "4×20000+120000=200000, ÷5=40000; दूसरा तरीका 20000 + 100000÷5 = 40000. अभ्यास 80000÷4=20000; 10000+40000÷4=20000",
+     "date": "2027-01-01",
+     "file": "videos/2027-01-01/1-ausat-1.mp4",
+     "instagram": "6b373a5a392b2fb2d3870e73",
+     "youtube_zernio": "6b373a73fc1bd136477259bd",
+     "dueAt": "2027-01-01T14:00:00+05:30",
+     "style": "SAWAAL",
+     "slot": "A"
     },
     {
      "n": 2,
@@ -1502,5 +1540,6 @@
  },
  "note_2026_12_29": "M-labh-haani and M-ghadi finished on 2026-12-29; slot B now M-formule, slot C now M-naav (parts still need 13+ hooks, options, trap, answer, practice before making).",
  "note_2026_12_30": "M-formule look changed pastel → storybook (E-trick uses pastel). M-formule and M-naav parts now have 13+ hooks, options, trap, answer, practice (solved twice, see check).",
- "note_2026_12_31": "M-chhoot finished on 2026-12-31 (भाग 6). Slot A now M-ausat (look goldenfilm), parts 1-4 planned and solved twice. T-padhai look now comic."
+ "note_2026_12_31": "M-chhoot finished on 2026-12-31 (भाग 6). Slot A now M-ausat (look goldenfilm), parts 1-4 planned and solved twice. T-padhai look now comic.",
+ "note_2027_01_01": "A M-ausat 1 SAWAAL, B M-formule 3 GALTI, C M-naav 3 KAHANI (Sneha voice for Kavya), D S-padarth 3 KARKE (look pastel). Scripts must stay near 500 spoken chars (Cartesia voice ~13.5 chars/s) to stay under 48 s."
 }
