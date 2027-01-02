@@ -836,8 +836,8 @@
     {
      "n": 4,
      "title": "a² − b²",
-     "plan": "99 × 101 = 100² − 1² = 9999",
-     "status": "todo",
+     "plan": "95 × 105 = 100² − 5² = 9975 (टेंट हाउस, KAHANI)",
+     "status": "posted",
      "hook": "99 × 101 सेकंड में?",
      "options": [
       "10000",
@@ -845,11 +845,20 @@
       "10001",
       "9989"
      ],
-     "trap": "10000 (बस 100² लिख दिया)",
-     "answer": "9999",
+     "trap": "₹10,000 (बस 100 × 100)",
+     "answer": "9975",
      "practice_q": "48 × 52 बिना गुणा?",
      "practice_answer": "2496",
-     "check": "(100−1)(100+1) = 10000−1 = 9999; 99×101 = 9999 (99×100+99). अभ्यास 50²−2² = 2500−4 = 2496 (48×52 = 2400+96)"
+     "check": "(100−5)(100+5)=10000−25=9975; 95×105=9500+475=9975. अभ्यास 50²−2²=2496; 48×52=2400+96=2496",
+     "level": "13+: सगाई के लिए टेंट हाउस, रिया और टेंट वाला; ₹25 बचे",
+     "voices": "main cb9c954d (कथा + टेंट वाला), Sneha 6b02ffe5 (रिया)",
+     "date": "2027-01-02",
+     "file": "videos/2027-01-02/2-formule-4.mp4",
+     "instagram": "6b388b6957624d7ef725f750",
+     "youtube_zernio": "6b388b80110ba8fb7f1e2af4",
+     "dueAt": "2027-01-02T16:30:00+05:30",
+     "style": "KAHANI",
+     "slot": "B"
     },
     {
      "n": 5,
@@ -980,7 +989,7 @@
      "n": 4,
      "title": "नाव और धारा की चाल निकालो",
      "plan": "नाव = (D+U)/2, धारा = (D−U)/2",
-     "status": "todo",
+     "status": "posted",
      "hook": "धारा के साथ 12 km/h, उलटी 8 km/h। नाव की अपनी चाल?",
      "options": [
       "20 km/h",
@@ -992,7 +1001,15 @@
      "answer": "नाव 10 km/h, धारा 2 km/h",
      "practice_q": "साथ 18 km/h, उलटी 12 km/h: नाव और धारा की चाल?",
      "practice_answer": "नाव 15, धारा 3",
-     "check": "(12+8)/2=10, (12−8)/2=2; जाँच 10+2=12, 10−2=8. अभ्यास (18+12)/2=15, (18−12)/2=3"
+     "check": "(12+8)/2=10, (12−8)/2=2; जाँच 10+2=12, 10−2=8. अभ्यास (18+12)/2=15, (18−12)/2=3",
+     "level": "13+: KARKE, स्केल पर 8 और 12 से उंगलियाँ बराबर खिसकाओ → 10; नियम बाद में",
+     "date": "2027-01-02",
+     "file": "videos/2027-01-02/3-naav-4.mp4",
+     "instagram": "6b388b695491fab35089c35a",
+     "youtube_zernio": "6b388b81cb17e9a0a1d9b0fc",
+     "dueAt": "2027-01-02T19:00:00+05:30",
+     "style": "KARKE",
+     "slot": "C"
     },
     {
      "n": 5,
@@ -1049,21 +1066,28 @@
     {
      "n": 2,
      "title": "औसत सेकंड में",
-     "plan": "marks 72, 75, 78, 70, 80: 75 मान लो, अंतर −3, 0, +3, −5, +5 = 0 → औसत 75",
-     "status": "todo",
+     "plan": "5 दिन की कमाई 720, 750, 780, 700, 850: 750 मान लो, अंतर का जोड़ +50, ÷5 = 10 → 760 (GALTI: line 3 में ÷5 भूले)",
+     "status": "posted",
      "hook": "5 test के marks का औसत बिना जोड़े कैसे निकालें?",
-     "level": "13+; solved twice 2026-12-31",
+     "level": "13+: डिलीवरी राइडर की कमाई, फ़ोन पर 3 line का ग़लत हल; ग्रोन-अप की आम ग़लती (÷ भूलना)",
      "options": [
       "75",
       "76",
       "74",
       "78"
      ],
-     "trap": "76 (बिना जाँचे बीच का अंदाज़ा)",
-     "answer": "75",
-     "practice_q": "48, 52, 50, 47, 53 का औसत बिना जोड़े?",
+     "trap": "750 + 50 = 800 (अंतर के जोड़ को 5 से भाग नहीं दिया)",
+     "answer": "₹760",
+     "practice_q": "48, 52, 50, 47, 53 का औसत किसी ने 48 लिखा, सही करो",
      "practice_answer": "50",
-     "check": "जोड़ 375÷5=75; अंतर का जोड़ 0. अभ्यास जोड़ 250÷5=50; 50 से अंतर −2+2+0−3+3=0"
+     "check": "3800÷5=760; 750+50÷5=760. दूसरा उदाहरण 62,58,60,65,60: 305÷5=61; 60+5÷5=61. अभ्यास 250÷5=50; 50 से अंतर 0",
+     "date": "2027-01-02",
+     "file": "videos/2027-01-02/1-ausat-2.mp4",
+     "instagram": "6b388b685491fab35089bcbf",
+     "youtube_zernio": "6b388b7d471df36a6e33aa61",
+     "dueAt": "2027-01-02T14:00:00+05:30",
+     "style": "GALTI",
+     "slot": "A"
     },
     {
      "n": 3,
@@ -1410,11 +1434,30 @@
      "n": 3,
      "title": "Since या For?",
      "plan": "शुरू होने का समय = since; कितनी देर = for",
-     "hook": "I have been here ___ 2 hours. Since या For?",
+     "hook": "I have been waiting ___ 2 hours. since, for, from या by?",
      "answer": "for",
      "practice_q": "___ Monday: since या for?",
      "practice_answer": "since",
-     "status": "todo"
+     "status": "posted",
+     "options": [
+      "since",
+      "for",
+      "from",
+      "by"
+     ],
+     "trap": "since (“2 घंटे से” का सीधा अनुवाद)",
+     "sources": [
+      "https://www.oxfordlearnersdictionaries.com/grammar/online-grammar/present-perfect-simple-with-for-and-since",
+      "https://test-english.com/explanation/b1/for-since-from-difference/"
+     ],
+     "level": "13+: स्टेशन पर दोस्त को मैसेज, SAWAAL",
+     "date": "2027-01-02",
+     "file": "videos/2027-01-02/4-english-3.mp4",
+     "instagram": "6b388b6957624d7ef725fa0e",
+     "youtube_zernio": "6b388b83e5d76cf60491f262",
+     "dueAt": "2027-01-02T21:00:00+05:30",
+     "style": "SAWAAL",
+     "slot": "D"
     },
     {
      "n": 4,
@@ -1541,5 +1584,6 @@
  "note_2026_12_29": "M-labh-haani and M-ghadi finished on 2026-12-29; slot B now M-formule, slot C now M-naav (parts still need 13+ hooks, options, trap, answer, practice before making).",
  "note_2026_12_30": "M-formule look changed pastel → storybook (E-trick uses pastel). M-formule and M-naav parts now have 13+ hooks, options, trap, answer, practice (solved twice, see check).",
  "note_2026_12_31": "M-chhoot finished on 2026-12-31 (भाग 6). Slot A now M-ausat (look goldenfilm), parts 1-4 planned and solved twice. T-padhai look now comic.",
- "note_2027_01_01": "A M-ausat 1 SAWAAL, B M-formule 3 GALTI, C M-naav 3 KAHANI (Sneha voice for Kavya), D S-padarth 3 KARKE (look pastel). Scripts must stay near 500 spoken chars (Cartesia voice ~13.5 chars/s) to stay under 48 s."
+ "note_2027_01_01": "A M-ausat 1 SAWAAL, B M-formule 3 GALTI, C M-naav 3 KAHANI (Sneha voice for Kavya), D S-padarth 3 KARKE (look pastel). Scripts must stay near 500 spoken chars (Cartesia voice ~13.5 chars/s) to stay under 48 s.",
+ "note_2027_01_02": "A M-ausat 2 GALTI, B M-formule 4 KAHANI (Sneha voice for Riya), C M-naav 4 KARKE, D E-trick 3 SAWAAL. Cartesia voice speaks ~10 chars/s plus 0.5 s gaps: keep the spoken text near 420 chars for 40-48 s (GAP=0.75 is allowed to reach 40 s)."
 }
